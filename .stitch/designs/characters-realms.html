@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>人物與九界圖鑑 — 北歐神話史詩</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#523a00",
+            "inverse-primary": "#775a19",
+            "on-secondary-fixed-variant": "#234f3c",
+            "on-primary-fixed-variant": "#5d4200",
+            "secondary-fixed-dim": "#a2d1b8",
+            "on-surface-variant": "#d1c5b4",
+            "surface-bright": "#343946",
+            "surface-container-highest": "#303541",
+            "secondary-fixed": "#bdedd3",
+            "on-background": "#dee2f2",
+            "on-secondary": "#083826",
+            "secondary": "#a2d1b8",
+            "on-error-container": "#ffdad6",
+            "on-secondary-container": "#91bfa7",
+            "on-tertiary": "#0a334e",
+            "primary-fixed-dim": "#e8c176",
+            "tertiary-fixed-dim": "#a8caec",
+            "surface-variant": "#303541",
+            "secondary-container": "#234f3c",
+            "surface-dim": "#0e131e",
+            "on-secondary-fixed": "#002114",
+            "tertiary": "#a8caec",
+            "surface-container-low": "#171b27",
+            "on-error": "#690005",
+            "surface-container": "#1b1f2b",
+            "on-primary-fixed": "#261900",
+            "primary-container": "#c9a45c",
+            "primary-fixed": "#ffdea4",
+            "outline-variant": "#4e4639",
+            "tertiary-container": "#8badcd",
+            "error-container": "#93000a",
+            "surface": "#0e131e",
+            "on-tertiary-fixed-variant": "#264a66",
+            "surface-tint": "#e8c176",
+            "tertiary-fixed": "#cce5ff",
+            "background": "#0e131e",
+            "surface-container-high": "#252a36",
+            "on-tertiary-container": "#1d415c",
+            "surface-container-lowest": "#090e19",
+            "inverse-surface": "#dee2f2",
+            "outline": "#9a8f80",
+            "on-tertiary-fixed": "#001d31",
+            "error": "#ffb4ab",
+            "inverse-on-surface": "#2b303c",
+            "primary": "#e8c176",
+            "on-surface": "#dee2f2",
+            "on-primary": "#412d00"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": ["Noto Serif TC", "Noto Serif", "serif"],
+            "display": ["Noto Serif TC", "Noto Serif", "serif"],
+            "body": ["Noto Serif TC", "Noto Serif", "serif"],
+            "label": ["Noto Sans TC", "Noto Sans", "sans-serif"]
+          },
+          "fontSize": {}
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Noto Serif TC', serif;
+      background-color: #0e131e;
+      color: #dee2f2;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+    .node-medallion {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, opacity 0.25s ease;
+    }
+    .node-medallion:hover {
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+    .node-medallion.selected {
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    .node-medallion.dimmed {
+      opacity: 0.25;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary/25 selection:text-primary">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-40 h-14 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center w-full h-full px-4 md:px-8 mx-auto max-w-[1440px]">
+<!-- Left: Brand & Nav Links -->
+<div class="flex items-center gap-8">
+<a class="font-headline text-lg font-bold tracking-wider text-on-surface dark:text-on-surface flex items-center gap-2.5" href="#">
+<span class="text-primary text-sm opacity-80">ᛟ</span>
+<span>北歐神話史詩</span>
+</a>
+<nav class="hidden md:flex items-center gap-7 font-label text-xs tracking-widest">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-colors py-1" href="#">閱讀器</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-colors py-1" href="#">故事時間線</a>
+<a class="text-primary dark:text-primary font-bold border-b-2 border-primary pb-1" href="#">人物與九界圖鑑</a>
+</nav>
+</div>
+<!-- Right: Trailing Utility Controls -->
+<div class="flex items-center gap-2 md:gap-3 font-label text-xs text-on-surface-variant">
+<!-- Theme Switcher -->
+<div class="hidden lg:flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant/60">
+<button class="text-primary font-medium" type="button">暗夜</button>
+<span class="text-outline-variant">|</span>
+<button class="hover:text-on-surface transition-colors" type="button">羊皮紙</button>
+<span class="text-outline-variant">|</span>
+<button class="hover:text-on-surface transition-colors" type="button">日間</button>
+</div>
+<!-- Font Size -->
+<div class="hidden sm:flex items-center gap-1.5 px-2 py-1 rounded bg-surface-container-low border border-outline-variant/60">
+<button class="hover:text-on-surface transition-colors px-1" type="button">A-</button>
+<span class="text-outline-variant">|</span>
+<button class="hover:text-on-surface transition-colors px-1" type="button">A+</button>
+</div>
+<!-- Audio -->
+<button class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant/60 hover:bg-surface-container-high hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">volume_up</span>
+<span>朗讀 1.0x</span>
+</button>
+<!-- Bookmark -->
+<button aria-label="書籤" class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+</button>
+<!-- Search Trigger -->
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant/60 hover:bg-surface-container-high hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">search</span>
+<span class="hidden md:inline">搜尋</span>
+<kbd class="hidden md:inline text-[10px] text-outline px-1 py-0.5 rounded bg-surface-container">⌘K</kbd>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-[1440px] mx-auto px-4 md:px-8 py-10 md:py-12 space-y-12">
+<!-- Page Masthead -->
+<section class="space-y-6">
+<div class="text-center max-w-3xl mx-auto space-y-3">
+<div class="font-label text-xs tracking-[0.35em] text-primary/60 select-none">ᛟ ᛫ ᚹ ᛫ ᚱ ᛫ ᛉ</div>
+<h1 class="font-headline text-3xl md:text-4xl font-bold tracking-wider text-on-surface">諸神譜系與九界圖鑑</h1>
+<p class="font-body text-sm md:text-base text-on-surface-variant leading-relaxed">
+          探索阿薩神族、華納神族與巨人族的血脈宿怨，以及世界樹支撐的九大國度
+        </p>
+</div>
+<!-- Filter Bar & Relationship Legend -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pt-4 border-t border-outline-variant/50">
+<!-- Faction Filter Pills -->
+<div class="flex flex-wrap items-center gap-2 font-label text-xs" id="faction-filters">
+<button class="filter-pill px-3.5 py-1.5 rounded-lg bg-primary text-on-primary font-bold transition-all" data-faction="all" type="button">
+            全部陣營
+          </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant border border-outline-variant/70 hover:bg-surface-container-high hover:text-on-surface transition-all" data-faction="aesir" type="button">
+            阿薩神族 (Aesir)
+          </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant border border-outline-variant/70 hover:bg-surface-container-high hover:text-on-surface transition-all" data-faction="vanir" type="button">
+            華納神族 (Vanir)
+          </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant border border-outline-variant/70 hover:bg-surface-container-high hover:text-on-surface transition-all" data-faction="jotnar" type="button">
+            巨人與魔物 (Jötnar)
+          </button>
+</div>
+<!-- Relationship Legend -->
+<div class="flex flex-wrap items-center gap-5 font-label text-xs text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="w-5 h-0.5 bg-primary inline-block"></span>
+<span>血緣</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-5 h-0.5 bg-secondary inline-block"></span>
+<span>夫妻</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-5 h-0.5 border-t-2 border-dashed border-tertiary inline-block"></span>
+<span>結拜</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-5 h-0.5 bg-error inline-block"></span>
+<span>宿敵</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Upper Split Section: 12-column grid (Left 8 cols Network, Right 4 cols Dossier) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<!-- Left (8 cols): Interactive Character Relationship Network Canvas -->
+<div class="lg:col-span-8 bg-surface-container-low border border-outline-variant/70 rounded-lg relative overflow-hidden min-h-[540px] flex flex-col">
+<!-- Subtle Radial Glow -->
+<div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,rgba(232,193,118,0.08),transparent_65%)]"></div>
+<!-- Canvas Header -->
+<div class="relative z-10 flex items-center justify-between px-5 py-3.5 border-b border-outline-variant/40 bg-surface-container-low/80 backdrop-blur-sm">
+<div class="flex items-center gap-2 font-label text-xs tracking-wider text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">hub</span>
+<span>諸神關係星圖</span>
+</div>
+<span class="font-label text-[11px] text-outline">點擊節點檢視人物檔案</span>
+</div>
+<!-- Network Stage -->
+<div class="relative flex-1 w-full min-h-[480px]">
+<!-- SVG Relationship Lines -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" preserveaspectratio="none" viewbox="0 0 800 500">
+<!-- 奧丁 (400, 120) — 弗麗嘉 (250, 120) : 夫妻 (secondary) -->
+<line stroke="#a2d1b8" stroke-opacity="0.7" stroke-width="1.5" x1="400" x2="250" y1="120" y2="120"></line>
+<!-- 奧丁 (400, 120) — 索爾 (290, 230) : 父子 (primary) -->
+<line stroke="#e8c176" stroke-opacity="0.75" stroke-width="1.5" x1="400" x2="290" y1="120" y2="230"></line>
+<!-- 奧丁 (400, 120) — 洛基 (540, 220) : 結拜 (tertiary dashed) -->
+<path d="M 400 120 Q 485 135 540 220" fill="none" stroke="#a8caec" stroke-dasharray="5 4" stroke-opacity="0.8" stroke-width="1.5"></path>
+<!-- 奧丁 (400, 120) — 巴爾德 (400, 250) : 父子 -->
+<line stroke="#e8c176" stroke-opacity="0.5" stroke-width="1.2" x1="400" x2="400" y1="120" y2="250"></line>
+<!-- 奧丁 (400, 120) — 提爾 (170, 210) -->
+<line stroke="#e8c176" stroke-opacity="0.35" stroke-width="1" x1="400" x2="170" y1="120" y2="210"></line>
+<!-- 索爾 (290, 230) — 希芙 (170, 310) : 夫妻 -->
+<line stroke="#a2d1b8" stroke-opacity="0.6" stroke-width="1.2" x1="290" x2="170" y1="230" y2="310"></line>
+<!-- 索爾 (290, 230) — 耶夢加得 (320, 410) : 宿敵 (error) -->
+<path d="M 290 230 Q 260 325 320 410" fill="none" stroke="#ffb4ab" stroke-opacity="0.75" stroke-width="1.5"></path>
+<!-- 洛基 (540, 220) — 芬里爾 (540, 380) : 父子 (primary) -->
+<line stroke="#e8c176" stroke-opacity="0.7" stroke-width="1.5" x1="540" x2="540" y1="220" y2="380"></line>
+<!-- 洛基 (540, 220) — 耶夢加得 (320, 410) -->
+<line stroke="#e8c176" stroke-opacity="0.35" stroke-width="1" x1="540" x2="320" y1="220" y2="410"></line>
+<!-- 洛基 (540, 220) — 海拉 (660, 370) -->
+<line stroke="#e8c176" stroke-opacity="0.45" stroke-width="1" x1="540" x2="660" y1="220" y2="370"></line>
+<!-- 弗雷 (650, 120) — 弗蕾雅 (680, 220) -->
+<line stroke="#a2d1b8" stroke-opacity="0.5" stroke-width="1.2" x1="650" x2="680" y1="120" y2="220"></line>
+<!-- 巴爾德 (400, 250) — 霍德爾 (440, 340) -->
+<line stroke="#e8c176" stroke-opacity="0.4" stroke-width="1" x1="400" x2="440" y1="250" y2="340"></line>
+<!-- 海姆達爾 (110, 120) — 奧丁 (400, 120) -->
+<line stroke="#e8c176" stroke-opacity="0.25" stroke-width="1" x1="110" x2="250" y1="120" y2="120"></line>
+</svg>
+<!-- Relationship Badges -->
+<div class="pointer-events-none absolute left-[40.5%] top-[24%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-highest/90 border border-secondary/40 font-label text-[10px] text-secondary">夫妻</div>
+<div class="pointer-events-none absolute left-[43%] top-[35%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-highest/90 border border-primary/40 font-label text-[10px] text-primary">父子</div>
+<div class="pointer-events-none absolute left-[60%] top-[31%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-highest/90 border border-tertiary/40 font-label text-[10px] text-tertiary">結拜</div>
+<div class="pointer-events-none absolute left-[35%] top-[64%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-highest/90 border border-error/40 font-label text-[10px] text-error">宿敵</div>
+<div class="pointer-events-none absolute left-[67.5%] top-[60%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-highest/90 border border-primary/40 font-label text-[10px] text-primary">父子</div>
+<!-- Character Nodes -->
+<!-- 奧丁 (Selected) -->
+<button class="node-medallion selected absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1.5 group" data-faction="aesir" data-id="odin" style="left: 50%; top: 24%;" type="button">
+<div class="w-12 h-12 rounded-full bg-surface-container-high border-2 border-primary ring-4 ring-primary/20 flex items-center justify-center text-primary font-headline text-base font-bold shadow-lg">ᛟ</div>
+<span class="font-label text-xs font-bold text-primary bg-surface/90 px-2 py-0.5 rounded">奧丁</span>
+</button>
+<!-- 弗麗嘉 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="frigg" style="left: 31.25%; top: 24%;" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-primary/60 flex items-center justify-center text-primary font-headline text-sm">ᚠ</div>
+<span class="font-label text-[11px] text-on-surface bg-surface/80 px-1.5 py-0.5 rounded">弗麗嘉</span>
+</button>
+<!-- 海姆達爾 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="heimdall" style="left: 13.75%; top: 24%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-primary/50 flex items-center justify-center text-primary font-headline text-xs">ᚺ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">海姆達爾</span>
+</button>
+<!-- 提爾 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="tyr" style="left: 21.25%; top: 42%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-primary/50 flex items-center justify-center text-primary font-headline text-xs">ᛏ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">提爾</span>
+</button>
+<!-- 索爾 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="thor" style="left: 36.25%; top: 46%;" type="button">
+<div class="w-11 h-11 rounded-full bg-surface-container border border-primary/70 flex items-center justify-center text-primary font-headline text-sm font-bold">ᚦ</div>
+<span class="font-label text-[11px] text-on-surface bg-surface/80 px-1.5 py-0.5 rounded">索爾</span>
+</button>
+<!-- 希芙 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="sif" style="left: 21.25%; top: 62%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-primary/50 flex items-center justify-center text-primary font-headline text-xs">ᛊ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">希芙</span>
+</button>
+<!-- 巴爾德 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="baldr" style="left: 50%; top: 50%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-primary/50 flex items-center justify-center text-primary font-headline text-xs">ᛒ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">巴爾德</span>
+</button>
+<!-- 霍德爾 -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="aesir" data-id="hodr" style="left: 55%; top: 68%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-primary/50 flex items-center justify-center text-primary font-headline text-xs">ᚺ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">霍德爾</span>
+</button>
+<!-- 洛基 (Jötnar) -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="jotnar" data-id="loki" style="left: 67.5%; top: 44%;" type="button">
+<div class="w-11 h-11 rounded-full bg-surface-container border border-error/60 flex items-center justify-center text-error font-headline text-sm font-bold">ᛚ</div>
+<span class="font-label text-[11px] text-on-surface bg-surface/80 px-1.5 py-0.5 rounded">洛基</span>
+</button>
+<!-- 弗雷 (Vanir) -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="vanir" data-id="freyr" style="left: 81.25%; top: 24%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-secondary/60 flex items-center justify-center text-secondary font-headline text-xs">ᛜ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">弗雷</span>
+</button>
+<!-- 弗蕾雅 (Vanir) -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="vanir" data-id="freya" style="left: 85%; top: 44%;" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-secondary/60 flex items-center justify-center text-secondary font-headline text-sm">ᚠ</div>
+<span class="font-label text-[11px] text-on-surface bg-surface/80 px-1.5 py-0.5 rounded">弗蕾雅</span>
+</button>
+<!-- 耶夢加得 (Jötnar) -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="jotnar" data-id="jormungandr" style="left: 40%; top: 82%;" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-tertiary/60 flex items-center justify-center text-tertiary font-headline text-sm">ᛃ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">耶夢加得</span>
+</button>
+<!-- 芬里爾 (Jötnar) -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="jotnar" data-id="fenrir" style="left: 67.5%; top: 76%;" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-error/60 flex items-center justify-center text-error font-headline text-sm">ᚹ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">芬里爾</span>
+</button>
+<!-- 海拉 (Jötnar) -->
+<button class="node-medallion absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 group" data-faction="jotnar" data-id="hel" style="left: 82.5%; top: 74%;" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container border border-tertiary/60 flex items-center justify-center text-tertiary font-headline text-xs">ᚺ</div>
+<span class="font-label text-[11px] text-on-surface-variant bg-surface/80 px-1.5 py-0.5 rounded">海拉</span>
+</button>
+</div>
+</div>
+<!-- Right (4 cols): Selected Character Dossier Card -->
+<aside class="lg:col-span-4 bg-surface-container-low border border-outline-variant/70 rounded-lg p-6 flex flex-col justify-between space-y-6" id="dossier-card">
+<div class="space-y-5">
+<!-- Header -->
+<div class="flex items-start justify-between gap-4 pb-4 border-b border-outline-variant/50">
+<div class="space-y-1.5">
+<span class="inline-block font-label text-[11px] tracking-widest px-2.5 py-0.5 rounded bg-primary/15 text-primary border border-primary/30" id="dossier-faction">
+                阿薩神族
+              </span>
+<h2 class="font-headline text-2xl font-bold text-on-surface tracking-wide" id="dossier-title">奧丁 (Odin)</h2>
+<p class="font-label text-xs text-on-surface-variant tracking-wider" id="dossier-epithet">眾神之父・智慧與詩歌之王</p>
+</div>
+<div class="w-12 h-12 rounded-lg bg-surface-container border border-primary/40 flex items-center justify-center text-primary font-headline text-xl font-bold shrink-0" id="dossier-rune">
+              ᛟ
+            </div>
+</div>
+<!-- Biography -->
+<div class="space-y-2">
+<h3 class="font-label text-[11px] tracking-widest text-outline">人物誌</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed" id="dossier-bio">
+              阿斯嘉的最高統治者，獨眼智者。為求無上智慧，他曾自願獻祭右眼於密米爾之泉，並倒吊於世界樹九日九夜，終得盧恩文字之秘。身旁常伴雙鴉胡金與霧尼，時刻警惕諸神黃昏的降臨。
+            </p>
+</div>
+<!-- Relationships -->
+<div class="space-y-2.5">
+<h3 class="font-label text-[11px] tracking-widest text-outline">核心關係</h3>
+<div class="flex flex-wrap gap-2 font-label text-xs" id="dossier-relations">
+<span class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant/60 text-on-surface">弗麗嘉 (夫妻)</span>
+<span class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant/60 text-on-surface">索爾 (父子)</span>
+<span class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant/60 text-on-surface">洛基 (結拜)</span>
+</div>
+</div>
+</div>
+<!-- Appearances -->
+<div class="pt-4 border-t border-outline-variant/50 space-y-2.5">
+<h3 class="font-label text-[11px] tracking-widest text-outline">登場章節</h3>
+<div class="flex flex-wrap gap-2 font-label text-xs" id="dossier-chapters">
+<a class="px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">第 1 章</a>
+<a class="px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">第 3 章</a>
+<a class="px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">第 4 章</a>
+<a class="px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">第 23 章</a>
+<a class="px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">第 24 章</a>
+</div>
+</div>
+</aside>
+</section>
+<!-- Lower Section: Left/Center ~60% (7 cols) Yggdrasil Cosmology, Right ~40% (5 cols) Sacred Artifacts -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-4">
+<!-- Left/Center (7 cols): Three-Tier Yggdrasil Cosmology Diagram -->
+<div class="lg:col-span-7 bg-surface-container-low border border-outline-variant/70 rounded-lg p-6 md:p-8 space-y-6 relative overflow-hidden">
+<div class="flex items-center justify-between border-b border-outline-variant/50 pb-4">
+<h2 class="font-headline text-xl md:text-2xl font-bold text-on-surface tracking-wide">世界樹與九界圖譜</h2>
+<span class="font-label text-xs text-primary tracking-widest">YGGDRASIL</span>
+</div>
+<!-- Tree Trunk & Three Strata -->
+<div class="relative space-y-6">
+<!-- Central Vertical Trunk Line -->
+<div class="hidden md:block absolute left-1/2 top-4 bottom-4 w-px bg-gradient-to-b from-primary/50 via-outline-variant to-error/40 -translate-x-1/2 pointer-events-none"></div>
+<!-- Upper Tier -->
+<div class="relative space-y-2.5">
+<div class="flex items-center gap-2 font-label text-[11px] tracking-widest text-primary">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>上界・天穹枝椏</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 relative z-10">
+<div class="p-3.5 rounded-lg bg-surface-container border border-primary/30 hover:border-primary transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">阿斯嘉</div>
+<div class="font-label text-[11px] text-primary mb-1">Asgard</div>
+<p class="font-body text-xs text-on-surface-variant">阿薩神族之都，英靈殿所在地。</p>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container border border-secondary/30 hover:border-secondary transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">華納海姆</div>
+<div class="font-label text-[11px] text-secondary mb-1">Vanaheim</div>
+<p class="font-body text-xs text-on-surface-variant">掌管豐饒與魔法的華納神族故鄉。</p>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/60 transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">亞爾夫海姆</div>
+<div class="font-label text-[11px] text-on-surface-variant mb-1">Alfheim</div>
+<p class="font-body text-xs text-on-surface-variant">光明精靈棲息的璀璨國度。</p>
+</div>
+</div>
+</div>
+<!-- Middle Tier -->
+<div class="relative space-y-2.5">
+<div class="flex items-center gap-2 font-label text-[11px] tracking-widest text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-on-surface-variant"></span>
+<span>中界・塵世樹幹</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 relative z-10">
+<div class="p-3.5 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/60 transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">米德嘉</div>
+<div class="font-label text-[11px] text-on-surface-variant mb-1">Midgard</div>
+<p class="font-body text-xs text-on-surface-variant">人類居住的中庭世界，環海圍繞。</p>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container border border-tertiary/30 hover:border-tertiary transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">約頓海姆</div>
+<div class="font-label text-[11px] text-tertiary mb-1">Jotunheim</div>
+<p class="font-body text-xs text-on-surface-variant">霜巨人與山巨人的荒寒疆域。</p>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/60 transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">斯瓦塔爾法海姆</div>
+<div class="font-label text-[11px] text-on-surface-variant mb-1">Svartalfheim</div>
+<p class="font-body text-xs text-on-surface-variant">矮人鍛造諸神神器的地底國度。</p>
+</div>
+</div>
+</div>
+<!-- Lower Tier -->
+<div class="relative space-y-2.5">
+<div class="flex items-center gap-2 font-label text-[11px] tracking-widest text-error">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>下界・深淵根脈</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 relative z-10">
+<div class="p-3.5 rounded-lg bg-surface-container border border-tertiary/30 hover:border-tertiary transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">尼福爾海姆</div>
+<div class="font-label text-[11px] text-tertiary mb-1">Niflheim</div>
+<p class="font-body text-xs text-on-surface-variant">永恆寒冰與迷霧籠罩的原始極地。</p>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container border border-error/30 hover:border-error transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">穆斯貝爾海姆</div>
+<div class="font-label text-[11px] text-error mb-1">Muspelheim</div>
+<p class="font-body text-xs text-on-surface-variant">炎魔史爾特爾守護的熾熱火國。</p>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-error/60 transition-colors">
+<div class="font-headline font-bold text-sm text-on-surface">海爾海姆</div>
+<div class="font-label text-[11px] text-on-surface-variant mb-1">Helheim</div>
+<p class="font-body text-xs text-on-surface-variant">海拉掌管的亡靈冥界，冰冷寂靜。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right (5 cols): Sacred Artifacts Codex -->
+<div class="lg:col-span-5 bg-surface-container-low border border-outline-variant/70 rounded-lg p-6 md:p-8 space-y-6">
+<div class="flex items-center justify-between border-b border-outline-variant/50 pb-4">
+<h2 class="font-headline text-xl md:text-2xl font-bold text-on-surface tracking-wide">聖物與神器典籍</h2>
+<span class="font-label text-xs text-primary tracking-widest">ARTIFACTS</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Artifact 1 -->
+<article class="p-4 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/50 transition-colors flex flex-col justify-between space-y-3">
+<div class="space-y-2">
+<span class="inline-block font-label text-[10px] tracking-wider px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">斯瓦塔爾法海姆</span>
+<h3 class="font-headline font-bold text-base text-on-surface">雷神之鎚 (Mjolnir)</h3>
+<p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                矮人兄弟鍛造的無堅不摧之鎚，能召喚雷電並自動飛回索爾手中。
+              </p>
+</div>
+<a class="font-label text-xs text-primary hover:underline inline-flex items-center gap-1 pt-1" href="#">第 8 章 →</a>
+</article>
+<!-- Artifact 2 -->
+<article class="p-4 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/50 transition-colors flex flex-col justify-between space-y-3">
+<div class="space-y-2">
+<span class="inline-block font-label text-[10px] tracking-wider px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">斯瓦塔爾法海姆</span>
+<h3 class="font-headline font-bold text-base text-on-surface">永恆之槍 (Gungnir)</h3>
+<p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                奧丁的象徵神槍，槍尖刻有盧恩符文，擲出後必中目標。
+              </p>
+</div>
+<a class="font-label text-xs text-primary hover:underline inline-flex items-center gap-1 pt-1" href="#">第 7 章 →</a>
+</article>
+<!-- Artifact 3 -->
+<article class="p-4 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/50 transition-colors flex flex-col justify-between space-y-3">
+<div class="space-y-2">
+<span class="inline-block font-label text-[10px] tracking-wider px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">斯瓦塔爾法海姆</span>
+<h3 class="font-headline font-bold text-base text-on-surface">布里辛嘉曼項鍊 (Brísingamen)</h3>
+<p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                弗蕾雅的絕世黃金項鍊，散發如星辰般的魔力與誘人光輝。
+              </p>
+</div>
+<a class="font-label text-xs text-primary hover:underline inline-flex items-center gap-1 pt-1" href="#">第 11 章 →</a>
+</article>
+<!-- Artifact 4 -->
+<article class="p-4 rounded-lg bg-surface-container border border-outline-variant/60 hover:border-primary/50 transition-colors flex flex-col justify-between space-y-3">
+<div class="space-y-2">
+<span class="inline-block font-label text-[10px] tracking-wider px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">阿斯嘉</span>
+<h3 class="font-headline font-bold text-base text-on-surface">伊杜娜的青春金蘋果</h3>
+<p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                阿薩諸神維持永恆青春與神力的唯一泉源，由女神伊杜娜守護。
+              </p>
+</div>
+<a class="font-label text-xs text-primary hover:underline inline-flex items-center gap-1 pt-1" href="#">第 9 章 →</a>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 bg-surface dark:bg-surface border-t border-outline-variant dark:border-outline-variant mt-12">
+<div class="flex flex-col sm:flex-row justify-between items-center gap-4 max-w-3xl mx-auto px-8">
+<p class="font-label text-xs tracking-widest text-on-surface-variant">北歐神話史詩：從創世到諸神的黃昏</p>
+<div class="flex items-center gap-6 font-label text-xs tracking-widest">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors" href="#">上一章</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors" href="#">章節目錄</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors" href="#">下一章</a>
+</div>
+</div>
+</footer>
+<script>
+    const characters = {
+      odin: {
+        faction: "阿薩神族",
+        title: "奧丁 (Odin)",
+        epithet: "眾神之父・智慧與詩歌之王",
+        rune: "ᛟ",
+        bio: "阿斯嘉的最高統治者，獨眼智者。為求無上智慧，他曾自願獻祭右眼於密米爾之泉，並倒吊於世界樹九日九夜，終得盧恩文字之秘。身旁常伴雙鴉胡金與霧尼，時刻警惕諸神黃昏的降臨。",
+        relations: ["弗麗嘉 (夫妻)", "索爾 (父子)", "洛基 (結拜)"],
+        chapters: ["第 1 章", "第 3 章", "第 4 章", "第 23 章", "第 24 章"]
+      },
+      frigg: {
+        faction: "阿薩神族",
+        title: "弗麗嘉 (Frigg)",
+        epithet: "阿斯嘉天后・婚姻與預言女神",
+        rune: "ᚠ",
+        bio: "奧丁之妻，能預見萬物命運卻從不輕易吐露的睿智女神。她曾讓世間萬物起誓不傷害愛子巴爾德，卻獨漏了微不足道的槲寄生。",
+        relations: ["奧丁 (夫妻)", "巴爾德 (母子)", "霍德爾 (母子)"],
+        chapters: ["第 4 章", "第 18 章", "第 19 章"]
+      },
+      thor: {
+        faction: "阿薩神族",
+        title: "索爾 (Thor)",
+        epithet: "雷霆之神・阿斯嘉的守護者",
+        rune: "ᚦ",
+        bio: "奧丁與大地女神嬌德之子，手持雷神之鎚妙爾尼爾。性格豪爽剛烈，長年鎮守阿斯嘉邊境對抗霜巨人，與塵世巨蟒耶夢加得為宿命死敵。",
+        relations: ["奧丁 (父子)", "希芙 (夫妻)", "耶夢加得 (宿敵)"],
+        chapters: ["第 8 章", "第 12 章", "第 14 章", "第 24 章"]
+      },
+      loki: {
+        faction: "巨人與魔物",
+        title: "洛基 (Loki)",
+        epithet: "詭計之神・諸神黃昏的引信",
+        rune: "ᛚ",
+        bio: "霜巨人法布提之子，卻與奧丁結拜為義兄弟並居於阿斯嘉。他機智狡黠、擅長變形，既曾助諸神度過危機，最終亦因策劃巴爾德之死而與諸神徹底決裂。",
+        relations: ["奧丁 (結拜)", "芬里爾 (父子)", "耶夢加得 (父子)"],
+        chapters: ["第 7 章", "第 10 章", "第 18 章", "第 24 章"]
+      },
+      freya: {
+        faction: "華納神族",
+        title: "弗蕾雅 (Freya)",
+        epithet: "愛與美之女神・女武神之首",
+        rune: "ᚠ",
+        bio: "來自華納海姆的絕世女神，乘著雙貓拉動的戰車巡行九界。她不僅掌管愛與豐饒，更在戰場上挑選半數英勇陣亡的戰士前往她的殿堂。",
+        relations: ["弗雷 (兄妹)", "奧丁 (同盟)"],
+        chapters: ["第 6 章", "第 11 章", "第 15 章"]
+      },
+      fenrir: {
+        faction: "巨人與魔物",
+        title: "芬里爾 (Fenrir)",
+        epithet: "吞噬諸神的巨狼",
+        rune: "ᚹ",
+        bio: "洛基與女巨人安格爾伯達之子。因體型日漸龐大令諸神畏懼，被以矮人鍛造的魔法絲帶格萊普尼爾束縛，直到諸神黃昏才掙脫枷鎖吞噬奧丁。",
+        relations: ["洛基 (父子)", "提爾 (斷臂之仇)"],
+        chapters: ["第 13 章", "第 23 章", "第 24 章"]
+      }
+    };
+
+    const nodes = document.querySelectorAll('.node-medallion');
+    const filterPills = document.querySelectorAll('.filter-pill');
+
+    nodes.forEach(node => {
+      node.addEventListener('click', () => {
+        nodes.forEach(n => {
+          n.classList.remove('selected');
+          const circle = n.querySelector('div');
+          circle.classList.remove('ring-4', 'ring-primary/20', 'border-2');
+        });
+        node.classList.add('selected');
+        const circle = node.querySelector('div');
+        circle.classList.add('ring-4', 'ring-primary/20', 'border-2');
+
+        const id = node.dataset.id;
+        const data = characters[id] || {
+          faction: node.dataset.faction === 'vanir' ? '華納神族' : node.dataset.faction === 'jotnar' ? '巨人與魔物' : '阿薩神族',
+          title: node.querySelector('span').textContent,
+          epithet: "北歐神話史詩核心人物",
+          rune: circle.textContent,
+          bio: "此人物在《北歐神話史詩》九界歷史中扮演關鍵角色，其命運與諸神黃昏的預言緊密相連。",
+          relations: ["九界關聯人物"],
+          chapters: ["第 1 章", "第 24 章"]
+        };
+
+        document.getElementById('dossier-faction').textContent = data.faction;
+        document.getElementById('dossier-title').textContent = data.title;
+        document.getElementById('dossier-epithet').textContent = data.epithet;
+        document.getElementById('dossier-rune').textContent = data.rune;
+        document.getElementById('dossier-bio').textContent = data.bio;
+
+        document.getElementById('dossier-relations').innerHTML = data.relations
+          .map(r => `<span class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant/60 text-on-surface">${r}</span>`)
+          .join('');
+
+        document.getElementById('dossier-chapters').innerHTML = data.chapters
+          .map(c => `<a href="#" class="px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary hover:bg-primary hover:text-on-primary transition-colors">${c}</a>`)
+          .join('');
+      });
+    });
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary', 'font-bold');
+          p.classList.add('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant/70');
+        });
+        pill.classList.add('bg-primary', 'text-on-primary', 'font-bold');
+        pill.classList.remove('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant/70');
+
+        const faction = pill.dataset.faction;
+        nodes.forEach(node => {
+          if (faction === 'all' || node.dataset.faction === faction) {
+            node.classList.remove('dimmed');
+          } else {
+            node.classList.add('dimmed');
+          }
+        });
+      });
+    });
+  </script>
+</body></html>

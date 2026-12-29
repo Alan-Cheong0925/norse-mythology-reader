@@ -1,0 +1,22 @@
+{
+  "source": "Stitch project 1395353249255816312 / design system assets/5488071484349707882 + DESIGN.md",
+  "synced": "2026-12-29",
+  "themes": {
+    "night": { "canvas": "#0B101B", "surface": "#131B2E", "surfaceAlt": "#1A243C", "ink": "#EAE3D2", "gold": "#C9A45C" },
+    "parchment": { "canvas": "#F4ECD8", "surface": "#EFE4CA", "surfaceAlt": "#E5D7B8", "ink": "#2B241C", "gold": "#9A732E" },
+    "day": { "canvas": "#F8F7F4", "surface": "#FFFFFF", "surfaceAlt": "#F0EEE8", "ink": "#1A1E26", "gold": "#A37C35" }
+  },
+  "factions": { "aesir": "#C9A45C", "vanir": "#6E9B84", "jotnar": "#6C8EAD", "omen": "#B85D48" },
+  "fonts": { "serif": "Noto Serif TC", "sans": "Noto Sans TC" },
+  "typography": {
+    "display": "38px/1.35 700 0.04em",
+    "headlineLg": "28px/1.4 600 0.03em",
+    "headlineMd": "22px/1.45 600 0.02em",
+    "bodyReading": "18px/1.9 400 0.02em (16/18/20/22)",
+    "bodyUi": "14px/1.6 400",
+    "labelSm": "12px/1.4 500 0.08em"
+  },
+  "radius": { "default": "8px", "pill": "9999px" },
+  "spacing": { "xs": "0.25rem", "sm": "0.5rem", "md": "1rem", "lg": "1.5rem", "xl": "2.5rem" },
+  "readingColumnMaxWidth": "720px"
+}

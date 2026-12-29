@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>北歐神話史詩：從創世到諸神的黃昏 — 閱讀器</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-background": "#dee2f2",
+            "on-tertiary-fixed-variant": "#264a66",
+            "outline-variant": "#4e4639",
+            "surface-container-high": "#252a36",
+            "primary-fixed-dim": "#e8c176",
+            "error": "#ffb4ab",
+            "surface-tint": "#e8c176",
+            "on-primary-fixed": "#261900",
+            "tertiary-fixed-dim": "#a8caec",
+            "primary-fixed": "#ffdea4",
+            "on-secondary-container": "#91bfa7",
+            "on-error": "#690005",
+            "surface-container-lowest": "#090e19",
+            "outline": "#9a8f80",
+            "surface-container-highest": "#303541",
+            "secondary-container": "#234f3c",
+            "surface": "#0e131e",
+            "secondary": "#a2d1b8",
+            "surface-dim": "#0e131e",
+            "background": "#0e131e",
+            "on-error-container": "#ffdad6",
+            "surface-container-low": "#171b27",
+            "inverse-on-surface": "#2b303c",
+            "on-secondary-fixed": "#002114",
+            "surface-bright": "#343946",
+            "error-container": "#93000a",
+            "on-surface-variant": "#d1c5b4",
+            "on-primary": "#412d00",
+            "on-secondary-fixed-variant": "#234f3c",
+            "secondary-fixed": "#bdedd3",
+            "on-primary-fixed-variant": "#5d4200",
+            "on-tertiary-fixed": "#001d31",
+            "on-tertiary-container": "#1d415c",
+            "on-secondary": "#083826",
+            "secondary-fixed-dim": "#a2d1b8",
+            "surface-variant": "#303541",
+            "tertiary-fixed": "#cce5ff",
+            "primary": "#e8c176",
+            "inverse-surface": "#dee2f2",
+            "primary-container": "#c9a45c",
+            "tertiary": "#a8caec",
+            "surface-container": "#1b1f2b",
+            "tertiary-container": "#8badcd",
+            "on-tertiary": "#0a334e",
+            "on-surface": "#dee2f2",
+            "inverse-primary": "#775a19",
+            "on-primary-container": "#523a00"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Noto Serif TC",
+              "Noto Serif",
+              "serif"
+            ],
+            "display": [
+              "Noto Serif TC",
+              "Noto Serif",
+              "serif"
+            ],
+            "body": [
+              "Noto Serif TC",
+              "Noto Serif",
+              "serif"
+            ],
+            "label": [
+              "Noto Sans TC",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+    .rune-watermark {
+      user-select: none;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary/20 selection:text-primary">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-40 h-14 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center w-full h-full px-4 md:px-8 mx-auto">
+<!-- Left: Sidebar Collapse Toggle -->
+<div class="flex items-center gap-3">
+<button aria-label="切換側邊欄" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-200 active:scale-98" id="sidebarToggleBtn" type="button">
+<span class="material-symbols-outlined text-[20px] block">dock_to_left</span>
+</button>
+<span class="hidden lg:inline-block font-headline text-sm font-bold tracking-wider text-on-surface-variant/80">
+          北歐神話史詩
+        </span>
+</div>
+<!-- Center: 3-Tab View Switcher -->
+<nav aria-label="主導覽" class="hidden md:flex items-center gap-8 h-full">
+<a class="font-label text-xs tracking-widest text-primary dark:text-primary font-bold border-b-2 border-primary pb-1 pt-1 transition-all duration-200" href="#">
+          閱讀器
+        </a>
+<a class="font-label text-xs tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface pb-1 pt-1 transition-all duration-200" href="#">
+          故事時間線
+        </a>
+<a class="font-label text-xs tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface pb-1 pt-1 transition-all duration-200" href="#">
+          人物與九界圖鑑
+        </a>
+</nav>
+<!-- Right: Utility Cluster -->
+<div class="flex items-center gap-2 md:gap-3">
+<!-- Three-way Theme Switcher -->
+<div class="hidden sm:flex items-center bg-surface-container-low border border-outline-variant rounded-lg p-0.5 font-label text-[11px] tracking-wider">
+<button class="px-2.5 py-1 rounded-md bg-surface-container-high text-primary font-medium transition-all" type="button">暗夜</button>
+<button class="px-2.5 py-1 rounded-md text-on-surface-variant hover:text-on-surface transition-all" type="button">羊皮紙</button>
+<button class="px-2.5 py-1 rounded-md text-on-surface-variant hover:text-on-surface transition-all" type="button">日間</button>
+</div>
+<!-- Font Size Stepper -->
+<div class="flex items-center border border-outline-variant rounded-lg bg-surface-container-low font-label text-xs">
+<button class="px-2 py-1 text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface rounded-l-lg transition-all active:scale-98" id="fontDecrease" type="button">A-</button>
+<span class="w-px h-3.5 bg-outline-variant"></span>
+<button class="px-2 py-1 text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface rounded-r-lg transition-all active:scale-98" id="fontIncrease" type="button">A+</button>
+</div>
+<!-- Text-to-Speech Button -->
+<button class="hidden md:flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label text-xs tracking-wider transition-all duration-200 active:scale-98" type="button">
+<span class="material-symbols-outlined text-[16px]">volume_up</span>
+<span>朗讀 1.0x</span>
+</button>
+<!-- Bookmark Icon Button -->
+<button aria-label="書籤" class="p-1.5 rounded-lg text-primary hover:bg-surface-container-high transition-all duration-200 active:scale-98" type="button">
+<span class="material-symbols-outlined text-[20px] block" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+<!-- Search Trigger -->
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label text-xs tracking-wider transition-all duration-200 active:scale-98" type="button">
+<span class="material-symbols-outlined text-[16px]">search</span>
+<span class="hidden lg:inline">搜尋</span>
+<kbd class="hidden lg:inline-block text-[10px] px-1 py-0.5 rounded bg-surface-container-high text-on-surface-variant/80 font-label">⌘K</kbd>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Layout Shell -->
+<div class="flex min-h-[calc(100vh-3.5rem)]">
+<!-- Collapsible Left Sidebar (280px / w-72) -->
+<aside class="fixed left-0 top-14 bottom-0 w-72 z-30 bg-surface-container-low dark:bg-surface-container-low border-r border-outline-variant dark:border-outline-variant transition-transform duration-300 ease-out overflow-y-auto" id="leftSidebar">
+<div class="flex flex-col justify-between h-full p-6">
+<div class="space-y-6">
+<!-- Book Emblem & Title -->
+<div class="flex items-center gap-3 pb-4 border-b border-outline-variant/60">
+<div class="w-10 h-10 rounded-lg bg-surface-container border border-outline-variant flex items-center justify-center shrink-0">
+<span aria-hidden="true" class="font-headline text-primary text-lg tracking-widest">ᛟ</span>
+</div>
+<div>
+<h2 class="font-headline text-base font-bold text-on-surface dark:text-on-surface tracking-wide">
+                北歐神話史詩
+              </h2>
+<p class="font-label text-[11px] text-on-surface-variant tracking-wider mt-0.5">
+                從創世到諸神的黃昏
+              </p>
+</div>
+</div>
+<!-- Reading Progress -->
+<div class="space-y-2">
+<div class="flex justify-between items-center font-label text-xs tracking-wider">
+<span class="text-on-surface-variant">閱讀進度 4 / 24</span>
+<span class="text-primary font-medium">17%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 16.66%;"></div>
+</div>
+</div>
+<!-- Four Collapsible Era Groups -->
+<nav aria-label="章節目錄" class="space-y-3">
+<!-- Era 1: Expanded -->
+<div class="space-y-1.5">
+<button class="w-full flex items-center justify-between py-1.5 text-left font-label text-xs font-medium tracking-wider text-on-surface hover:text-primary transition-colors" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">auto_awesome</span>
+<span>第一紀元：創世與神王崛起</span>
+</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_less</span>
+</button>
+<!-- Chapters 01-06 -->
+<ul class="space-y-1 pl-2 pt-1">
+<li>
+<a class="flex items-center justify-between py-1.5 pr-2 rounded-r-md font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-200" href="#">
+<span class="truncate">01 起源的故事</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0">check</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-1.5 pr-2 rounded-r-md font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-200" href="#">
+<span class="truncate">02 萬物是如何形成的</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0">check</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-1.5 pr-2 rounded-r-md font-label text-xs tracking-wider text-primary dark:text-primary font-bold border-l-2 border-primary pl-3 bg-surface-container/60 transition-all duration-200" href="#">
+<span class="truncate">03 奧丁為智慧獻祭</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0">check</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-1.5 pr-2 rounded-r-md font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-200" href="#">
+<span class="truncate">04 詩歌蜜酒</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0">check</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-1.5 pr-2 rounded-r-md font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-200" href="#">
+<span class="truncate">05 阿斯嘉城牆的建造</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-1.5 pr-2 rounded-r-md font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-200" href="#">
+<span class="truncate">06 女武神與英靈殿</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Era 2: Collapsed -->
+<div class="pt-2 border-t border-outline-variant/40">
+<button class="w-full flex items-center justify-between py-1.5 text-left font-label text-xs tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">fort</span>
+<span>第二紀元：神器誕生與黃金冒險</span>
+</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<!-- Era 3: Collapsed -->
+<div class="pt-2 border-t border-outline-variant/40">
+<button class="w-full flex items-center justify-between py-1.5 text-left font-label text-xs tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>第三紀元：危機浮現與悲劇轉折</span>
+</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<!-- Era 4: Collapsed -->
+<div class="pt-2 border-t border-outline-variant/40">
+<button class="w-full flex items-center justify-between py-1.5 text-left font-label text-xs tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+<span>第四紀元：諸神的黃昏大結局</span>
+</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</nav>
+</div>
+<!-- Subtle Sidebar Footer -->
+<div class="pt-6 border-t border-outline-variant/40 text-center">
+<p class="font-label text-[11px] tracking-[0.2em] text-outline/60 rune-watermark">
+            ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ
+          </p>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-72 transition-all duration-300 ease-out" id="mainCanvas">
+<div class="max-w-[720px] mx-auto px-6 sm:px-8 py-16 md:py-20">
+<!-- Editorial Chapter Masthead -->
+<header class="text-center space-y-5 mb-14">
+<!-- Small Rune Ornament -->
+<div aria-hidden="true" class="text-primary/40 font-headline text-sm tracking-[0.35em] rune-watermark">
+            ᛟ ᚹ ᛉ
+          </div>
+<!-- Eyebrow -->
+<p class="font-label text-xs tracking-[0.2em] text-primary uppercase">
+            第一紀元・第三章
+          </p>
+<!-- Chapter Title -->
+<h1 class="font-headline text-3xl sm:text-4xl font-bold tracking-[0.04em] leading-[1.35] text-on-surface">
+            奧丁為智慧獻祭
+          </h1>
+<!-- Thin Hairline Divider with Small Diamond Ornament -->
+<div class="flex items-center justify-center gap-4 pt-2">
+<span class="h-px w-16 bg-outline-variant"></span>
+<span class="w-1.5 h-1.5 rotate-45 border border-primary/70"></span>
+<span class="h-px w-16 bg-outline-variant"></span>
+</div>
+<!-- Meta & Bookmark Status -->
+<div class="flex items-center justify-center gap-4 font-label text-xs tracking-wider text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+              約 6 分鐘
+            </span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1 text-primary/90">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+              已加入書籤
+            </span>
+</div>
+</header>
+<!-- Literary Narrative Body -->
+<article class="relative text-[18px] leading-[1.9] tracking-[0.01em] text-on-surface/95 space-y-7" id="readingBody">
+<p>
+            在阿斯嘉特的金碧輝煌之外，九界的邊陲仍籠罩在未解的迷霧與古老的預言之中。眾神之父<button class="border-b border-dashed border-primary/60 hover:border-primary text-on-surface hover:text-primary transition-colors" type="button">奧丁</button>端坐於至高王座「希利德斯凱爾夫」之上，他的雙眼能俯瞰九界萬物，卻唯獨看不透命運盡頭那場燃燒天地的烈焰。為了尋求足以對抗末日的深邃智慧，他決定隻身離開神域，踏上前往巨人國度<button class="border-b border-dashed border-primary/60 hover:border-primary text-on-surface hover:text-primary transition-colors" type="button">約頓海姆</button>的孤寂旅程。
+          </p>
+<p>
+            他披上灰藍色的旅人斗篷，壓低寬邊帽檐，掩去神王的威儀，宛如一名尋常的流浪者。風雪在荒原上呼嘯，冰霜巨人領地的山巒如劍戟般刺向蒼穹。奧丁沿著古老的足跡前行，直到天地盡頭那株支撐著宇宙的巨木——<button class="border-b border-dashed border-primary/60 hover:border-primary text-on-surface hover:text-primary transition-colors" type="button">世界樹</button>伊格德拉西爾的龐大樹根出現在眼前。在盤根錯節的幽暗深處，靜靜流淌著一口散發微光的泉水。
+          </p>
+<p class="relative">
+            這便是<button class="border-b border-dashed border-primary text-primary font-medium hover:bg-primary/10 px-0.5 rounded-sm transition-colors" id="mimirTrigger" type="button">米密爾之井</button>，傳說中蘊含著宇宙誕生以來一切知識與預見未來的智慧之泉。守護泉水的智者米密爾坐在井畔，他的眼神如同深淵般平靜，早已洞悉來者的身份與來意。當奧丁請求飲下一口泉水時，米密爾並未動怒，只是緩緩舉起那隻由野牛角製成的號角「加拉爾」，平靜地提出了代價。
+
+            <!-- Open Floating Inline Lore Popover Card -->
+<span class="block mt-4 mb-6 md:mb-4 md:mt-3 md:ml-auto md:w-[420px] rounded-lg bg-surface-container border border-outline-variant p-5 shadow-[0_12px_32px_rgba(0,0,0,0.45)] z-20" id="lorePopover">
+<span class="flex items-start justify-between gap-3 mb-2.5">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-label tracking-wider bg-surface-container-high text-tertiary border border-tertiary/30">
+                  九界聖地・約頓海姆
+                </span>
+<button aria-label="關閉註解" class="text-on-surface-variant hover:text-on-surface transition-colors" id="closePopoverBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</span>
+<span class="block font-headline text-base font-bold text-primary mb-2">
+                米密爾之井 (Mímisbrunnr)
+              </span>
+<span class="block font-body text-sm leading-relaxed text-on-surface-variant mb-4">
+                位於世界樹伸向約頓海姆的樹根之下，由智慧巨人米密爾守護的聖泉。奧丁曾在此獻出自己的一隻眼睛，只為換取飲下一口泉水、洞悉宇宙奧秘與命運的無上智慧。
+              </span>
+<span class="flex items-center gap-2 pt-3 border-t border-outline-variant/60">
+<span class="font-label text-[11px] text-outline tracking-wider">相關章節：</span>
+<a class="font-label text-[11px] px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary border border-primary/30 hover:bg-primary/15 transition-colors" href="#">
+                  第 3 章
+                </a>
+<a class="font-label text-[11px] px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant hover:text-on-surface hover:border-outline transition-colors" href="#">
+                  第 23 章
+                </a>
+</span>
+</span>
+</p>
+<p>
+            「凡欲得無上之智者，必先捨棄所愛之物。」米密爾的聲音在樹根間迴盪。奧丁沒有絲毫猶豫。他深知，若想在諸神的黃昏來臨前為阿斯嘉特尋得一線生機，這點犧牲微不足道。他親手摘下自己的一隻右眼，將其輕輕投入清澈見底的泉水之中。
+          </p>
+<p>
+            那隻眼睛沉入井底，彷彿化作了一顆永恆閃耀的星辰。隨後，奧丁接過號角，將冰冷而甘冽的泉水一飲而盡。霎時間，九界的過去與未來如潮水般湧入他的腦海——他看見了巨人的興衰、盧恩文字的奧秘，也看見了終焉之日那不可逆轉的宿命。從此，眾神之父少了一隻眼，卻擁有了洞穿幽冥與命運的目光。
+          </p>
+</article>
+<!-- End-of-Chapter Spoiler-Protected Accordion Card -->
+<section class="mt-14">
+<div class="rounded-lg bg-surface-container-low border border-outline-variant overflow-hidden">
+<button aria-expanded="false" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-surface-container transition-colors" id="spoilerToggle" type="button">
+<span class="flex items-center gap-2.5 font-label text-sm font-medium tracking-wider text-on-surface">
+<span>⚡ 本章關鍵事件與末日伏筆</span>
+</span>
+<span class="flex items-center gap-2">
+<span class="font-label text-[11px] tracking-wider px-2.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant">
+                  防劇透折疊・點擊展開
+                </span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant transition-transform duration-200" id="spoilerChevron">expand_more</span>
+</span>
+</button>
+<div class="hidden px-5 pb-5 pt-2 border-t border-outline-variant/60 space-y-3 font-body text-sm leading-relaxed text-on-surface-variant" id="spoilerContent">
+<p>
+<strong class="text-primary font-medium">關鍵事件：</strong>奧丁以右眼作為代價，飲下米密爾之井的泉水，獲得了預見未來的智慧，也因此成為「獨眼之神」。
+              </p>
+<p>
+<strong class="text-error/90 font-medium">末日伏筆：</strong>米密爾之井不僅記錄了過去，也映照出「諸神的黃昏」的必然性；在後續的華納神族戰爭後，米密爾的頭顱仍將成為奧丁最重要的預言顧問。
+              </p>
+</div>
+</div>
+</section>
+<!-- Bottom Chapter Footer Controls -->
+<footer class="mt-16 pt-8 border-t border-outline-variant dark:border-outline-variant">
+<div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+<a class="font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-all duration-200" href="#">
+              ← 上一章：萬物是如何形成的
+            </a>
+<button class="px-5 py-2.5 rounded-lg bg-primary text-on-primary font-label text-xs font-bold tracking-wider hover:bg-primary-fixed-dim transition-all duration-200 active:scale-98" id="markReadBtn" type="button">
+              ✓ 標記本章已讀
+            </button>
+<a class="font-label text-xs tracking-wider text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-all duration-200" href="#">
+              下一章：詩歌蜜酒 →
+            </a>
+</div>
+</footer>
+</div>
+</main>
+</div>
+<script>
+    // Sidebar collapse toggle
+    const sidebarToggleBtn = document.getElementById('sidebarToggleBtn');
+    const leftSidebar = document.getElementById('leftSidebar');
+    const mainCanvas = document.getElementById('mainCanvas');
+    let sidebarOpen = true;
+
+    sidebarToggleBtn.addEventListener('click', () => {
+      sidebarOpen = !sidebarOpen;
+      if (sidebarOpen) {
+        leftSidebar.classList.remove('-translate-x-full');
+        mainCanvas.classList.add('md:ml-72');
+      } else {
+        leftSidebar.classList.add('-translate-x-full');
+        mainCanvas.classList.remove('md:ml-72');
+      }
+    });
+
+    // Spoiler accordion toggle
+    const spoilerToggle = document.getElementById('spoilerToggle');
+    const spoilerContent = document.getElementById('spoilerContent');
+    const spoilerChevron = document.getElementById('spoilerChevron');
+
+    spoilerToggle.addEventListener('click', () => {
+      const isExpanded = spoilerToggle.getAttribute('aria-expanded') === 'true';
+      spoilerToggle.setAttribute('aria-expanded', String(!isExpanded));
+      spoilerContent.classList.toggle('hidden');
+      spoilerChevron.style.transform = isExpanded ? 'rotate(0deg)' : 'rotate(180deg)';
+    });
+
+    // Lore popover toggle
+    const mimirTrigger = document.getElementById('mimirTrigger');
+    const lorePopover = document.getElementById('lorePopover');
+    const closePopoverBtn = document.getElementById('closePopoverBtn');
+
+    mimirTrigger.addEventListener('click', () => {
+      lorePopover.classList.toggle('hidden');
+    });
+
+    closePopoverBtn.addEventListener('click', () => {
+      lorePopover.classList.add('hidden');
+    });
+
+    // Font size stepper
+    const readingBody = document.getElementById('readingBody');
+    const fontDecrease = document.getElementById('fontDecrease');
+    const fontIncrease = document.getElementById('fontIncrease');
+    const fontSizes = [16, 18, 20, 22];
+    let currentSizeIndex = 1;
+
+    fontDecrease.addEventListener('click', () => {
+      if (currentSizeIndex > 0) {
+        currentSizeIndex--;
+        readingBody.style.fontSize = fontSizes[currentSizeIndex] + 'px';
+      }
+    });
+
+    fontIncrease.addEventListener('click', () => {
+      if (currentSizeIndex < fontSizes.length - 1) {
+        currentSizeIndex++;
+        readingBody.style.fontSize = fontSizes[currentSizeIndex] + 'px';
+      }
+    });
+  </script>
+</body></html>

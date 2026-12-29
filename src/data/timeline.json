@@ -1,0 +1,14 @@
+[
+  { "id": "c-frey-sword", "fromChapter": 12, "toChapter": 24, "label": "失去神劍・終戰伏筆", "description": "弗雷為娶格爾達送出魔法劍，終局只能以鹿角迎戰火巨人蘇爾特而戰死。", "category": "artifact" },
+  { "id": "c-loki-children", "fromChapter": 17, "toChapter": 18, "label": "巨狼成長・提爾斷手", "description": "洛基的三個怪物子女被諸神察覺，芬里爾必須被縛，提爾因此失去右手。", "category": "kin" },
+  { "id": "c-fenrir-ragnarok", "fromChapter": 18, "toChapter": 24, "label": "巨狼掙脫・宿命決戰", "description": "格萊普尼爾魔索只能暫時困住芬里爾，終局他將掙脫並吞下奧丁。", "category": "ragnarok" },
+  { "id": "c-jormungandr", "fromChapter": 15, "toChapter": 24, "label": "垂釣之蛇・終局對決", "description": "索爾釣起世界之蛇卻未能殺死，兩者在終局同歸於盡。", "category": "ragnarok" },
+  { "id": "c-balder-death", "fromChapter": 20, "toChapter": 22, "label": "弒神之罪・酷刑降臨", "description": "巴爾德之死的真兇洛基終被縛於洞窟，受毒蛇滴毒之刑。", "category": "kin" },
+  { "id": "c-loki-bound", "fromChapter": 22, "toChapter": 24, "label": "黃昏導火線", "description": "洛基的鎖鏈在末日之日崩斷，他率領亡靈之舟加入敵陣。", "category": "ragnarok" },
+  { "id": "c-valkyrie", "fromChapter": 6, "toChapter": 24, "label": "英靈集結・最後一戰", "description": "女武神挑選的英靈們將在終局之戰隨奧丁出陣。", "category": "ragnarok" },
+  { "id": "c-mimir-eye", "fromChapter": 3, "toChapter": 23, "label": "獻祭的代價・預見之眼", "description": "奧丁以右眼換得的智慧，使他提早洞悉末日，並布下維達爾這一著復仇棋子。", "category": "oath" },
+  { "id": "c-wall-oath", "fromChapter": 5, "toChapter": 24, "label": "背棄誓約・秩序鬆動", "description": "諸神違背與石匠的誓約，埋下往後誓言崩壞的種子。", "category": "oath" },
+  { "id": "c-origin-giants", "fromChapter": 1, "toChapter": 24, "label": "創世之仇・巨人復歸", "description": "尤彌爾被弒的舊恨流傳在巨人血脈中，終局之戰是這份仇恨的總結。", "category": "ragnarok" },
+  { "id": "c-vidar", "fromChapter": 23, "toChapter": 24, "label": "沉默之子・撕開狼口", "description": "維達爾在終局之戰中撕開芬里爾的巨口，為父親復仇。", "category": "ragnarok" },
+  { "id": "c-hoder-balder", "fromChapter": 19, "toChapter": 20, "label": "不祥預兆・噩夢成真", "description": "巴爾德的噩夢預示他即將死去，弗麗嘉的努力終究無法挽回。", "category": "ragnarok" }
+]

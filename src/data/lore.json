@@ -1,0 +1,26 @@
+[
+  { "id": "asgard", "name": "阿斯嘉", "nameEn": "Asgard", "category": "realm", "tier": "upper", "originRealm": "上層界域", "description": "阿薩神族之都，英靈殿與眾神宮殿的所在地，以高聳城牆抵禦巨人。", "aliases": [], "chapters": [1, 2, 5, 6, 24] },
+  { "id": "vanaheim", "name": "華納海姆", "nameEn": "Vanaheim", "category": "realm", "tier": "upper", "originRealm": "上層界域", "description": "掌管豐饒與魔法的華納神族故鄉。", "aliases": [], "chapters": [4, 11, 12] },
+  { "id": "alfheim", "name": "亞爾夫海姆", "nameEn": "Alfheim", "category": "realm", "tier": "upper", "originRealm": "上層界域", "description": "光明精靈棲息的璀璨國度，由弗雷統轄。", "aliases": [], "chapters": [12] },
+  { "id": "midgard", "name": "米德嘉", "nameEn": "Midgard", "category": "realm", "tier": "middle", "originRealm": "中層界域", "description": "人類居住的中庭世界，由尤彌爾的眉毛築成圍牆，外環繞世界之蛇。", "aliases": [], "chapters": [1, 2, 6, 15, 24] },
+  { "id": "jotunheim", "name": "約頓海姆", "nameEn": "Jotunheim", "category": "realm", "tier": "middle", "originRealm": "中層界域", "description": "霜巨人與山巨人的荒寒疆域，世界樹的一條根伸向此地。", "aliases": ["巨人之地"], "chapters": [3, 4, 10, 13, 14, 16] },
+  { "id": "svartalfheim", "name": "斯瓦塔爾法海姆", "nameEn": "Svartalfheim", "category": "realm", "tier": "middle", "originRealm": "中層界域", "description": "矮人鍛造諸神神器的地底國度。", "aliases": ["矮人之地"], "chapters": [7, 8, 11, 18] },
+  { "id": "niflheim", "name": "尼福爾海姆", "nameEn": "Niflheim", "category": "realm", "tier": "lower", "originRealm": "下層界域", "description": "永恆寒冰與迷霧籠罩的原始極地，十一條冰河自此流出。", "aliases": [], "chapters": [1, 5, 17, 19, 20] },
+  { "id": "muspelheim", "name": "穆斯貝爾海姆", "nameEn": "Muspelheim", "category": "realm", "tier": "lower", "originRealm": "下層界域", "description": "火巨人蘇爾特守護的熾熱火國，其火花化為日月星辰，終局將焚盡世界。", "aliases": [], "chapters": [1, 2, 24] },
+  { "id": "helheim", "name": "海爾海姆", "nameEn": "Helheim", "category": "realm", "tier": "lower", "originRealm": "下層界域", "description": "海拉掌管的亡靈冥界，冰冷寂靜。", "aliases": [], "chapters": [17, 19, 20, 24] },
+
+  { "id": "yggdrasil", "name": "世界樹", "nameEn": "Yggdrasil", "category": "sacred_site", "originRealm": "宇宙中軸", "description": "貫穿九界的巨大梣樹，三條樹根分別伸向阿斯嘉、約頓海姆與尼福爾海姆，是宇宙秩序的支柱。", "aliases": ["伊格德拉西爾"], "chapters": [2, 3, 6, 23, 24] },
+  { "id": "mimirs-well", "name": "米密爾之井", "nameEn": "Mímisbrunnr", "category": "sacred_site", "originRealm": "約頓海姆", "description": "位於世界樹伸向約頓海姆的樹根之下，由智慧巨人米密爾守護。奧丁曾在此獻出一隻眼睛，只為換取飲下一口泉水、洞悉宇宙奧祕與命運的無上智慧。", "aliases": ["智慧之井"], "chapters": [3, 23] },
+  { "id": "ginnungagap", "name": "金倫加鴻溝", "nameEn": "Ginnungagap", "category": "sacred_site", "originRealm": "宇宙起源", "description": "世界誕生之前，介於冰與火之間的無底空虛，萬物自此而生。", "aliases": ["原初鴻溝"], "chapters": [1] },
+  { "id": "valhalla", "name": "英靈殿", "nameEn": "Valhalla", "category": "sacred_site", "originRealm": "阿斯嘉", "description": "奧丁在阿斯嘉的殿堂，以金盾為瓦，長矛為椽，共有五百四十扇門，收容英勇戰死的戰士。", "aliases": ["瓦爾哈拉"], "chapters": [6, 16, 23, 24] },
+  { "id": "bifrost", "name": "彩虹橋", "nameEn": "Bifröst", "category": "sacred_site", "originRealm": "阿斯嘉", "description": "連接阿斯嘉與米德嘉的燃燒彩橋，由海姆達爾守衛。", "aliases": ["比弗羅斯特"], "chapters": [2, 24] },
+
+  { "id": "mjolnir", "name": "雷神之鎚", "nameEn": "Mjolnir", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "矮人兄弟布洛克與辛德里所鍛造的無堅不摧之鎚，能召喚雷電並自動飛回索爾手中。", "aliases": ["妙爾尼爾"], "chapters": [5, 8, 13, 14, 15, 16, 21, 24] },
+  { "id": "gungnir", "name": "永恆之槍", "nameEn": "Gungnir", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "矮人伊瓦迪之子鍛造的奧丁神槍，槍尖刻有盧恩符文，擲出後必中目標。", "aliases": ["昆古尼爾"], "chapters": [7, 8, 23, 24] },
+  { "id": "brisingamen", "name": "布里辛嘉曼項鍊", "nameEn": "Brísingamen", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "弗蕾雅的絕世黃金項鍊，散發如星辰般的魔力與誘人光輝。", "aliases": [], "chapters": [11, 13] },
+  { "id": "idunas-apples", "name": "青春金蘋果", "nameEn": "Apples of Iduna", "category": "artifact", "originRealm": "阿斯嘉", "description": "阿薩諸神維持永恆青春與神力的唯一泉源，由女神伊杜娜守護。", "aliases": ["伊杜娜的金蘋果", "金蘋果"], "chapters": [9] },
+  { "id": "freys-sword", "name": "弗雷的魔法劍", "nameEn": "Frey's Sword", "category": "artifact", "originRealm": "華納海姆", "description": "能自行揮舞作戰的神劍，弗雷將它送給僕人史基尼爾，換得與格爾達的婚約。", "aliases": ["魔法劍", "神劍"], "chapters": [12, 21, 24] },
+  { "id": "mead-of-poetry", "name": "詩歌蜜酒", "nameEn": "Mead of Poetry", "category": "artifact", "originRealm": "約頓海姆", "description": "以智者克瓦希爾的血釀成，飲者皆得詩才與智慧。", "aliases": ["魔法蜜酒"], "chapters": [4] },
+  { "id": "gjallarhorn", "name": "加拉爾號角", "nameEn": "Gjallarhorn", "category": "artifact", "originRealm": "阿斯嘉", "description": "海姆達爾持有的號角，終局之日吹響以召集諸神。", "aliases": ["黃昏號角"], "chapters": [2, 3, 6, 24] },
+  { "id": "gleipnir", "name": "格萊普尼爾魔索", "nameEn": "Gleipnir", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "以貓步聲、女人鬚、山根等不存在之物編成的纖細魔索，用以束縛芬里爾。", "aliases": ["魔索"], "chapters": [18] }
+]

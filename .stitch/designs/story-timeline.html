@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>史詩脈絡與因果時間線 — 北歐神話史詩</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-background": "#dee2f2",
+            "on-tertiary-container": "#1d415c",
+            "on-primary-container": "#523a00",
+            "on-secondary-container": "#91bfa7",
+            "on-tertiary": "#0a334e",
+            "secondary": "#a2d1b8",
+            "on-secondary-fixed-variant": "#234f3c",
+            "surface-variant": "#303541",
+            "inverse-surface": "#dee2f2",
+            "primary-container": "#c9a45c",
+            "secondary-fixed": "#bdedd3",
+            "primary": "#e8c176",
+            "primary-fixed-dim": "#e8c176",
+            "surface-bright": "#343946",
+            "error": "#ffb4ab",
+            "inverse-primary": "#775a19",
+            "surface-container-highest": "#303541",
+            "on-surface-variant": "#d1c5b4",
+            "on-tertiary-fixed-variant": "#264a66",
+            "secondary-fixed-dim": "#a2d1b8",
+            "on-primary": "#412d00",
+            "surface": "#0e131e",
+            "tertiary": "#a8caec",
+            "tertiary-container": "#8badcd",
+            "on-error-container": "#ffdad6",
+            "on-secondary": "#083826",
+            "surface-dim": "#0e131e",
+            "surface-container": "#1b1f2b",
+            "outline": "#9a8f80",
+            "surface-tint": "#e8c176",
+            "outline-variant": "#4e4639",
+            "on-surface": "#dee2f2",
+            "on-primary-fixed-variant": "#5d4200",
+            "inverse-on-surface": "#2b303c",
+            "on-error": "#690005",
+            "surface-container-low": "#171b27",
+            "on-primary-fixed": "#261900",
+            "error-container": "#93000a",
+            "secondary-container": "#234f3c",
+            "surface-container-high": "#252a36",
+            "tertiary-fixed": "#cce5ff",
+            "on-tertiary-fixed": "#001d31",
+            "background": "#0e131e",
+            "primary-fixed": "#ffdea4",
+            "surface-container-lowest": "#090e19",
+            "tertiary-fixed-dim": "#a8caec",
+            "on-secondary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Noto Serif TC",
+              "Noto Serif"
+            ],
+            "display": [
+              "Noto Serif TC",
+              "Noto Serif"
+            ],
+            "body": [
+              "Noto Serif TC",
+              "Noto Serif"
+            ],
+            "label": [
+              "Noto Sans TC",
+              "Noto Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Noto Serif TC', serif;
+    }
+    .font-label {
+      font-family: 'Noto Sans TC', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+    .node-selected {
+      border-color: #e8c176 !important;
+      box-shadow: 0 0 24px rgba(232, 193, 118, 0.14), inset 0 0 0 1px rgba(232, 193, 118, 0.35);
+      background-color: #1f2535 !important;
+    }
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -24;
+      }
+    }
+    .causal-arc {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 2.4s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col selection:bg-primary/20 selection:text-primary">
+<header class="sticky top-0 w-full z-40 h-14 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center w-full h-full px-4 md:px-8 mx-auto">
+<div class="flex items-center gap-3">
+<button aria-label="開啟目錄側欄" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 active:scale-95" id="sidebar-toggle" type="button">
+<span class="material-symbols-outlined text-xl">menu_book</span>
+</button>
+<a class="flex items-center gap-2.5 group" href="#">
+<span aria-hidden="true" class="text-primary text-lg leading-none select-none font-headline">ᛟ</span>
+<span class="font-headline text-lg font-bold tracking-wider text-on-surface dark:text-on-surface">北歐神話史詩</span>
+</a>
+</div>
+<nav aria-label="主導覽" class="hidden md:flex items-center gap-8 h-full">
+<a class="font-label text-xs tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-all duration-200 py-1" href="#">閱讀器</a>
+<a class="font-label text-xs tracking-widest text-primary dark:text-primary font-bold border-b-2 border-primary pb-1 pt-1" href="#">故事時間線</a>
+<a class="font-label text-xs tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface transition-all duration-200 py-1" href="#">人物與九界圖鑑</a>
+</nav>
+<div class="flex items-center gap-1 md:gap-2">
+<div class="hidden sm:flex items-center gap-1 px-2 py-1 rounded-lg bg-surface-container-low border border-outline-variant/60">
+<span class="material-symbols-outlined text-base text-on-surface-variant">palette</span>
+<span class="font-label text-[11px] tracking-wider text-primary font-medium">暗夜</span>
+<span class="text-outline-variant text-[10px]">/</span>
+<span class="font-label text-[11px] tracking-wider text-on-surface-variant hover:text-on-surface cursor-pointer">羊皮紙</span>
+<span class="text-outline-variant text-[10px]">/</span>
+<span class="font-label text-[11px] tracking-wider text-on-surface-variant hover:text-on-surface cursor-pointer">日間</span>
+</div>
+<button class="hidden lg:flex items-center gap-1 px-2 py-1 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-base">format_size</span>
+<span class="font-label text-[11px] tracking-wider">A- | A+</span>
+</button>
+<button class="hidden lg:flex items-center gap-1 px-2 py-1 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-base">volume_up</span>
+<span class="font-label text-[11px] tracking-wider">朗讀 1.0x</span>
+</button>
+<button aria-label="書籤" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-lg">bookmark</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-container-low border border-outline-variant/60 text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-base">search</span>
+<span class="font-label text-[11px] tracking-wider hidden sm:inline">搜尋 ⌘K</span>
+</button>
+</div>
+</div>
+</header>
+<aside class="fixed left-0 top-14 bottom-0 w-72 z-30 bg-surface-container-low dark:bg-surface-container-low border-r border-outline-variant dark:border-outline-variant transform -translate-x-full transition-transform duration-300 ease-out" id="side-drawer">
+<div class="flex flex-col justify-between h-full p-6">
+<div>
+<div class="flex items-center justify-between mb-6 pb-4 border-b border-outline-variant/60">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary font-headline font-bold">ᛟ</div>
+<div>
+<div class="font-headline text-base font-bold text-on-surface dark:text-on-surface">北歐神話史詩</div>
+<div class="font-label text-xs tracking-wider text-on-surface-variant">閱讀進度 4 / 24</div>
+</div>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" id="sidebar-close" type="button">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+</div>
+<nav aria-label="紀元目錄" class="space-y-3">
+<a class="flex items-center gap-3 py-2 text-primary dark:text-primary font-bold border-l-2 border-primary pl-3 text-sm font-label tracking-wider hover:bg-surface-container-high rounded-r-lg transition-all duration-200" href="#era-1">
+<span class="material-symbols-outlined text-lg">auto_awesome</span>
+<span>創世與諸神誕生</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-on-surface-variant pl-3 text-sm font-label tracking-wider hover:bg-surface-container-high hover:text-on-surface rounded-r-lg transition-all duration-200" href="#era-2">
+<span class="material-symbols-outlined text-lg">fort</span>
+<span>阿斯加德的黃金時代</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-on-surface-variant pl-3 text-sm font-label tracking-wider hover:bg-surface-container-high hover:text-on-surface rounded-r-lg transition-all duration-200" href="#era-3">
+<span class="material-symbols-outlined text-lg">visibility</span>
+<span>陰謀與諸神的考驗</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-on-surface-variant pl-3 text-sm font-label tracking-wider hover:bg-surface-container-high hover:text-on-surface rounded-r-lg transition-all duration-200" href="#era-4">
+<span class="material-symbols-outlined text-lg">local_fire_department</span>
+<span>諸神的黃昏與重生</span>
+</a>
+</nav>
+</div>
+<div class="pt-4 border-t border-outline-variant/60">
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden mb-2">
+<div class="bg-primary h-full w-1/6 rounded-full"></div>
+</div>
+<p class="font-label text-[11px] tracking-wider text-on-surface-variant">已完成 4 章・共 24 章</p>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex flex-col">
+<section class="w-full border-b border-outline-variant/50 bg-surface-container-lowest/60">
+<div class="max-w-[1440px] mx-auto px-4 md:px-8 py-8 md:py-10">
+<div class="flex flex-col gap-3 mb-6">
+<div class="flex items-center gap-2 text-primary/70 font-headline text-sm tracking-[0.25em] select-none">
+<span>ᚦ</span><span>ᚢ</span><span>ᚱ</span><span>ᛁ</span><span>ᛊ</span><span>ᚨ</span><span>ᛉ</span>
+<span class="font-label text-[11px] tracking-[0.18em] text-outline ml-1">CHRONICLE &amp; CAUSALITY</span>
+</div>
+<h1 class="font-headline text-3xl md:text-4xl font-bold tracking-wide text-on-surface">史詩脈絡與因果時間線</h1>
+<p class="font-body text-sm md:text-base text-on-surface-variant max-w-2xl leading-relaxed">
+            縱覽四大紀元二十四章，追蹤從創世延燒至諸神黃昏的宿命伏筆
+          </p>
+</div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pt-4 border-t border-outline-variant/40">
+<div class="flex flex-wrap items-center gap-2" id="era-filters">
+<button class="era-pill px-3.5 py-1.5 rounded-lg font-label text-xs tracking-wider bg-primary text-on-primary font-bold transition-all duration-200" data-era="all" type="button">全部紀元</button>
+<button class="era-pill px-3.5 py-1.5 rounded-lg font-label text-xs tracking-wider bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" data-era="1" type="button">第一紀元</button>
+<button class="era-pill px-3.5 py-1.5 rounded-lg font-label text-xs tracking-wider bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" data-era="2" type="button">第二紀元</button>
+<button class="era-pill px-3.5 py-1.5 rounded-lg font-label text-xs tracking-wider bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" data-era="3" type="button">第三紀元</button>
+<button class="era-pill px-3.5 py-1.5 rounded-lg font-label text-xs tracking-wider bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" data-era="4" type="button">第四紀元</button>
+</div>
+<div class="flex flex-wrap items-center gap-5">
+<label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+<input checked="" class="sr-only peer" id="causal-toggle" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest border border-outline-variant rounded-full peer peer-checked:bg-primary/25 peer-checked:border-primary relative transition-colors after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:w-3.5 after:h-3.5 after:rounded-full after:bg-on-surface-variant peer-checked:after:bg-primary peer-checked:after:translate-x-4 after:transition-all"></div>
+<span class="font-label text-xs tracking-wider text-on-surface">顯示因果伏筆連線</span>
+</label>
+<div class="flex flex-wrap items-center gap-4 text-xs font-label tracking-wider text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="w-5 border-t-2 border-dashed border-primary inline-block"></span>
+<span>因果伏筆連線</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>已讀章節</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+<span>關鍵轉折</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="max-w-[1440px] w-full mx-auto px-4 md:px-8 py-8 flex-1 flex flex-col lg:flex-row gap-8 items-start">
+<div class="relative flex-1 w-full space-y-10" id="chronicle-canvas">
+<svg class="hidden md:block absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible" id="causal-svg"></svg>
+<section class="era-band relative z-20 rounded-xl bg-surface-container-lowest/70 border border-outline-variant/60 p-5 md:p-6" data-era-band="1" id="era-1">
+<div class="flex items-center justify-between mb-5 pb-3 border-b border-outline-variant/40">
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-0.5 rounded bg-primary/15 border border-primary/30 font-label text-[11px] tracking-widest text-primary font-bold">ERA I</span>
+<h2 class="font-headline text-lg md:text-xl font-bold text-on-surface">第一紀元：創世與神王崛起 (01–06)</h2>
+</div>
+<span class="font-label text-xs tracking-wider text-outline">4 / 6 已讀</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="1" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-primary font-bold">01</span>
+<span class="material-symbols-outlined text-base text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">起源的故事</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">冰與火在金倫加鴻溝交會，原初巨人尤彌爾誕生。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="2" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-primary font-bold">02</span>
+<span class="material-symbols-outlined text-base text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">萬物是如何形成的</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">奧丁三兄弟擊殺尤彌爾，以巨軀鑄成九界天地。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="3" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-primary font-bold">03</span>
+<span class="material-symbols-outlined text-base text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">奧丁為智慧獻祭</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">捨棄右眼飲下智慧之泉，倒懸世界樹九夜換取盧恩。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="4" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-primary font-bold">04</span>
+<span class="material-symbols-outlined text-base text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">詩歌蜜酒</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">奧丁化身巨蛇潛入山腹，奪回賦予靈感的神聖蜜酒。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="5" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">05</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">阿斯嘉城牆的建造</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">洛基巧計誘走神馬，卻也種下阿斯嘉違約的隱憂。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="6" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">06</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">女武神與英靈殿</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">瓦爾基麗引領戰死英靈歸返，為終末之戰備軍。</p>
+</div>
+</button>
+</div>
+</section>
+<section class="era-band relative z-20 rounded-xl bg-surface-container-lowest/70 border border-outline-variant/60 p-5 md:p-6" data-era-band="2" id="era-2">
+<div class="flex items-center justify-between mb-5 pb-3 border-b border-outline-variant/40">
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-0.5 rounded bg-primary/15 border border-primary/30 font-label text-[11px] tracking-widest text-primary font-bold">ERA II</span>
+<h2 class="font-headline text-lg md:text-xl font-bold text-on-surface">第二紀元：神器誕生與黃金冒險 (07–16)</h2>
+</div>
+<span class="font-label text-xs tracking-wider text-outline">10 章</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="7" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">07</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">希芙的金髮</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">洛基惡作劇剃光金髮，被迫向侏儒尋求補償。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="8" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">08</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">雷神之鎚與神器的誕生</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">妙爾尼爾、岡尼爾與金毛野豬等諸神至寶問世。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="9" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">09</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">青春金蘋果失竊記</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">伊登與金蘋果遭巨人擄走，諸神一度迅速衰老。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="10" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">10</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">雪山女巨人絲卡蒂的復仇</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">為父索償而來，最終與海神尼約德締結奇異婚約。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="11" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">11</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">弗蕾雅的項鍊</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">布里希嘉曼項鍊的誘惑與失而復得的波折。</p>
+</div>
+</button>
+<button class="chapter-node node-selected text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="12" id="node-12" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-primary font-bold">12</span>
+<span class="px-2 py-0.5 rounded bg-primary/15 text-primary font-label text-[10px] tracking-wider">伏筆起點</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">弗雷與失去的魔法劍</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">為求娶巨人少女格爾達，弗雷交出能自行戰鬥的神劍。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="13" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">13</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">索爾扮新娘奪鎚</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">雷神披上婚紗潛入約頓海姆，當場奪回妙爾尼爾。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="14" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">14</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">雷神與洛基在巨人城</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">烏特迦洛基的幻術試煉，讓神明首次直面無力感。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="15" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">15</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">出海釣起世界之蛇</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">索爾以牛頭為餌釣起耶夢加得，宿敵初次正面交鋒。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="16" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">16</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">索爾與石頭巨人赫倫格納的決戰</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">雷鎚擊碎巨石心臟，砥石碎片卻永留雷神額頭。</p>
+</div>
+</button>
+</div>
+</section>
+<section class="era-band relative z-20 rounded-xl bg-surface-container-lowest/70 border border-outline-variant/60 p-5 md:p-6" data-era-band="3" id="era-3">
+<div class="flex items-center justify-between mb-5 pb-3 border-b border-outline-variant/40">
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-0.5 rounded bg-primary/15 border border-primary/30 font-label text-[11px] tracking-widest text-primary font-bold">ERA III</span>
+<h2 class="font-headline text-lg md:text-xl font-bold text-on-surface">第三紀元：危機浮現與悲劇轉折 (17–22)</h2>
+</div>
+<span class="font-label text-xs tracking-wider text-outline">6 章</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="17" id="node-17" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">17</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="關鍵轉折"></span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">洛基的怪物三子女</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">芬里爾、耶夢加得與海拉現世，預言中的災厄成形。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="18" id="node-18" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">18</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="關鍵轉折"></span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">戰神提爾斷手綁巨狼</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">以右手為質縛住芬里爾，卻埋下巨狼復仇的恨意。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="19" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">19</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">阿斯嘉的不祥預兆</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">巴爾德夜夜夢見死亡，神域初次籠罩在寒意之中。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="20" id="node-20" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">20</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="關鍵轉折"></span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">光明之神巴爾德之死</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">槲寄生飛箭刺穿光明，世界從此失去純粹的庇護。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="21" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">21</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">洛基大鬧宴會</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">在埃吉爾的酒宴上揭穿諸神醜聞，徹底決裂。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="22" id="node-22" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">22</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="關鍵轉折"></span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">洛基的酷刑懲罰</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">毒蛇滴液蝕骨，洛基的掙扎化作大地地震。</p>
+</div>
+</button>
+</div>
+</section>
+<section class="era-band relative z-20 rounded-xl bg-surface-container-lowest/70 border border-outline-variant/60 p-5 md:p-6" data-era-band="4" id="era-4">
+<div class="flex items-center justify-between mb-5 pb-3 border-b border-outline-variant/40">
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-0.5 rounded bg-primary/15 border border-primary/30 font-label text-[11px] tracking-widest text-primary font-bold">ERA IV</span>
+<h2 class="font-headline text-lg md:text-xl font-bold text-on-surface">第四紀元：諸神的黃昏大結局 (23–24)</h2>
+</div>
+<span class="font-label text-xs tracking-wider text-outline">2 章</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="23" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">23</span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">奧丁與沉默之子維達爾的秘密</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">為替父王復仇而生的沉默神祇，靜待最後一刻。</p>
+</div>
+</button>
+<button class="chapter-node text-left p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:bg-surface-container-high hover:border-primary/50 transition-all duration-200 flex flex-col justify-between gap-2.5" data-chapter="24" id="node-24" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label text-xs tracking-widest text-on-surface-variant font-bold">24</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="關鍵轉折"></span>
+</div>
+<div>
+<h3 class="font-headline text-base font-bold text-on-surface mb-1">諸神的黃昏與新世界重生</h3>
+<p class="font-body text-xs text-on-surface-variant line-clamp-1">所有伏筆於維格利德平原收束，舊世焚毀而新芽萌生。</p>
+</div>
+</button>
+</div>
+</section>
+</div>
+<aside class="w-full lg:w-[340px] shrink-0 lg:sticky lg:top-20 rounded-xl bg-surface-container-low border border-outline-variant p-6 flex flex-col gap-5" id="inspector-panel">
+<div class="flex items-center justify-between pb-3 border-b border-outline-variant/60">
+<span class="px-2.5 py-1 rounded bg-primary/15 border border-primary/30 font-label text-[11px] tracking-widest text-primary font-bold" id="inspector-era">第二紀元・第十二章</span>
+<button aria-label="收合檢視面板" class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" id="inspector-close" type="button">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+</div>
+<div>
+<h2 class="font-headline text-xl font-bold text-on-surface leading-snug mb-3" id="inspector-title">12 弗雷與失去的魔法劍</h2>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed" id="inspector-summary">
+            豐饒之神弗雷為了贏得霜巨人少女格爾達的芳心，將那柄能自行揮舞作戰的魔法劍交給使者史基尼爾作為聘禮。這段看似圓滿的戀曲，卻讓弗雷在諸神黃昏面對火巨人史爾特爾時手無寸鐵，成為註定殞落的致命伏筆。
+          </p>
+</div>
+<div class="space-y-2.5" id="inspector-links-wrap">
+<div class="font-label text-[11px] tracking-widest text-outline uppercase">因果連動</div>
+<button class="w-full text-left p-3.5 rounded-lg bg-surface-container border border-primary/30 hover:bg-surface-container-high hover:border-primary transition-all duration-200 group" data-jump="24" id="inspector-next-link" type="button">
+<div class="font-label text-[11px] tracking-wider text-primary mb-1">由此引發的後續章節 →</div>
+<div class="font-headline text-sm font-bold text-on-surface group-hover:text-primary transition-colors" id="inspector-next-title">第 24 章（諸神的黃昏與新世界重生）</div>
+</button>
+</div>
+<div class="space-y-2.5">
+<div class="font-label text-[11px] tracking-widest text-outline">關鍵人物</div>
+<div class="flex flex-wrap gap-2" id="inspector-characters">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-xs text-on-surface">弗雷</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-xs text-on-surface">格爾達</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-xs text-on-surface">史基尼爾</span>
+</div>
+</div>
+<div class="pt-3 border-t border-outline-variant/60 mt-auto">
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary text-on-primary font-label text-sm font-bold tracking-wider hover:bg-primary-fixed-dim transition-all duration-200 active:scale-98" href="#">
+<span>前往閱讀本章 →</span>
+</a>
+</div>
+</aside>
+</div>
+</main>
+<footer class="w-full py-8 bg-surface dark:bg-surface border-t border-outline-variant dark:border-outline-variant mt-8">
+<div class="flex flex-col sm:flex-row justify-between items-center gap-4 max-w-3xl mx-auto px-8">
+<div class="font-headline text-sm font-bold text-on-surface dark:text-on-surface">北歐神話史詩：從創世到諸神的黃昏</div>
+<div class="flex items-center gap-6 font-label text-xs tracking-widest">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-all duration-200" href="#">上一章</a>
+<a class="text-primary dark:text-primary font-bold" href="#">章節目錄</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-all duration-200" href="#">下一章</a>
+</div>
+</div>
+</footer>
+<script>
+    const chapterData = {
+      1: {
+        era: "第一紀元・第一章",
+        title: "01 起源的故事",
+        summary: "在世界尚未成形之前，唯有冰霧之國尼福爾海姆與烈焰之國穆斯貝爾海姆相對。冰與火在金倫加鴻溝交會，孕育出原初霜巨人尤彌爾與神牛歐德姆布拉，拉開了九界創世的序幕。",
+        nextChapter: 2,
+        nextLabel: "第 02 章（萬物是如何形成的）",
+        characters: ["尤彌爾", "布利", "包爾"]
+      },
+      12: {
+        era: "第二紀元・第十二章",
+        title: "12 弗雷與失去的魔法劍",
+        summary: "豐饒之神弗雷為了贏得霜巨人少女格爾達的芳心，將那柄能自行揮舞作戰的魔法劍交給使者史基尼爾作為聘禮。這段看似圓滿的戀曲，卻讓弗雷在諸神黃昏面對火巨人史爾特爾時手無寸鐵，成為註定殞落的致命伏筆。",
+        nextChapter: 24,
+        nextLabel: "第 24 章（諸神的黃昏與新世界重生）",
+        characters: ["弗雷", "格爾達", "史基尼爾"]
+      },
+      17: {
+        era: "第三紀元・第十七章",
+        title: "17 洛基的怪物三子女",
+        summary: "洛基與女巨人安格爾波達結合，誕下巨狼芬里爾、塵世巨蟒耶夢加得與冥界女王海拉。奧丁將他們分別放逐至深海與冥界，唯獨將芬里爾留在阿斯嘉就近看管，卻無法阻止預言中的災厄成形。",
+        nextChapter: 18,
+        nextLabel: "第 18 章（戰神提爾斷手綁巨狼）",
+        characters: ["洛基", "芬里爾", "耶夢加得", "海拉"]
+      },
+      18: {
+        era: "第三紀元・第十八章",
+        title: "18 戰神提爾斷手綁巨狼",
+        summary: "為了縛住日益強大的芬里爾，諸神委託矮人鍛造出魔法絲帶格萊普尼爾。戰神提爾勇敢地將右手放入狼口作為誠信擔保，最終雖成功束縛巨狼，卻也永遠失去右手。",
+        nextChapter: 24,
+        nextLabel: "第 24 章（諸神的黃昏與新世界重生）",
+        characters: ["提爾", "芬里爾", "奧丁"]
+      },
+      20: {
+        era: "第三紀元・第二十章",
+        title: "20 光明之神巴爾德之死",
+        summary: "弗麗嘉令萬物起誓不傷巴爾德，唯獨遺漏了看似柔弱的槲寄生。洛基趁機欺騙盲眼神霍德爾投出槲寄生飛箭，光明之神應聲倒下，成為諸神黃昏無可挽回的導火線。",
+        nextChapter: 22,
+        nextLabel: "第 22 章（洛基的酷刑懲罰）",
+        characters: ["巴爾德", "洛基", "霍德爾", "弗麗嘉"]
+      },
+      22: {
+        era: "第三紀元・第二十二章",
+        title: "22 洛基的酷刑懲罰",
+        summary: "諸神將逃亡的洛基捕獲，以鐵鍊將他綁在三塊巨石上，頭頂懸掛毒蛇滴下腐蝕毒液。雖然妻子西格恩以木碗承接毒液，但每當她傾倒碗中劇毒時，洛基的痛苦掙扎便引發大地劇震。",
+        nextChapter: 24,
+        nextLabel: "第 24 章（諸神的黃昏與新世界重生）",
+        characters: ["洛基", "西格恩", "瓦利"]
+      },
+      24: {
+        era: "第四紀元・第二十四章",
+        title: "24 諸神的黃昏與新世界重生",
+        summary: "芬里爾掙脫鎖鏈吞噬奧丁，失去神劍的弗雷敗於史爾特爾之手，索爾與耶夢加得同歸於盡。大火焚盡舊世界後，大地自海中重新升起，巴爾德歸來，新世界的黎明悄然展開。",
+        nextChapter: 1,
+        nextLabel: "第 01 章（起源的故事・輪迴重啟）",
+        characters: ["奧丁", "弗雷", "索爾", "維達爾", "史爾特爾"]
+      }
+    };
+
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    const sidebarClose = document.getElementById('sidebar-close');
+    const sideDrawer = document.getElementById('side-drawer');
+
+    sidebarToggle.addEventListener('click', () => {
+      sideDrawer.classList.toggle('-translate-x-full');
+    });
+    sidebarClose.addEventListener('click', () => {
+      sideDrawer.classList.add('-translate-x-full');
+    });
+
+    const eraPills = document.querySelectorAll('.era-pill');
+    const eraBands = document.querySelectorAll('.era-band');
+
+    eraPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        eraPills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary', 'font-bold');
+          p.classList.add('bg-surface-container-low', 'border', 'border-outline-variant', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-low', 'border', 'border-outline-variant', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary', 'font-bold');
+
+        const selectedEra = pill.dataset.era;
+        eraBands.forEach(band => {
+          if (selectedEra === 'all' || band.dataset.eraBand === selectedEra) {
+            band.classList.remove('hidden');
+          } else {
+            band.classList.add('hidden');
+          }
+        });
+        setTimeout(drawCausalArcs, 30);
+      });
+    });
+
+    const causalToggle = document.getElementById('causal-toggle');
+    const causalSvg = document.getElementById('causal-svg');
+
+    causalToggle.addEventListener('change', () => {
+      causalSvg.style.opacity = causalToggle.checked ? '1' : '0';
+    });
+
+    const inspectorPanel = document.getElementById('inspector-panel');
+    const inspectorClose = document.getElementById('inspector-close');
+    const inspectorEra = document.getElementById('inspector-era');
+    const inspectorTitle = document.getElementById('inspector-title');
+    const inspectorSummary = document.getElementById('inspector-summary');
+    const inspectorNextLink = document.getElementById('inspector-next-link');
+    const inspectorNextTitle = document.getElementById('inspector-next-title');
+    const inspectorCharacters = document.getElementById('inspector-characters');
+
+    function selectChapter(chapterNum) {
+      document.querySelectorAll('.chapter-node').forEach(node => {
+        node.classList.remove('node-selected');
+      });
+      const targetNode = document.querySelector(`.chapter-node[data-chapter="${chapterNum}"]`);
+      if (targetNode) {
+        targetNode.classList.add('node-selected');
+      }
+
+      inspectorPanel.classList.remove('hidden');
+      const data = chapterData[chapterNum];
+      if (data) {
+        inspectorEra.textContent = data.era;
+        inspectorTitle.textContent = data.title;
+        inspectorSummary.textContent = data.summary;
+        inspectorNextLink.dataset.jump = data.nextChapter;
+        inspectorNextTitle.textContent = data.nextLabel;
+        inspectorCharacters.innerHTML = data.characters
+          .map(c => `<span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-xs text-on-surface">${c}</span>`)
+          .join('');
+      } else if (targetNode) {
+        const titleText = targetNode.querySelector('h3').textContent;
+        const hookText = targetNode.querySelector('p').textContent;
+        const numStr = String(chapterNum).padStart(2, '0');
+        inspectorEra.textContent = `章節導覽・第 ${numStr} 章`;
+        inspectorTitle.textContent = `${numStr} ${titleText}`;
+        inspectorSummary.textContent = `${hookText} 本章在北歐神話史詩中承先啟後，推動諸神與九界命運的齒輪持續轉動。`;
+        inspectorNextLink.dataset.jump = Math.min(24, Number(chapterNum) + 1);
+        inspectorNextTitle.textContent = `第 ${String(Math.min(24, Number(chapterNum) + 1)).padStart(2, '0')} 章`;
+        inspectorCharacters.innerHTML = `<span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-xs text-on-surface">奧丁</span><span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-xs text-on-surface">洛基</span>`;
+      }
+    }
+
+    document.querySelectorAll('.chapter-node').forEach(node => {
+      node.addEventListener('click', () => {
+        selectChapter(node.dataset.chapter);
+      });
+    });
+
+    inspectorNextLink.addEventListener('click', () => {
+      const jumpTo = inspectorNextLink.dataset.jump;
+      if (jumpTo) {
+        selectChapter(jumpTo);
+        const targetNode = document.querySelector(`.chapter-node[data-chapter="${jumpTo}"]`);
+        if (targetNode) {
+          targetNode.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    });
+
+    inspectorClose.addEventListener('click', () => {
+      inspectorPanel.classList.add('hidden');
+    });
+
+    function getAnchor(el, canvasRect) {
+      const r = el.getBoundingClientRect();
+      return {
+        x: r.left - canvasRect.left + r.width * 0.5,
+        y: r.top - canvasRect.top + r.height * 0.5,
+        right: r.right - canvasRect.left,
+        bottom: r.bottom - canvasRect.top
+      };
+    }
+
+    function drawCausalArcs() {
+      const canvas = document.getElementById('chronicle-canvas');
+      if (!canvas || !causalSvg) return;
+      const canvasRect = canvas.getBoundingClientRect();
+      causalSvg.innerHTML = '';
+
+      const connections = [
+        { from: 'node-12', to: 'node-24', label: '失去神劍・終戰伏筆', curveOffset: 90 },
+        { from: 'node-17', to: 'node-18', label: '巨狼掙脫・宿命決戰', curveOffset: -45 },
+        { from: 'node-18', to: 'node-24', label: '', curveOffset: -70 },
+        { from: 'node-20', to: 'node-22', label: '黃昏導火線', curveOffset: 45 },
+        { from: 'node-22', to: 'node-24', label: '', curveOffset: 65 }
+      ];
+
+      connections.forEach(conn => {
+        const fromEl = document.getElementById(conn.from);
+        const toEl = document.getElementById(conn.to);
+        if (!fromEl || !toEl || fromEl.offsetParent === null || toEl.offsetParent === null) return;
+
+        const a = getAnchor(fromEl, canvasRect);
+        const b = getAnchor(toEl, canvasRect);
+
+        const midX = (a.x + b.x) / 2 + conn.curveOffset;
+        const midY = (a.y + b.y) / 2;
+
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', `M ${a.x} ${a.y} Q ${midX} ${midY} ${b.x} ${b.y}`);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', '#e8c176');
+        path.setAttribute('stroke-width', '1.75');
+        path.setAttribute('stroke-opacity', '0.65');
+        path.setAttribute('class', 'causal-arc');
+        causalSvg.appendChild(path);
+
+        if (conn.label) {
+          const labelX = 0.25 * a.x + 0.5 * midX + 0.25 * b.x;
+          const labelY = 0.25 * a.y + 0.5 * midY + 0.25 * b.y;
+
+          const fo = document.createElementNS('http://www.w3.org/2000/svg', 'foreignObject');
+          fo.setAttribute('x', labelX - 72);
+          fo.setAttribute('y', labelY - 13);
+          fo.setAttribute('width', '144');
+          fo.setAttribute('height', '26');
+          fo.innerHTML = `<div xmlns="http://www.w3.org/1999/xhtml" class="flex justify-center"><span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest/95 border border-primary/50 text-primary font-label text-[10px] tracking-wider whitespace-nowrap shadow-sm">${conn.label}</span></div>`;
+          causalSvg.appendChild(fo);
+        }
+      });
+    }
+
+    window.addEventListener('load', drawCausalArcs);
+    window.addEventListener('resize', drawCausalArcs);
+  </script>
+</body></html>

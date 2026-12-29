@@ -1,0 +1,54 @@
+{
+  "projectId": "1395353249255816312",
+  "title": "北歐神話史詩：從創世到諸神的黃昏 — 互動閱讀器",
+  "deviceType": "DESKTOP",
+  "lastSyncTime": "2026-12-29T20:40:00+08:00",
+  "designSystem": {
+    "assetId": "5488071484349707882",
+    "displayName": "Nordic Editorial & Dark Grimoire",
+    "colorMode": "DARK",
+    "primaryColor": "#C9A45C",
+    "secondaryColor": "#6E9B84",
+    "tertiaryColor": "#6C8EAD",
+    "neutralColor": "#0B101B",
+    "headlineFont": "NOTO_SERIF",
+    "bodyFont": "NOTO_SERIF",
+    "labelFont": "NOTO_SANS",
+    "roundness": "ROUND_EIGHT"
+  },
+  "screens": [
+    {
+      "screenId": "ce1ea433d85c41f9b9c9a2f6612f0f5d",
+      "slug": "reader-view",
+      "title": "北歐神話史詩 — 閱讀器 (Reader View)",
+      "sourceScreen": "projects/1395353249255816312/screens/ce1ea433d85c41f9b9c9a2f6612f0f5d",
+      "deviceType": "DESKTOP",
+      "width": 2560,
+      "height": 3446,
+      "htmlPath": ".stitch/designs/reader-view.html",
+      "screenshotPath": ".stitch/designs/reader-view.png"
+    },
+    {
+      "screenId": "169330d175a8409e80073aba2ecb07f8",
+      "slug": "story-timeline",
+      "title": "北歐神話史詩 — 故事時間線 (Story Timeline)",
+      "sourceScreen": "projects/1395353249255816312/screens/169330d175a8409e80073aba2ecb07f8",
+      "deviceType": "DESKTOP",
+      "width": 2560,
+      "height": 4320,
+      "htmlPath": ".stitch/designs/story-timeline.html",
+      "screenshotPath": ".stitch/designs/story-timeline.png"
+    },
+    {
+      "screenId": "6d0334c6485643d2b9362c6a2268508d",
+      "slug": "characters-realms",
+      "title": "北歐神話史詩 — 人物與九界圖鑑 (Characters & Realms)",
+      "sourceScreen": "projects/1395353249255816312/screens/6d0334c6485643d2b9362c6a2268508d",
+      "deviceType": "DESKTOP",
+      "width": 2560,
+      "height": 3364,
+      "htmlPath": ".stitch/designs/characters-realms.html",
+      "screenshotPath": ".stitch/designs/characters-realms.png"
+    }
+  ]
+}
