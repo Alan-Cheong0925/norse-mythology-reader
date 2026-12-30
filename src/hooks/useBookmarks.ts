@@ -10,6 +10,7 @@ export function useBookmarks() {
       setBookmarks((prev) => (prev.includes(id) ? prev.filter((c) => c !== id) : [...prev, id].sort((a, b) => a - b))),
     [setBookmarks],
   )
+  const replaceBookmarks = useCallback((ids: readonly number[]) => setBookmarks([...ids]), [setBookmarks])
 
-  return { bookmarks, isBookmarked, toggleBookmark }
+  return { bookmarks, isBookmarked, toggleBookmark, replaceBookmarks }
 }

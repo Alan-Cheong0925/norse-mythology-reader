@@ -3,13 +3,15 @@ import { ArrowUpRight } from 'lucide-react'
 import type { LoreTarget } from '@/types/myth'
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
 import { Badge } from '@/components/ui/badge'
+import { PronounceButton } from '@/components/common/PronounceButton'
 
 export interface InlineLorePopoverProps {
   readonly term: string
   readonly target: LoreTarget
+  readonly showEnglish?: boolean
 }
 
-export function InlineLorePopover({ term, target }: InlineLorePopoverProps) {
+export function InlineLorePopover({ term, target, showEnglish = false }: InlineLorePopoverProps) {
   const detailPath =
     target.kind === 'character'
       ? `/encyclopedia?character=${target.id}`
@@ -20,6 +22,7 @@ export function InlineLorePopover({ term, target }: InlineLorePopoverProps) {
       <PopoverTrigger asChild>
         <button type="button" className="lore-term">
           {term}
+          {showEnglish && <span className="lore-en">({target.nameEn})</span>}
         </button>
       </PopoverTrigger>
       <PopoverContent align="start">
@@ -36,15 +39,18 @@ export function InlineLorePopover({ term, target }: InlineLorePopoverProps) {
           </div>
 
           <div>
-            <h4 className="font-serif text-base font-semibold text-gold-strong">
-              {target.name}{' '}
-              <span className="font-sans text-xs font-normal text-ink-muted">
-                ({target.nameEn})
-              </span>
-            </h4>
-            <p className="mt-1.5 text-xs leading-relaxed text-ink-secondary">
-              {target.description}
-            </p>
+            <h4 className="font-serif text-base font-semibold text-gold-strong">{target.name}</h4>
+            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs text-ink-secondary">
+              <span className="italic text-ink">{target.nameEn}</span>
+              {target.nameOld && target.nameOld !== target.nameEn && (
+                <span className="text-ink-muted">古諾爾斯語 {target.nameOld}</span>
+              )}
+            </div>
+            <div className="mt-1.5 flex items-center gap-2 font-sans text-xs text-ink-muted">
+              <span className="tabular-nums">{target.ipa}</span>
+              <PronounceButton speakText={target.pronounceText || target.nameEn} label={target.nameEn} />
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-ink-secondary">{target.description}</p>
           </div>
 
           {target.chapters.length > 0 && (

@@ -3,6 +3,7 @@ import type { Character } from '@/types/myth'
 import { FACTION_META } from '@/data/mockData'
 import { getCharacterById } from '@/data'
 import { Badge } from '@/components/ui/badge'
+import { PronounceButton } from '@/components/common/PronounceButton'
 
 export interface CharacterDossierCardProps {
   readonly character: Character
@@ -20,14 +21,29 @@ export function CharacterDossierCard({
       <div>
         <div className="flex items-start justify-between gap-3">
           <div>
-            <Badge tone={fMeta.tone}>{fMeta.label}</Badge>
+            <Badge tone={fMeta.tone}>
+              {fMeta.label} · {fMeta.labelEn}
+            </Badge>
             <h2 className="mt-3 font-serif text-2xl font-bold text-ink">
               {character.name}{' '}
-              <span className="font-sans text-sm font-normal text-ink-muted">
+              <span className="font-serif text-base font-normal italic text-ink-secondary">
                 ({character.nameEn})
               </span>
             </h2>
-            <p className="mt-1 text-xs text-gold">{character.epithet}</p>
+            <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-ink-muted">
+              {character.nameOld !== character.nameEn && (
+                <span>古諾爾斯語 {character.nameOld}</span>
+              )}
+              <span className="tabular-nums">{character.ipa}</span>
+              <PronounceButton
+                speakText={character.pronounceText || character.nameEn}
+                label={character.nameEn}
+              />
+            </div>
+            <p className="mt-2 text-xs text-gold">{character.epithet}</p>
+            <p className="mt-0.5 font-serif text-[11px] italic text-ink-muted">
+              {character.epithetEn}
+            </p>
           </div>
           <div className="flex size-11 shrink-0 items-center justify-center rounded-lg border border-border-subtle bg-surface-alt font-serif text-lg text-gold">
             {character.rune}

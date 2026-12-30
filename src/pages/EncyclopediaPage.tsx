@@ -9,6 +9,7 @@ import { CharacterNetworkGraph } from '@/components/encyclopedia/CharacterNetwor
 import { CharacterDossierCard } from '@/components/encyclopedia/CharacterDossierCard'
 import { YggdrasilDiagram } from '@/components/encyclopedia/YggdrasilDiagram'
 import { ArtifactCodexGrid } from '@/components/encyclopedia/ArtifactCodexGrid'
+import { LoreLexiconSection } from '@/components/encyclopedia/LoreLexiconSection'
 
 export interface EncyclopediaPageProps {
   readonly className?: string
@@ -18,7 +19,10 @@ const FACTION_KEYS: readonly Faction[] = ['aesir', 'vanir', 'jotnar']
 
 export function EncyclopediaPage({ className }: EncyclopediaPageProps) {
   const [searchParams, setSearchParams] = useSearchParams()
-  const [activeFaction, setActiveFaction] = useState<Faction | 'all'>('all')
+  const [activeFaction, setActiveFaction] = useState<Faction | 'all'>(() => {
+    const q = searchParams.get('faction')
+    return q === 'aesir' || q === 'vanir' || q === 'jotnar' ? q : 'all'
+  })
   const [selectedCharId, setSelectedCharId] = useState<string>(
     () => searchParams.get('character') || 'odin',
   )
@@ -29,17 +33,28 @@ export function EncyclopediaPage({ className }: EncyclopediaPageProps) {
   useEffect(() => {
     const qChar = searchParams.get('character')
     const qLore = searchParams.get('lore')
+    const qFaction = searchParams.get('faction')
+    if (qFaction === 'aesir' || qFaction === 'vanir' || qFaction === 'jotnar') {
+      setActiveFaction(qFaction)
+    }
     if (qChar && getCharacterById(qChar)) {
       setSelectedCharId(qChar)
     }
     if (qLore) {
       setHighlightedLoreId(qLore)
+      window.setTimeout(() => {
+        document.getElementById(`lore-${qLore}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      }, 80)
     }
   }, [searchParams])
 
   const selectedCharacter = getCharacterById(selectedCharId) ?? CHARACTERS[0]
   const realms = useMemo(() => LORE.filter((l) => l.category === 'realm'), [])
   const artifacts = useMemo(() => LORE.filter((l) => l.category === 'artifact'), [])
+  const lexiconEntries = useMemo(
+    () => LORE.filter((l) => l.category !== 'realm' && l.category !== 'artifact'),
+    [],
+  )
 
   const handleSelectChar = (id: string) => {
     setSelectedCharId(id)
@@ -65,6 +80,9 @@ export function EncyclopediaPage({ className }: EncyclopediaPageProps) {
           <h1 className="font-serif text-3xl font-bold tracking-[0.04em] text-ink md:text-4xl">
             諸神譜系與九界圖鑑
           </h1>
+          <p className="mt-1 font-serif text-sm italic text-ink-muted">
+            Gods, Kinship &amp; the Nine Realms of Yggdrasil
+          </p>
           <p className="mt-2 font-sans text-sm text-ink-secondary">
             探索阿薩神族、華納神族與巨人族的血脈宿怨，以及世界樹支撐的九大國度與聖物
           </p>
@@ -138,7 +156,7 @@ export function EncyclopediaPage({ className }: EncyclopediaPageProps) {
           />
         </div>
 
-        {/* Lower split: Yggdrasil Nine Realms + Artifacts Codex */}
+        {/* Middle split: Yggdrasil Nine Realms + Artifacts Codex */}
         <div className="mt-8 grid grid-cols-1 gap-6 xl:grid-cols-[1.25fr_1fr]">
           <YggdrasilDiagram
             realms={realms}
@@ -151,6 +169,13 @@ export function EncyclopediaPage({ className }: EncyclopediaPageProps) {
             onSelectLore={handleSelectLore}
           />
         </div>
+
+        {/* Lower full-width Bilingual Lexicon (Concepts, Creatures, Mythic Figures, Sacred Sites) */}
+        <LoreLexiconSection
+          entries={lexiconEntries}
+          highlightedLoreId={highlightedLoreId}
+          onSelectLore={handleSelectLore}
+        />
       </main>
     </AppShell>
   )

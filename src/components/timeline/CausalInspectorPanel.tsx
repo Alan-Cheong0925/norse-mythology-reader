@@ -32,6 +32,7 @@ export function CausalInspectorPanel({
       <h2 className="mt-3 font-serif text-xl font-bold leading-snug text-ink">
         {String(chapter.id).padStart(2, '0')} {chapter.title}
       </h2>
+      <p className="mt-1 font-serif text-xs italic text-ink-muted">{chapter.titleEn}</p>
       <p className="mt-2.5 text-sm leading-relaxed text-ink-secondary">{chapter.summary}</p>
 
       {/* Outgoing causal links */}

@@ -33,6 +33,11 @@ export function useReadingProgress(totalChapters: number) {
     [setState],
   )
 
+  const replaceAll = useCallback(
+    (readChapters: readonly number[], lastChapterId: number) => setState({ readChapters: [...readChapters], lastChapterId }),
+    [setState],
+  )
+
   const readCount = state.readChapters.length
   return {
     readChapters: state.readChapters,
@@ -44,5 +49,6 @@ export function useReadingProgress(totalChapters: number) {
     markRead,
     toggleRead,
     setLast,
+    replaceAll,
   }
 }

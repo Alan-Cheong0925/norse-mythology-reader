@@ -1,26 +1,1547 @@
 [
-  { "id": "asgard", "name": "阿斯嘉", "nameEn": "Asgard", "category": "realm", "tier": "upper", "originRealm": "上層界域", "description": "阿薩神族之都，英靈殿與眾神宮殿的所在地，以高聳城牆抵禦巨人。", "aliases": [], "chapters": [1, 2, 5, 6, 24] },
-  { "id": "vanaheim", "name": "華納海姆", "nameEn": "Vanaheim", "category": "realm", "tier": "upper", "originRealm": "上層界域", "description": "掌管豐饒與魔法的華納神族故鄉。", "aliases": [], "chapters": [4, 11, 12] },
-  { "id": "alfheim", "name": "亞爾夫海姆", "nameEn": "Alfheim", "category": "realm", "tier": "upper", "originRealm": "上層界域", "description": "光明精靈棲息的璀璨國度，由弗雷統轄。", "aliases": [], "chapters": [12] },
-  { "id": "midgard", "name": "米德嘉", "nameEn": "Midgard", "category": "realm", "tier": "middle", "originRealm": "中層界域", "description": "人類居住的中庭世界，由尤彌爾的眉毛築成圍牆，外環繞世界之蛇。", "aliases": [], "chapters": [1, 2, 6, 15, 24] },
-  { "id": "jotunheim", "name": "約頓海姆", "nameEn": "Jotunheim", "category": "realm", "tier": "middle", "originRealm": "中層界域", "description": "霜巨人與山巨人的荒寒疆域，世界樹的一條根伸向此地。", "aliases": ["巨人之地"], "chapters": [3, 4, 10, 13, 14, 16] },
-  { "id": "svartalfheim", "name": "斯瓦塔爾法海姆", "nameEn": "Svartalfheim", "category": "realm", "tier": "middle", "originRealm": "中層界域", "description": "矮人鍛造諸神神器的地底國度。", "aliases": ["矮人之地"], "chapters": [7, 8, 11, 18] },
-  { "id": "niflheim", "name": "尼福爾海姆", "nameEn": "Niflheim", "category": "realm", "tier": "lower", "originRealm": "下層界域", "description": "永恆寒冰與迷霧籠罩的原始極地，十一條冰河自此流出。", "aliases": [], "chapters": [1, 5, 17, 19, 20] },
-  { "id": "muspelheim", "name": "穆斯貝爾海姆", "nameEn": "Muspelheim", "category": "realm", "tier": "lower", "originRealm": "下層界域", "description": "火巨人蘇爾特守護的熾熱火國，其火花化為日月星辰，終局將焚盡世界。", "aliases": [], "chapters": [1, 2, 24] },
-  { "id": "helheim", "name": "海爾海姆", "nameEn": "Helheim", "category": "realm", "tier": "lower", "originRealm": "下層界域", "description": "海拉掌管的亡靈冥界，冰冷寂靜。", "aliases": [], "chapters": [17, 19, 20, 24] },
-
-  { "id": "yggdrasil", "name": "世界樹", "nameEn": "Yggdrasil", "category": "sacred_site", "originRealm": "宇宙中軸", "description": "貫穿九界的巨大梣樹，三條樹根分別伸向阿斯嘉、約頓海姆與尼福爾海姆，是宇宙秩序的支柱。", "aliases": ["伊格德拉西爾"], "chapters": [2, 3, 6, 23, 24] },
-  { "id": "mimirs-well", "name": "米密爾之井", "nameEn": "Mímisbrunnr", "category": "sacred_site", "originRealm": "約頓海姆", "description": "位於世界樹伸向約頓海姆的樹根之下，由智慧巨人米密爾守護。奧丁曾在此獻出一隻眼睛，只為換取飲下一口泉水、洞悉宇宙奧祕與命運的無上智慧。", "aliases": ["智慧之井"], "chapters": [3, 23] },
-  { "id": "ginnungagap", "name": "金倫加鴻溝", "nameEn": "Ginnungagap", "category": "sacred_site", "originRealm": "宇宙起源", "description": "世界誕生之前，介於冰與火之間的無底空虛，萬物自此而生。", "aliases": ["原初鴻溝"], "chapters": [1] },
-  { "id": "valhalla", "name": "英靈殿", "nameEn": "Valhalla", "category": "sacred_site", "originRealm": "阿斯嘉", "description": "奧丁在阿斯嘉的殿堂，以金盾為瓦，長矛為椽，共有五百四十扇門，收容英勇戰死的戰士。", "aliases": ["瓦爾哈拉"], "chapters": [6, 16, 23, 24] },
-  { "id": "bifrost", "name": "彩虹橋", "nameEn": "Bifröst", "category": "sacred_site", "originRealm": "阿斯嘉", "description": "連接阿斯嘉與米德嘉的燃燒彩橋，由海姆達爾守衛。", "aliases": ["比弗羅斯特"], "chapters": [2, 24] },
-
-  { "id": "mjolnir", "name": "雷神之鎚", "nameEn": "Mjolnir", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "矮人兄弟布洛克與辛德里所鍛造的無堅不摧之鎚，能召喚雷電並自動飛回索爾手中。", "aliases": ["妙爾尼爾"], "chapters": [5, 8, 13, 14, 15, 16, 21, 24] },
-  { "id": "gungnir", "name": "永恆之槍", "nameEn": "Gungnir", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "矮人伊瓦迪之子鍛造的奧丁神槍，槍尖刻有盧恩符文，擲出後必中目標。", "aliases": ["昆古尼爾"], "chapters": [7, 8, 23, 24] },
-  { "id": "brisingamen", "name": "布里辛嘉曼項鍊", "nameEn": "Brísingamen", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "弗蕾雅的絕世黃金項鍊，散發如星辰般的魔力與誘人光輝。", "aliases": [], "chapters": [11, 13] },
-  { "id": "idunas-apples", "name": "青春金蘋果", "nameEn": "Apples of Iduna", "category": "artifact", "originRealm": "阿斯嘉", "description": "阿薩諸神維持永恆青春與神力的唯一泉源，由女神伊杜娜守護。", "aliases": ["伊杜娜的金蘋果", "金蘋果"], "chapters": [9] },
-  { "id": "freys-sword", "name": "弗雷的魔法劍", "nameEn": "Frey's Sword", "category": "artifact", "originRealm": "華納海姆", "description": "能自行揮舞作戰的神劍，弗雷將它送給僕人史基尼爾，換得與格爾達的婚約。", "aliases": ["魔法劍", "神劍"], "chapters": [12, 21, 24] },
-  { "id": "mead-of-poetry", "name": "詩歌蜜酒", "nameEn": "Mead of Poetry", "category": "artifact", "originRealm": "約頓海姆", "description": "以智者克瓦希爾的血釀成，飲者皆得詩才與智慧。", "aliases": ["魔法蜜酒"], "chapters": [4] },
-  { "id": "gjallarhorn", "name": "加拉爾號角", "nameEn": "Gjallarhorn", "category": "artifact", "originRealm": "阿斯嘉", "description": "海姆達爾持有的號角，終局之日吹響以召集諸神。", "aliases": ["黃昏號角"], "chapters": [2, 3, 6, 24] },
-  { "id": "gleipnir", "name": "格萊普尼爾魔索", "nameEn": "Gleipnir", "category": "artifact", "originRealm": "斯瓦塔爾法海姆", "description": "以貓步聲、女人鬚、山根等不存在之物編成的纖細魔索，用以束縛芬里爾。", "aliases": ["魔索"], "chapters": [18] }
+  {
+    "id": "asgard",
+    "name": "阿斯嘉",
+    "nameEn": "Asgard",
+    "nameOld": "Ásgarðr",
+    "ipa": "/ˈæsɡɑːrd/",
+    "pronounceText": "Ass-guard",
+    "category": "realm",
+    "tier": "upper",
+    "originRealm": "上層界域",
+    "description": "阿薩神族之都，英靈殿與眾神宮殿的所在地，以高聳城牆抵禦巨人。",
+    "aliases": [],
+    "chapters": [
+      1,
+      2,
+      5,
+      6,
+      24
+    ],
+    "searchAliases": [
+      "asgardr"
+    ]
+  },
+  {
+    "id": "vanaheim",
+    "name": "華納海姆",
+    "nameEn": "Vanaheim",
+    "nameOld": "Vanaheimr",
+    "ipa": "/ˈvɑːnəhaɪm/",
+    "pronounceText": "Vah-nuh-hime",
+    "category": "realm",
+    "tier": "upper",
+    "originRealm": "上層界域",
+    "description": "掌管豐饒與魔法的華納神族故鄉。",
+    "aliases": [],
+    "chapters": [
+      4,
+      11,
+      12
+    ],
+    "searchAliases": [
+      "vanaheimr"
+    ]
+  },
+  {
+    "id": "alfheim",
+    "name": "亞爾夫海姆",
+    "nameEn": "Álfheimr",
+    "nameOld": "Álfheimr",
+    "ipa": "/ˈælfhaɪm/",
+    "pronounceText": "Alf-hime",
+    "category": "realm",
+    "tier": "upper",
+    "originRealm": "上層界域",
+    "description": "光明精靈棲息的璀璨國度，由弗雷統轄。",
+    "aliases": [
+      "阿爾夫海姆"
+    ],
+    "chapters": [
+      12
+    ],
+    "searchAliases": [
+      "alfheim",
+      "alfheimr"
+    ]
+  },
+  {
+    "id": "midgard",
+    "name": "米德嘉",
+    "nameEn": "Midgard",
+    "nameOld": "Miðgarðr",
+    "ipa": "/ˈmɪdɡɑːrd/",
+    "pronounceText": "Mid-guard",
+    "category": "realm",
+    "tier": "middle",
+    "originRealm": "中層界域",
+    "description": "人類居住的中庭世界，由尤彌爾的眉毛築成圍牆，外環繞世界之蛇。",
+    "aliases": [],
+    "chapters": [
+      1,
+      2,
+      6,
+      15,
+      24
+    ],
+    "searchAliases": [
+      "midgardr"
+    ]
+  },
+  {
+    "id": "jotunheim",
+    "name": "約頓海姆",
+    "nameEn": "Jötunheimr",
+    "nameOld": "Jǫtunheimr",
+    "ipa": "/ˈjɒtənhaɪm/",
+    "pronounceText": "Yo-tun-hime",
+    "category": "realm",
+    "tier": "middle",
+    "originRealm": "中層界域",
+    "description": "霜巨人與山巨人的荒寒疆域，世界樹的一條根伸向此地。",
+    "aliases": [
+      "巨人之地"
+    ],
+    "chapters": [
+      3,
+      4,
+      10,
+      13,
+      14,
+      16
+    ],
+    "searchAliases": [
+      "jotunheim",
+      "jotunheimr",
+      "jotunn"
+    ]
+  },
+  {
+    "id": "svartalfheim",
+    "name": "斯瓦塔爾法海姆",
+    "nameEn": "Svartálfaheimr",
+    "nameOld": "Svartálfaheimr",
+    "ipa": "/ˈsvɑːrtɑːlfhaɪm/",
+    "pronounceText": "Svart-alf-hime",
+    "category": "realm",
+    "tier": "middle",
+    "originRealm": "中層界域",
+    "description": "矮人鍛造諸神神器的地底國度。",
+    "aliases": [
+      "矮人之地"
+    ],
+    "chapters": [
+      7,
+      8,
+      11,
+      18
+    ],
+    "searchAliases": [
+      "svartalfheim",
+      "nidavellir"
+    ]
+  },
+  {
+    "id": "niflheim",
+    "name": "尼福爾海姆",
+    "nameEn": "Niflheim",
+    "nameOld": "Niflheimr",
+    "ipa": "/ˈnɪvəlhaɪm/",
+    "pronounceText": "Niv-el-hime",
+    "category": "realm",
+    "tier": "lower",
+    "originRealm": "下層界域",
+    "description": "永恆寒冰與迷霧籠罩的原始極地，十一條冰河自此流出。",
+    "aliases": [],
+    "chapters": [
+      1,
+      5,
+      17,
+      19,
+      20
+    ],
+    "searchAliases": [
+      "niflheimr"
+    ]
+  },
+  {
+    "id": "muspelheim",
+    "name": "穆斯貝爾海姆",
+    "nameEn": "Muspelheim",
+    "nameOld": "Múspellsheimr",
+    "ipa": "/ˈmʊspəlhaɪm/",
+    "pronounceText": "Moo-spel-hime",
+    "category": "realm",
+    "tier": "lower",
+    "originRealm": "下層界域",
+    "description": "火巨人蘇爾特守護的熾熱火國，其火花化為日月星辰，終局將焚盡世界。",
+    "aliases": [],
+    "chapters": [
+      1,
+      2,
+      24
+    ],
+    "searchAliases": [
+      "muspell"
+    ]
+  },
+  {
+    "id": "helheim",
+    "name": "海爾海姆",
+    "nameEn": "Helheim",
+    "nameOld": "Helheimr",
+    "ipa": "/ˈhɛlhaɪm/",
+    "pronounceText": "Hel-hime",
+    "category": "realm",
+    "tier": "lower",
+    "originRealm": "下層界域",
+    "description": "海拉掌管的亡靈冥界，冰冷寂靜；凡因疾病或衰老而死者多歸此處。",
+    "aliases": [
+      "赫爾海姆"
+    ],
+    "chapters": [
+      17,
+      19,
+      20,
+      24
+    ],
+    "searchAliases": [
+      "helheimr"
+    ]
+  },
+  {
+    "id": "yggdrasil",
+    "name": "世界樹",
+    "nameEn": "Yggdrasil",
+    "nameOld": "Yggdrasill",
+    "ipa": "/ˈɪɡdrəsɪl/",
+    "pronounceText": "Ig-druh-sil",
+    "category": "sacred_site",
+    "originRealm": "宇宙中軸",
+    "description": "貫穿九界的巨大梣樹，三條樹根分別伸向阿斯嘉、約頓海姆與尼福爾海姆。樹頂棲有老鷹，樹根被黑龍尼德霍格啃噬，松鼠拉塔托斯克在樹上來回傳遞雙方的惡言，是宇宙秩序的支柱。",
+    "aliases": [
+      "伊格德拉西爾"
+    ],
+    "chapters": [
+      2,
+      3,
+      6,
+      23,
+      24
+    ],
+    "searchAliases": [
+      "yggdrasill",
+      "world tree"
+    ]
+  },
+  {
+    "id": "mimirs-well",
+    "name": "米密爾之井",
+    "nameEn": "Mímir's Well",
+    "nameOld": "Mímisbrunnr",
+    "ipa": "/ˈmiːmɪrz wɛl/",
+    "pronounceText": "Mee-mir's well",
+    "category": "sacred_site",
+    "originRealm": "約頓海姆",
+    "description": "位於世界樹伸向約頓海姆的樹根之下，由智慧巨人米密爾守護。奧丁曾在此獻出一隻眼睛，只為換取飲下一口泉水、洞悉宇宙奧祕與命運的無上智慧。",
+    "aliases": [
+      "智慧之井",
+      "密米爾之泉",
+      "米密爾之泉"
+    ],
+    "chapters": [
+      3,
+      23
+    ],
+    "searchAliases": [
+      "mimir well",
+      "mimisbrunnr"
+    ]
+  },
+  {
+    "id": "ginnungagap",
+    "name": "金倫加鴻溝",
+    "nameEn": "Ginnungagap",
+    "nameOld": "Ginnungagap",
+    "ipa": "/ɡɪˈnʊŋɡəɡæp/",
+    "pronounceText": "Gin-nun-ga-gap",
+    "category": "sacred_site",
+    "originRealm": "宇宙起源",
+    "description": "世界誕生之前，介於冰與火之間的無底空虛，萬物自此而生。",
+    "aliases": [
+      "原初鴻溝"
+    ],
+    "chapters": [
+      1
+    ],
+    "searchAliases": [
+      "yawning void"
+    ]
+  },
+  {
+    "id": "valhalla",
+    "name": "英靈殿",
+    "nameEn": "Valhalla",
+    "nameOld": "Valhöll",
+    "ipa": "/vælˈhælə/",
+    "pronounceText": "Val-hal-la",
+    "category": "sacred_site",
+    "originRealm": "阿斯嘉",
+    "description": "奧丁在阿斯嘉的殿堂，以金盾為瓦，長矛為椽，共有五百四十扇門，收容英勇戰死的戰士；另一半戰死者則由弗蕾雅領往弗爾克範格。",
+    "aliases": [
+      "瓦爾哈拉"
+    ],
+    "chapters": [
+      6,
+      16,
+      23,
+      24
+    ],
+    "searchAliases": [
+      "valholl",
+      "valhol"
+    ]
+  },
+  {
+    "id": "bifrost",
+    "name": "彩虹橋",
+    "nameEn": "Bifröst",
+    "nameOld": "Bifröst",
+    "ipa": "/ˈbɪvrɒst/",
+    "pronounceText": "Biv-rost",
+    "category": "sacred_site",
+    "originRealm": "阿斯嘉",
+    "description": "連接阿斯嘉與米德嘉的燃燒彩橋，由海姆達爾守衛。",
+    "aliases": [
+      "比弗羅斯特"
+    ],
+    "chapters": [
+      2,
+      24
+    ],
+    "searchAliases": [
+      "bifrost",
+      "rainbow bridge"
+    ]
+  },
+  {
+    "id": "mjolnir",
+    "name": "雷神之鎚",
+    "nameEn": "Mjölnir",
+    "nameOld": "Mjǫllnir",
+    "ipa": "/ˈmjɒlnɪər/",
+    "pronounceText": "Myol-neer",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "矮人兄弟布洛克與辛德里所鍛造的無堅不摧之鎚，能召喚雷電並自動飛回索爾手中；因洛基化身牛虻干擾，握柄略短。",
+    "aliases": [
+      "妙爾尼爾"
+    ],
+    "chapters": [
+      5,
+      8,
+      13,
+      14,
+      15,
+      16,
+      21,
+      24
+    ],
+    "searchAliases": [
+      "mjolnir",
+      "mjollnir",
+      "thors hammer"
+    ]
+  },
+  {
+    "id": "gungnir",
+    "name": "永恆之槍",
+    "nameEn": "Gungnir",
+    "nameOld": "Gungnir",
+    "ipa": "/ˈɡʊŋnɪər/",
+    "pronounceText": "Goong-neer",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "矮人伊瓦迪之子鍛造的奧丁神槍，槍尖刻有盧恩符文，擲出後必中目標，也象徵誓約不可違背。",
+    "aliases": [
+      "昆古尼爾"
+    ],
+    "chapters": [
+      7,
+      8,
+      23,
+      24
+    ],
+    "searchAliases": [
+      "odins spear"
+    ]
+  },
+  {
+    "id": "brisingamen",
+    "name": "布里辛嘉曼項鍊",
+    "nameEn": "Brísingamen",
+    "nameOld": "Brísingamen",
+    "ipa": "/ˈbrɪzɪŋəˌmɛn/",
+    "pronounceText": "Briz-ing-uh-men",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "弗蕾雅的絕世黃金項鍊，散發如星辰般的魔力與誘人光輝。",
+    "aliases": [
+      "布里辛嘉曼"
+    ],
+    "chapters": [
+      11,
+      13
+    ],
+    "searchAliases": [
+      "brisingamen"
+    ]
+  },
+  {
+    "id": "idunas-apples",
+    "name": "青春金蘋果",
+    "nameEn": "Apples of Iðunn",
+    "nameOld": "Iðunnar epli",
+    "ipa": "/ˈæpəlz əv ɪˈduːn/",
+    "pronounceText": "Apples of Ih-doon",
+    "category": "artifact",
+    "originRealm": "阿斯嘉",
+    "description": "阿薩諸神維持永恆青春與神力的唯一泉源，由女神伊杜娜守護。",
+    "aliases": [
+      "伊杜娜的金蘋果",
+      "金蘋果"
+    ],
+    "chapters": [
+      9
+    ],
+    "searchAliases": [
+      "apples of iduna",
+      "golden apples"
+    ]
+  },
+  {
+    "id": "freys-sword",
+    "name": "弗雷的魔法劍",
+    "nameEn": "Frey's Sword",
+    "nameOld": "Sverð Freys",
+    "ipa": "/freɪz sɔːrd/",
+    "pronounceText": "Fray's sword",
+    "category": "artifact",
+    "originRealm": "華納海姆",
+    "description": "能自行揮舞作戰的神劍，弗雷將它送給僕人史基尼爾，換得與格爾達的婚約。",
+    "aliases": [
+      "魔法劍",
+      "神劍"
+    ],
+    "chapters": [
+      12,
+      21,
+      24
+    ],
+    "searchAliases": [
+      "freyr sword"
+    ]
+  },
+  {
+    "id": "mead-of-poetry",
+    "name": "詩歌蜜酒",
+    "nameEn": "Mead of Poetry",
+    "nameOld": "Skáldskaparmjǫðr",
+    "ipa": "/miːd əv ˈpoʊɪtri/",
+    "pronounceText": "Mead of Poetry",
+    "category": "artifact",
+    "originRealm": "約頓海姆",
+    "description": "以智者克瓦希爾的血釀成，飲者皆得詩才與智慧。",
+    "aliases": [
+      "魔法蜜酒"
+    ],
+    "chapters": [
+      4
+    ],
+    "searchAliases": [
+      "odrerir",
+      "skaldic mead"
+    ]
+  },
+  {
+    "id": "gjallarhorn",
+    "name": "加拉爾號角",
+    "nameEn": "Gjallarhorn",
+    "nameOld": "Gjallarhorn",
+    "ipa": "/ˈjɑːlərhɔːrn/",
+    "pronounceText": "Yal-lar-horn",
+    "category": "artifact",
+    "originRealm": "阿斯嘉",
+    "description": "海姆達爾持有的號角，平時藏於世界樹下的泉水之中，終局之日吹響以召集諸神。",
+    "aliases": [
+      "黃昏號角"
+    ],
+    "chapters": [
+      2,
+      3,
+      6,
+      24
+    ],
+    "searchAliases": [
+      "gjallar"
+    ]
+  },
+  {
+    "id": "gleipnir",
+    "name": "格萊普尼爾魔索",
+    "nameEn": "Gleipnir",
+    "nameOld": "Gleipnir",
+    "ipa": "/ˈɡleɪpnɪər/",
+    "pronounceText": "Glayp-neer",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "以貓步聲、女人鬚、山根等不存在之物編成的纖細魔索，用以束縛芬里爾。",
+    "aliases": [
+      "魔索",
+      "格萊普尼爾"
+    ],
+    "chapters": [
+      18
+    ],
+    "searchAliases": []
+  },
+  {
+    "id": "ymir",
+    "name": "尤彌爾",
+    "nameEn": "Ymir",
+    "nameOld": "Ymir",
+    "ipa": "/ˈiːmɪər/",
+    "pronounceText": "Ee-meer",
+    "category": "figure",
+    "originRealm": "金倫加鴻溝",
+    "description": "第一位霜巨人，誕生於冰與火相遇之處。他被奧丁、維利與維伊所殺，屍身化為大地、海洋與天空。",
+    "aliases": [
+      "尤米爾"
+    ],
+    "searchAliases": [
+      "aurgelmir"
+    ],
+    "chapters": [
+      1,
+      2,
+      23
+    ]
+  },
+  {
+    "id": "audhumla",
+    "name": "奧都姆拉",
+    "nameEn": "Audhumla",
+    "nameOld": "Auðumbla",
+    "ipa": "/ɔːˈðʊmblə/",
+    "pronounceText": "Oh-thoom-bla",
+    "category": "creature",
+    "originRealm": "金倫加鴻溝",
+    "description": "從融冰中誕生的原初母牛，乳汁餵養尤彌爾，並舔舐鹹冰舔出了諸神的祖先布里。",
+    "aliases": [
+      "奧都姆布拉"
+    ],
+    "searchAliases": [
+      "audumbla"
+    ],
+    "chapters": [
+      1
+    ]
+  },
+  {
+    "id": "buri",
+    "name": "布里",
+    "nameEn": "Buri",
+    "nameOld": "Búri",
+    "ipa": "/ˈbʊri/",
+    "pronounceText": "Boo-ree",
+    "category": "figure",
+    "originRealm": "金倫加鴻溝",
+    "description": "被奧都姆拉從冰中舔出的第一位神，包爾之父，奧丁的祖父。",
+    "aliases": [],
+    "searchAliases": [
+      "buri"
+    ],
+    "chapters": [
+      1,
+      11,
+      13,
+      19
+    ]
+  },
+  {
+    "id": "mimir",
+    "name": "米密爾",
+    "nameEn": "Mímir",
+    "nameOld": "Mímir",
+    "ipa": "/ˈmiːmɪər/",
+    "pronounceText": "Mee-mir",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "以智慧著稱的守井者。傳說他在阿薩與華納的戰爭後被華納神族斬首，奧丁以香草保存其頭顱，在重大時刻向它請益。",
+    "aliases": [
+      "密米爾"
+    ],
+    "searchAliases": [
+      "mimir",
+      "mimr"
+    ],
+    "chapters": [
+      3,
+      6,
+      23,
+      24
+    ]
+  },
+  {
+    "id": "huginn",
+    "name": "胡金",
+    "nameEn": "Huginn",
+    "nameOld": "Huginn",
+    "ipa": "/ˈhjuːɡɪn/",
+    "pronounceText": "Hyoo-gin",
+    "category": "creature",
+    "originRealm": "阿斯嘉",
+    "description": "奧丁的烏鴉，名字意為「思緒」。每日清晨飛遍九界，傍晚回到奧丁肩上低語所見所聞。",
+    "aliases": [],
+    "searchAliases": [
+      "thought"
+    ],
+    "chapters": [
+      3,
+      17
+    ]
+  },
+  {
+    "id": "muninn",
+    "name": "霧尼",
+    "nameEn": "Muninn",
+    "nameOld": "Muninn",
+    "ipa": "/ˈmjuːnɪn/",
+    "pronounceText": "Myoo-nin",
+    "category": "creature",
+    "originRealm": "阿斯嘉",
+    "description": "奧丁的烏鴉，名字意為「記憶」。《格里姆尼爾之歌》中，奧丁坦言他更擔心霧尼一去不返。",
+    "aliases": [],
+    "searchAliases": [
+      "memory"
+    ],
+    "chapters": [
+      3,
+      17
+    ]
+  },
+  {
+    "id": "sleipnir",
+    "name": "斯雷普尼爾",
+    "nameEn": "Sleipnir",
+    "nameOld": "Sleipnir",
+    "ipa": "/ˈsleɪpnɪər/",
+    "pronounceText": "Slayp-neer",
+    "category": "creature",
+    "originRealm": "阿斯嘉",
+    "description": "奧丁的八足神駒，由洛基化作母馬與神駒斯瓦迪爾法利所生。赫莫德曾借牠騎入冥界。",
+    "aliases": [
+      "斯萊布尼爾"
+    ],
+    "searchAliases": [
+      "sleipner"
+    ],
+    "chapters": [
+      5,
+      16,
+      19,
+      20,
+      23,
+      24
+    ]
+  },
+  {
+    "id": "valkyrie",
+    "name": "女武神",
+    "nameEn": "Valkyrie",
+    "nameOld": "valkyrja",
+    "ipa": "/ˈvælkɪri/",
+    "pronounceText": "Val-kih-ree",
+    "category": "creature",
+    "originRealm": "阿斯嘉",
+    "description": "古諾爾斯語 valkyrja 意為「挑選戰死者的人」，奉奧丁之命在戰場上挑選英靈，並在英靈殿中斟酒。",
+    "aliases": [
+      "瓦爾基里"
+    ],
+    "searchAliases": [
+      "valkyrja",
+      "valkyries"
+    ],
+    "chapters": [
+      6,
+      23
+    ]
+  },
+  {
+    "id": "njord",
+    "name": "尼奧爾德",
+    "nameEn": "Njörðr",
+    "nameOld": "Njǫrðr",
+    "ipa": "/ˈnjɔːrd/",
+    "pronounceText": "Nyord",
+    "category": "figure",
+    "originRealm": "華納海姆",
+    "description": "華納神族的海神，掌管航海、漁獵與財富。他與弗雷、弗蕾雅作為人質來到阿斯嘉，後與絲卡蒂短暫結為夫妻。",
+    "aliases": [
+      "尼約爾德"
+    ],
+    "searchAliases": [
+      "njord",
+      "njordr"
+    ],
+    "chapters": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "skadi",
+    "name": "絲卡蒂",
+    "nameEn": "Skaði",
+    "nameOld": "Skaði",
+    "ipa": "/ˈskɑːdi/",
+    "pronounceText": "Skah-dee",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "巨人夏基之女，冬季、滑雪與狩獵女神。為父報仇闖入阿斯嘉，後來親手在洛基頭上懸掛毒蛇。",
+    "aliases": [
+      "斯卡蒂"
+    ],
+    "searchAliases": [
+      "skadi"
+    ],
+    "chapters": [
+      10,
+      22
+    ]
+  },
+  {
+    "id": "gerd",
+    "name": "格爾達",
+    "nameEn": "Gerðr",
+    "nameOld": "Gerðr",
+    "ipa": "/ɡɛrd/",
+    "pronounceText": "Gerd",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "巨人吉米爾之女，容光如極光般照亮天地。弗雷為她送出魔法劍，兩人終成婚。",
+    "aliases": [],
+    "searchAliases": [
+      "gerdr",
+      "gerd"
+    ],
+    "chapters": [
+      12
+    ]
+  },
+  {
+    "id": "skirnir",
+    "name": "史基尼爾",
+    "nameEn": "Skírnir",
+    "nameOld": "Skírnir",
+    "ipa": "/ˈskɪərnɪər/",
+    "pronounceText": "Skeer-neer",
+    "category": "figure",
+    "originRealm": "華納海姆",
+    "description": "弗雷的忠僕與使者，受命前往約頓海姆向格爾達求婚，並因此得到弗雷的魔法劍。",
+    "aliases": [],
+    "searchAliases": [
+      "skirnir"
+    ],
+    "chapters": [
+      12,
+      18,
+      24
+    ]
+  },
+  {
+    "id": "brokkr",
+    "name": "布洛克",
+    "nameEn": "Brokkr",
+    "nameOld": "Brokkr",
+    "ipa": "/ˈbrɒkər/",
+    "pronounceText": "Brok-er",
+    "category": "figure",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "矮人鍛造師辛德里之兄，在熔爐旁拉動風箱，並與洛基以頭顱打賭。",
+    "aliases": [],
+    "searchAliases": [
+      "brokk"
+    ],
+    "chapters": [
+      8
+    ]
+  },
+  {
+    "id": "sindri",
+    "name": "辛德里",
+    "nameEn": "Sindri",
+    "nameOld": "Sindri",
+    "ipa": "/ˈsɪndri/",
+    "pronounceText": "Sin-dree",
+    "category": "figure",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "矮人鍛造大師，鍛出雷神之鎚、德羅普尼爾與古林博斯帝。亦稱艾特里 (Eitri)。",
+    "aliases": [],
+    "searchAliases": [
+      "eitri"
+    ],
+    "chapters": [
+      8
+    ]
+  },
+  {
+    "id": "sons-of-ivaldi",
+    "name": "伊瓦迪之子",
+    "nameEn": "Sons of Ívaldi",
+    "nameOld": "Ívalda synir",
+    "ipa": "/ˈiːvɑːldi/",
+    "pronounceText": "Ee-vahl-dee",
+    "category": "figure",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "矮人工匠兄弟，為諸神鍛造希芙的金髮、斯基德布拉德尼爾與永恆之槍。",
+    "aliases": [],
+    "searchAliases": [
+      "ivaldi",
+      "ivaldis sons"
+    ],
+    "chapters": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "hrungnir",
+    "name": "赫倫格納",
+    "nameEn": "Hrungnir",
+    "nameOld": "Hrungnir",
+    "ipa": "/ˈhrʊŋnɪər/",
+    "pronounceText": "Hroong-neer",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "頭顱與心臟皆由石頭構成的巨人，手持磨刀石，在決鬥中被索爾擊敗。",
+    "aliases": [],
+    "searchAliases": [
+      "hrungnir"
+    ],
+    "chapters": [
+      16
+    ]
+  },
+  {
+    "id": "surtr",
+    "name": "蘇爾特",
+    "nameEn": "Surtr",
+    "nameOld": "Surtr",
+    "ipa": "/ˈsʊərtər/",
+    "pronounceText": "Soor-ter",
+    "category": "figure",
+    "originRealm": "穆斯貝爾海姆",
+    "description": "手持火焰之劍的火巨人，守衛穆斯貝爾海姆。諸神黃昏之日他殺死弗雷，並以烈焰焚盡九界。",
+    "aliases": [],
+    "searchAliases": [
+      "surt"
+    ],
+    "chapters": [
+      1,
+      12,
+      21,
+      24
+    ]
+  },
+  {
+    "id": "kvasir",
+    "name": "克瓦希爾",
+    "nameEn": "Kvasir",
+    "nameOld": "Kvasir",
+    "ipa": "/ˈkvɑːsɪər/",
+    "pronounceText": "Kvah-seer",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "由阿薩與華納諸神的唾液共同創造的智者，被矮人殺害後，其鮮血被釀成詩歌蜜酒。",
+    "aliases": [],
+    "searchAliases": [
+      "kvasir"
+    ],
+    "chapters": [
+      4
+    ]
+  },
+  {
+    "id": "sigyn",
+    "name": "西格恩",
+    "nameEn": "Sigyn",
+    "nameOld": "Sigyn",
+    "ipa": "/ˈsɪɡɪn/",
+    "pronounceText": "Sig-in",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "洛基忠貞的妻子，在洛基受刑時捧碗承接毒液，是諸神中少數不離不棄之人。",
+    "aliases": [],
+    "searchAliases": [
+      "sigyn"
+    ],
+    "chapters": [
+      22
+    ]
+  },
+  {
+    "id": "thrym",
+    "name": "索列姆",
+    "nameEn": "Thrym",
+    "nameOld": "Þrymr",
+    "ipa": "/θrɪm/",
+    "pronounceText": "Thrim",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "霜巨人之王，偷走雷神之鎚並要求弗蕾雅為妻，最後在婚宴上被索爾所殺。",
+    "aliases": [],
+    "searchAliases": [
+      "thrymr",
+      "prymr"
+    ],
+    "chapters": [
+      13
+    ]
+  },
+  {
+    "id": "utgard-loki",
+    "name": "烏特迦洛基",
+    "nameEn": "Útgarða-Loki",
+    "nameOld": "Útgarða-Loki",
+    "ipa": "/ˈuːtɡɑːrðə ˈloʊki/",
+    "pronounceText": "Oot-gard-uh Low-key",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "烏特迦城之王，以幻術戲弄索爾與洛基。他與火神洛基並非同一人，名字意為「外域的洛基」。",
+    "aliases": [],
+    "searchAliases": [
+      "utgard loki",
+      "utgarda-loki"
+    ],
+    "chapters": [
+      14
+    ]
+  },
+  {
+    "id": "hymir",
+    "name": "希米爾",
+    "nameEn": "Hymir",
+    "nameOld": "Hymir",
+    "ipa": "/ˈhiːmɪər/",
+    "pronounceText": "Hee-meer",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "擁有巨釜的霜巨人，與索爾一同出海釣魚，在世界之蛇出水時嚇得割斷釣繩。",
+    "aliases": [],
+    "searchAliases": [
+      "hymir"
+    ],
+    "chapters": [
+      15
+    ]
+  },
+  {
+    "id": "aegir",
+    "name": "埃吉爾",
+    "nameEn": "Ægir",
+    "nameOld": "Ægir",
+    "ipa": "/ˈaɪɡɪər/",
+    "pronounceText": "Eye-gir",
+    "category": "figure",
+    "originRealm": "海洋",
+    "description": "海之巨人，擅長釀酒，其宴會是諸神歡聚之所，洛基大鬧的宴會即在他的大廳舉行。",
+    "aliases": [],
+    "searchAliases": [
+      "aegir",
+      "gymir"
+    ],
+    "chapters": [
+      15,
+      21,
+      22
+    ]
+  },
+  {
+    "id": "thjazi",
+    "name": "夏基",
+    "nameEn": "Þjazi",
+    "nameOld": "Þjazi",
+    "ipa": "/ˈθjɑːtsi/",
+    "pronounceText": "Thyah-tsi",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "能化作巨鷹的風暴巨人，擄走伊杜娜，被諸神於阿斯嘉城牆下燒死，其女為絲卡蒂。",
+    "aliases": [
+      "夏基"
+    ],
+    "searchAliases": [
+      "thjazi",
+      "thiazi"
+    ],
+    "chapters": [
+      9,
+      10,
+      22
+    ]
+  },
+  {
+    "id": "hermod",
+    "name": "赫莫德",
+    "nameEn": "Hermóðr",
+    "nameOld": "Hermóðr",
+    "ipa": "/ˈhɜːrmoʊd/",
+    "pronounceText": "Her-mohd",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "奧丁之子，被稱為「勇者」，騎乘斯雷普尼爾進入冥界向海拉為巴爾德求情。",
+    "aliases": [],
+    "searchAliases": [
+      "hermod",
+      "hermodr"
+    ],
+    "chapters": [
+      20
+    ]
+  },
+  {
+    "id": "nanna",
+    "name": "南娜",
+    "nameEn": "Nanna",
+    "nameOld": "Nanna",
+    "ipa": "/ˈnɑːnə/",
+    "pronounceText": "Nah-nuh",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "巴爾德之妻，在丈夫的葬禮上因悲痛而心碎身亡。",
+    "aliases": [],
+    "searchAliases": [
+      "nanna"
+    ],
+    "chapters": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": "vali",
+    "name": "瓦利",
+    "nameEn": "Váli",
+    "nameOld": "Váli",
+    "ipa": "/ˈvɑːli/",
+    "pronounceText": "Vah-lee",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "北歐神話有兩位瓦利：一位是奧丁與琳達之子，出生一日便為巴爾德復仇並在諸神黃昏後倖存；另一位是洛基之子，被諸神變成惡狼撕裂兄弟納爾弗。",
+    "aliases": [],
+    "searchAliases": [
+      "vali"
+    ],
+    "chapters": [
+      19,
+      22,
+      24
+    ]
+  },
+  {
+    "id": "narfi",
+    "name": "納爾弗",
+    "nameEn": "Narfi",
+    "nameOld": "Narfi",
+    "ipa": "/ˈnɑːrvi/",
+    "pronounceText": "Nar-vee",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "洛基與西格恩之子，被變成惡狼的兄弟瓦利撕碎，其腸子被用來縛住洛基。",
+    "aliases": [],
+    "searchAliases": [
+      "nari",
+      "narfi"
+    ],
+    "chapters": [
+      22
+    ]
+  },
+  {
+    "id": "garmr",
+    "name": "加姆",
+    "nameEn": "Garmr",
+    "nameOld": "Garmr",
+    "ipa": "/ɡɑːrm/",
+    "pronounceText": "Garm",
+    "category": "creature",
+    "originRealm": "海爾海姆",
+    "description": "守衛冥界入口格尼巴洞窟的血紅胸膛惡犬。諸神黃昏之日掙脫鎖鍊，與提爾同歸於盡。",
+    "aliases": [],
+    "searchAliases": [
+      "garm"
+    ],
+    "chapters": [
+      19,
+      24
+    ]
+  },
+  {
+    "id": "svadilfari",
+    "name": "斯瓦迪爾法利",
+    "nameEn": "Svaðilfari",
+    "nameOld": "Svaðilfari",
+    "ipa": "/ˈsvɑːðɪlfɑːri/",
+    "pronounceText": "Svah-dil-fah-ree",
+    "category": "creature",
+    "originRealm": "約頓海姆",
+    "description": "石匠巨人的神駿，一夜可搬運驚人巨石；被化作母馬的洛基誘走，並與之生下斯雷普尼爾。",
+    "aliases": [],
+    "searchAliases": [
+      "svadilfari"
+    ],
+    "chapters": [
+      5
+    ]
+  },
+  {
+    "id": "suttung",
+    "name": "蘇圖恩",
+    "nameEn": "Suttungr",
+    "nameOld": "Suttungr",
+    "ipa": "/ˈsʊtʊŋ/",
+    "pronounceText": "Soot-oong",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "巨人吉林之子，將詩歌蜜酒藏於希尼特比約格山並讓女兒岡洛德看守。",
+    "aliases": [],
+    "searchAliases": [
+      "suttung"
+    ],
+    "chapters": [
+      4,
+      23
+    ]
+  },
+  {
+    "id": "gunnlod",
+    "name": "岡洛德",
+    "nameEn": "Gunnlöð",
+    "nameOld": "Gunnlǫð",
+    "ipa": "/ˈɡʊnlɒð/",
+    "pronounceText": "Goon-lod",
+    "category": "figure",
+    "originRealm": "約頓海姆",
+    "description": "蘇圖恩之女，看守詩歌蜜酒，與奧丁共度三夜後讓他飲盡三缸蜜酒。",
+    "aliases": [],
+    "searchAliases": [
+      "gunnlod"
+    ],
+    "chapters": [
+      4
+    ]
+  },
+  {
+    "id": "hnoss",
+    "name": "赫諾薩",
+    "nameEn": "Hnoss",
+    "nameOld": "Hnoss",
+    "ipa": "/hnɒs/",
+    "pronounceText": "Nos",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "弗蕾雅與奧德之女，名字意為「珍寶」，據說美得連「珍貴之物」皆以她命名。",
+    "aliases": [],
+    "searchAliases": [
+      "hnossa"
+    ],
+    "chapters": [
+      2,
+      11
+    ]
+  },
+  {
+    "id": "odr",
+    "name": "奧德",
+    "nameEn": "Óðr",
+    "nameOld": "Óðr",
+    "ipa": "/ˈoʊðər/",
+    "pronounceText": "Oh-thur",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "弗蕾雅之夫，長年遠遊不歸，弗蕾雅思念落淚，淚水落於岩石化為黃金。",
+    "aliases": [],
+    "searchAliases": [
+      "odr"
+    ],
+    "chapters": [
+      11
+    ]
+  },
+  {
+    "id": "magni",
+    "name": "馬格尼",
+    "nameEn": "Magni",
+    "nameOld": "Magni",
+    "ipa": "/ˈmɑːɡni/",
+    "pronounceText": "Mahg-nee",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "索爾與女巨人雅恩薩克薩之子，名字意為「強壯」。出生三日便搬開壓住父親的巨腿，並在諸神黃昏後與弟弟摩迪繼承雷神之鎚。",
+    "aliases": [],
+    "searchAliases": [
+      "magni"
+    ],
+    "chapters": [
+      16,
+      24
+    ]
+  },
+  {
+    "id": "groa",
+    "name": "格蘿阿",
+    "nameEn": "Gróa",
+    "nameOld": "Gróa",
+    "ipa": "/ˈɡroʊɑː/",
+    "pronounceText": "Groh-ah",
+    "category": "figure",
+    "originRealm": "阿斯嘉",
+    "description": "精通咒歌的女先知，嘗試取出索爾額頭的磨刀石碎片，卻因聽聞丈夫奧爾萬迪爾的消息太過喜悅而忘記咒語。",
+    "aliases": [],
+    "searchAliases": [
+      "groa"
+    ],
+    "chapters": [
+      16
+    ]
+  },
+  {
+    "id": "aesir",
+    "name": "阿薩神族",
+    "nameEn": "Æsir",
+    "nameOld": "Æsir",
+    "ipa": "/ˈiːsɪər/",
+    "pronounceText": "Ee-seer",
+    "category": "concept",
+    "originRealm": "阿斯嘉",
+    "description": "以奧丁為首的主神族群，居於阿斯嘉，主司戰爭、智慧、雷電與法律。單數為 áss。",
+    "aliases": [
+      "阿薩族"
+    ],
+    "searchAliases": [
+      "aesir",
+      "asir",
+      "ass"
+    ],
+    "chapters": [
+      4,
+      7,
+      17,
+      19,
+      21
+    ]
+  },
+  {
+    "id": "vanir",
+    "name": "華納神族",
+    "nameEn": "Vanir",
+    "nameOld": "Vanir",
+    "ipa": "/ˈvɑːnɪər/",
+    "pronounceText": "Vah-neer",
+    "category": "concept",
+    "originRealm": "華納海姆",
+    "description": "主司豐饒、海洋與魔法的神族，與阿薩神族經歷戰爭後和平共處，並互換人質。",
+    "aliases": [
+      "華納族"
+    ],
+    "searchAliases": [
+      "vanir"
+    ],
+    "chapters": [
+      4,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "jotnar",
+    "name": "巨人族",
+    "nameEn": "Jötnar",
+    "nameOld": "jǫtnar",
+    "ipa": "/ˈjɒtnɑːr/",
+    "pronounceText": "Yot-nar",
+    "category": "concept",
+    "originRealm": "約頓海姆",
+    "description": "居於約頓海姆的巨人（單數 jötunn），既是諸神的敵人，也常與諸神通婚，是智慧與混沌的來源。",
+    "aliases": [
+      "約頓巨人"
+    ],
+    "searchAliases": [
+      "jotnar",
+      "jotunn",
+      "jotunn",
+      "giants"
+    ],
+    "chapters": [
+      12,
+      16
+    ]
+  },
+  {
+    "id": "frost-giants",
+    "name": "霜巨人",
+    "nameEn": "Frost Giants",
+    "nameOld": "hrímþursar",
+    "ipa": "/frɒst ˈdʒaɪənts/",
+    "pronounceText": "Frost Giants",
+    "category": "concept",
+    "originRealm": "約頓海姆",
+    "description": "由尤彌爾所生的巨人後裔，古諾爾斯語稱 hrímþursar，是諸神最古老的宿敵。",
+    "aliases": [],
+    "searchAliases": [
+      "hrimthursar",
+      "rime giants"
+    ],
+    "chapters": [
+      1,
+      3,
+      5,
+      8,
+      13,
+      15,
+      23,
+      24
+    ]
+  },
+  {
+    "id": "dwarves",
+    "name": "矮人",
+    "nameEn": "Dwarves",
+    "nameOld": "dvergar",
+    "ipa": "/dwɔːrvz/",
+    "pronounceText": "Dwarves",
+    "category": "concept",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "據《欺騙古魯菲》所述，矮人自尤彌爾屍身的蛆蟲中誕生，棲居地底，是九界最出色的工匠。",
+    "aliases": [
+      "侏儒"
+    ],
+    "searchAliases": [
+      "dvergar",
+      "dwarf"
+    ],
+    "chapters": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      18,
+      21
+    ]
+  },
+  {
+    "id": "mistletoe",
+    "name": "槲寄生",
+    "nameEn": "Mistletoe",
+    "nameOld": "mistilteinn",
+    "ipa": "/ˈmɪsəltoʊ/",
+    "pronounceText": "Mis-ul-toe",
+    "category": "concept",
+    "originRealm": "阿斯嘉",
+    "description": "弗麗嘉唯一沒有索取誓言的植物，被洛基削成投射物，奪走了巴爾德的性命。",
+    "aliases": [],
+    "searchAliases": [
+      "mistilteinn"
+    ],
+    "chapters": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": "fimbulwinter",
+    "name": "芬布爾之冬",
+    "nameEn": "Fimbulwinter",
+    "nameOld": "Fimbulvetr",
+    "ipa": "/ˈfɪmbəlˌwɪntər/",
+    "pronounceText": "Fim-bul-win-ter",
+    "category": "concept",
+    "originRealm": "米德嘉",
+    "description": "諸神黃昏前連續三年沒有夏天的嚴冬，人間陷入戰亂與饑荒。",
+    "aliases": [],
+    "searchAliases": [
+      "fimbulvetr"
+    ],
+    "chapters": [
+      24
+    ]
+  },
+  {
+    "id": "ragnarok",
+    "name": "諸神的黃昏",
+    "nameEn": "Ragnarök",
+    "nameOld": "Ragnarǫk",
+    "ipa": "/ˈræɡnərɒk/",
+    "pronounceText": "Rag-nuh-rok",
+    "category": "concept",
+    "originRealm": "米德嘉",
+    "description": "北歐神話的末日之戰。ragnarök 原意為「諸神的命運」，後世誤作 ragnarøkkr「諸神的黃昏」。世界焚毀後會有新大地從海中升起。",
+    "aliases": [
+      "諸神黃昏"
+    ],
+    "searchAliases": [
+      "ragnarok",
+      "ragnarokr",
+      "twilight of the gods"
+    ],
+    "chapters": [
+      3,
+      15,
+      19,
+      20,
+      23,
+      24
+    ]
+  },
+  {
+    "id": "runes",
+    "name": "盧恩文字",
+    "nameEn": "Runes",
+    "nameOld": "rúnar",
+    "ipa": "/ruːnz/",
+    "pronounceText": "Roonz",
+    "category": "concept",
+    "originRealm": "米德嘉",
+    "description": "古日耳曼人的文字與魔法符號。奧丁曾倒吊於世界樹九日九夜，終於獲得盧恩的奧祕。",
+    "aliases": [
+      "盧恩符文",
+      "盧恩"
+    ],
+    "searchAliases": [
+      "runar",
+      "futhark"
+    ],
+    "chapters": [
+      3,
+      7,
+      12,
+      19,
+      23,
+      24
+    ]
+  },
+  {
+    "id": "edda",
+    "name": "埃達",
+    "nameEn": "Edda",
+    "nameOld": "Edda",
+    "ipa": "/ˈɛdə/",
+    "pronounceText": "Eh-duh",
+    "category": "concept",
+    "originRealm": "冰島",
+    "description": "北歐神話最重要的兩部典籍：約 1270 年的《詩體埃達》（國王手稿）與約 1220 年由斯諾里・斯圖魯松所寫的《散文埃達》。",
+    "aliases": [],
+    "searchAliases": [
+      "edda",
+      "poetic edda",
+      "prose edda"
+    ],
+    "chapters": []
+  },
+  {
+    "id": "nidhogg",
+    "name": "尼德霍格",
+    "nameEn": "Níðhöggr",
+    "nameOld": "Níðhǫggr",
+    "ipa": "/ˈnɪdhɒɡ/",
+    "pronounceText": "Nid-hog",
+    "category": "creature",
+    "originRealm": "尼福爾海姆",
+    "description": "棲於尼福爾海姆的黑龍，日夜啃噬世界樹的根。《女先知的預言》說它在諸神黃昏後銜著屍體飛越新世界。",
+    "aliases": [],
+    "searchAliases": [
+      "nidhogg",
+      "nidhoggr"
+    ],
+    "chapters": [
+      24
+    ]
+  },
+  {
+    "id": "naglfar",
+    "name": "納吉爾法",
+    "nameEn": "Naglfar",
+    "nameOld": "Naglfar",
+    "ipa": "/ˈnæɡlfɑːr/",
+    "pronounceText": "Nag-l-far",
+    "category": "artifact",
+    "originRealm": "海爾海姆",
+    "description": "以死者的指甲與趾甲造成的巨船，諸神黃昏之日脫離繫泊，載著霜巨人駛向戰場。",
+    "aliases": [],
+    "searchAliases": [
+      "naglfar"
+    ],
+    "chapters": [
+      24
+    ]
+  },
+  {
+    "id": "skidbladnir",
+    "name": "斯基德布拉德尼爾",
+    "nameEn": "Skíðblaðnir",
+    "nameOld": "Skíðblaðnir",
+    "ipa": "/ˈskɪðblɑːðnɪər/",
+    "pronounceText": "Skeed-blad-neer",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "伊瓦迪之子為弗雷鍛造的魔法戰艦，能容納全體神明，不用時可摺成手帕大小，且永遠順風。",
+    "aliases": [],
+    "searchAliases": [
+      "skidbladnir",
+      "skidbladner"
+    ],
+    "chapters": [
+      7
+    ]
+  },
+  {
+    "id": "draupnir",
+    "name": "德羅普尼爾",
+    "nameEn": "Draupnir",
+    "nameOld": "Draupnir",
+    "ipa": "/ˈdrɔːpnɪər/",
+    "pronounceText": "Drawp-neer",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "辛德里鍛造的黃金指環，每逢第九個夜晚便滴落八枚一模一樣的金環。奧丁將它放在巴爾德的火葬柴堆上。",
+    "aliases": [],
+    "searchAliases": [
+      "draupnir"
+    ],
+    "chapters": [
+      8,
+      12,
+      20
+    ]
+  },
+  {
+    "id": "gullinbursti",
+    "name": "古林博斯帝",
+    "nameEn": "Gullinbursti",
+    "nameOld": "Gullinbursti",
+    "ipa": "/ˈɡʊlɪnˌbʊrsti/",
+    "pronounceText": "Gul-in-bur-stee",
+    "category": "artifact",
+    "originRealm": "斯瓦塔爾法海姆",
+    "description": "辛德里為弗雷鍛造的金鬃野豬，奔跑速度勝過任何駿馬，鬃毛在黑夜中也能發光。",
+    "aliases": [],
+    "searchAliases": [
+      "gullinbursti"
+    ],
+    "chapters": [
+      8
+    ]
+  }
 ]

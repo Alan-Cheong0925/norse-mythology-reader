@@ -5,6 +5,7 @@
       "id": 7,
       "eraId": "era2",
       "title": "希芙的金髮",
+      "titleEn": "Sif's Golden Hair",
       "englishReference": "Sif's Golden Hair (Skáldskaparmál)",
       "readingTimeMinutes": 7,
       "summary": "洛基惡作劇剪去希芙引以為傲的金色長髮，觸怒雷神索爾，被迫潛入斯瓦塔爾法海姆向矮人工匠求取神物補償。",
@@ -29,15 +30,27 @@
         "伊瓦迪之子打造出能自行生長的純金長髮、魔法戰艦與永恆之槍"
       ],
       "foreshadowing": [
-        { "text": "洛基手握三件珍寶卻不甘寂寞，隨即與另一對矮人兄弟打下賭命之約，促成雷神之鎚的誕生。", "targetChapterId": 8 }
+        {
+          "text": "洛基手握三件珍寶卻不甘寂寞，隨即與另一對矮人兄弟打下賭命之約，促成雷神之鎚的誕生。",
+          "targetChapterId": 8
+        }
       ],
-      "featuredCharacters": ["sif", "thor", "loki"],
-      "featuredLore": ["svartalfheim", "asgard", "gungnir"]
+      "featuredCharacters": [
+        "sif",
+        "thor",
+        "loki"
+      ],
+      "featuredLore": [
+        "svartalfheim",
+        "asgard",
+        "gungnir"
+      ]
     },
     {
       "id": 8,
       "eraId": "era2",
       "title": "雷神之鎚與神器的誕生",
+      "titleEn": "Mjölnir and the Treasures of the Gods",
       "englishReference": "How Brock Brought Judgment on Loki / The Hammer of Thor (Skáldskaparmál)",
       "readingTimeMinutes": 8,
       "summary": "洛基拿自己的頭顱與矮人兄弟布洛克和辛德里打賭，在熔爐邊化身牛虻百般阻撓，卻依然見證了雷神之鎚的問世。",
@@ -62,16 +75,34 @@
         "洛基以「頭與脖子」的文字遊戲保命，卻被縫上雙唇"
       ],
       "foreshadowing": [
-        { "text": "雷神之鎚成為阿斯嘉最重要的防線，也引來巨人族處心積慮的窺伺與盜奪。", "targetChapterId": 13 },
-        { "text": "雷神之鎚終將在諸神的黃昏中，伴隨索爾迎戰宿敵耶夢加得。", "targetChapterId": 24 }
+        {
+          "text": "雷神之鎚成為阿斯嘉最重要的防線，也引來巨人族處心積慮的窺伺與盜奪。",
+          "targetChapterId": 13
+        },
+        {
+          "text": "雷神之鎚終將在諸神的黃昏中，伴隨索爾迎戰宿敵耶夢加得。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["thor", "odin", "loki", "sif", "frey"],
-      "featuredLore": ["mjolnir", "gungnir", "svartalfheim", "asgard"]
+      "featuredCharacters": [
+        "thor",
+        "odin",
+        "loki",
+        "sif",
+        "frey"
+      ],
+      "featuredLore": [
+        "mjolnir",
+        "gungnir",
+        "svartalfheim",
+        "asgard"
+      ]
     },
     {
       "id": 9,
       "eraId": "era2",
       "title": "青春金蘋果失竊記",
+      "titleEn": "The Theft of Iduna's Apples",
       "englishReference": "Iduna and Her Apples (Skáldskaparmál)",
       "readingTimeMinutes": 8,
       "summary": "洛基遭巨人夏基俘虜，為求脫身竟將守護青春金蘋果的女神伊杜娜誘出阿斯嘉，諸神頓時蒼老衰弱，陷入前所未有的危機。",
@@ -96,16 +127,32 @@
         "洛基將伊杜娜變作核桃帶回，諸神於城牆點火燒落追擊的夏基"
       ],
       "foreshadowing": [
-        { "text": "夏基死於阿斯嘉城內，他的女兒絲卡蒂即將披甲南下復仇。", "targetChapterId": 10 },
-        { "text": "洛基為自保不惜出賣神域命脈，諸神對他的信任開始出現難以彌合的裂痕。", "targetChapterId": 21 }
+        {
+          "text": "夏基死於阿斯嘉城內，他的女兒絲卡蒂即將披甲南下復仇。",
+          "targetChapterId": 10
+        },
+        {
+          "text": "洛基為自保不惜出賣神域命脈，諸神對他的信任開始出現難以彌合的裂痕。",
+          "targetChapterId": 21
+        }
       ],
-      "featuredCharacters": ["iduna", "loki", "odin", "freya"],
-      "featuredLore": ["idunas-apples", "asgard", "jotunheim"]
+      "featuredCharacters": [
+        "iduna",
+        "loki",
+        "odin",
+        "freya"
+      ],
+      "featuredLore": [
+        "idunas-apples",
+        "asgard",
+        "jotunheim"
+      ]
     },
     {
       "id": 10,
       "eraId": "era2",
       "title": "雪山女巨人絲卡蒂的復仇",
+      "titleEn": "Skaði's Revenge",
       "englishReference": "Skadi (Skáldskaparmál)",
       "readingTimeMinutes": 7,
       "summary": "巨人夏基之女絲卡蒂披甲攜矛闖入阿斯嘉討要血債，諸神以選婿與逗她發笑作為和解，卻造就一段冰山與大海格格不入的婚姻。",
@@ -130,15 +177,27 @@
         "奧丁將夏基雙眼化為星辰；絲卡蒂與尼奧爾德因雪山與海濱習性不合最終分居"
       ],
       "foreshadowing": [
-        { "text": "絲卡蒂對洛基懷恨在心，日後在洛基受罰時，正是她親手懸上滴毒的巨蛇。", "targetChapterId": 22 }
+        {
+          "text": "絲卡蒂對洛基懷恨在心，日後在洛基受罰時，正是她親手懸上滴毒的巨蛇。",
+          "targetChapterId": 22
+        }
       ],
-      "featuredCharacters": ["loki", "odin", "balder"],
-      "featuredLore": ["jotunheim", "asgard", "vanaheim"]
+      "featuredCharacters": [
+        "loki",
+        "odin",
+        "balder"
+      ],
+      "featuredLore": [
+        "jotunheim",
+        "asgard",
+        "vanaheim"
+      ]
     },
     {
       "id": 11,
       "eraId": "era2",
       "title": "弗蕾雅的項鍊",
+      "titleEn": "Freya's Necklace",
       "englishReference": "How Freya Obtained Her Necklace and Lost Her Husband (Sörla þáttr)",
       "readingTimeMinutes": 8,
       "summary": "愛與美女神弗蕾雅被矮人鍛造的絕世黃金項鍊「布里辛嘉曼」深深吸引，以四夜為代價換得珍寶，卻也迎來摯愛奧德的悄然離去。",
@@ -162,16 +221,32 @@
         "丈夫奧德悄然遠行，弗蕾雅踏遍九界尋夫，淚珠化為黃金與琥珀"
       ],
       "foreshadowing": [
-        { "text": "華納神族的弗蕾雅與兄長弗雷，都為了心中熾熱的渴望付出沉重代價。", "targetChapterId": 12 },
-        { "text": "弗蕾雅的項鍊與美貌也成為巨人垂涎的目標，引發後續索爾扮新娘奪鎚的鬧劇。", "targetChapterId": 13 }
+        {
+          "text": "華納神族的弗蕾雅與兄長弗雷，都為了心中熾熱的渴望付出沉重代價。",
+          "targetChapterId": 12
+        },
+        {
+          "text": "弗蕾雅的項鍊與美貌也成為巨人垂涎的目標，引發後續索爾扮新娘奪鎚的鬧劇。",
+          "targetChapterId": 13
+        }
       ],
-      "featuredCharacters": ["freya", "odin", "loki"],
-      "featuredLore": ["brisingamen", "svartalfheim", "asgard", "vanaheim"]
+      "featuredCharacters": [
+        "freya",
+        "odin",
+        "loki"
+      ],
+      "featuredLore": [
+        "brisingamen",
+        "svartalfheim",
+        "asgard",
+        "vanaheim"
+      ]
     },
     {
       "id": 12,
       "eraId": "era2",
       "title": "弗雷與失去的魔法劍",
+      "titleEn": "Frey and the Lost Sword",
       "englishReference": "How Frey Won Gerda and Lost His Magic Sword (Skírnismál, Gylfaginning)",
       "readingTimeMinutes": 8,
       "summary": "豐饒之神弗雷偷坐奧丁高座，一眼愛上巨人少女格爾達；為求佳人芳心，他將能自行作戰的魔法劍交給僕人史基尼爾，種下末日赤手空拳的宿命。",
@@ -196,15 +271,27 @@
         "史基尼爾軟硬兼施促成婚約，弗雷九夜後迎娶格爾達，卻永遠失去了神劍"
       ],
       "foreshadowing": [
-        { "text": "失去魔法劍的弗雷，將在諸神的黃昏中赤手空拳迎戰火巨人蘇爾特而戰死。", "targetChapterId": 24 }
+        {
+          "text": "失去魔法劍的弗雷，將在諸神的黃昏中赤手空拳迎戰火巨人蘇爾特而戰死。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["frey", "odin"],
-      "featuredLore": ["freys-sword", "alfheim", "jotunheim", "asgard"]
+      "featuredCharacters": [
+        "frey",
+        "odin"
+      ],
+      "featuredLore": [
+        "freys-sword",
+        "alfheim",
+        "jotunheim",
+        "asgard"
+      ]
     },
     {
       "id": 13,
       "eraId": "era2",
       "title": "索爾扮新娘奪鎚",
+      "titleEn": "Thor Weds in Disguise",
       "englishReference": "How Thor Lost His Hammer (Þrymskviða)",
       "readingTimeMinutes": 8,
       "summary": "霜巨人之王索列姆趁夜盜走雷神之鎚，並脅迫諸神以弗蕾雅為妻交換；萬般無奈下，粗獷的索爾只好披上新娘婚紗與洛基潛入巨人婚宴。",
@@ -229,15 +316,29 @@
         "索列姆命人抬出雷神之鎚祝聖，索爾當場扯下面紗奪鎚殲敵"
       ],
       "foreshadowing": [
-        { "text": "索爾與洛基雖屢次聯手化險為夷，但在這段黃金冒險背後，巨人族的詭計與實力也正一步步逼近。", "targetChapterId": 14 }
+        {
+          "text": "索爾與洛基雖屢次聯手化險為夷，但在這段黃金冒險背後，巨人族的詭計與實力也正一步步逼近。",
+          "targetChapterId": 14
+        }
       ],
-      "featuredCharacters": ["thor", "loki", "freya", "heimdall"],
-      "featuredLore": ["mjolnir", "brisingamen", "jotunheim", "asgard"]
+      "featuredCharacters": [
+        "thor",
+        "loki",
+        "freya",
+        "heimdall"
+      ],
+      "featuredLore": [
+        "mjolnir",
+        "brisingamen",
+        "jotunheim",
+        "asgard"
+      ]
     },
     {
       "id": 14,
       "eraId": "era2",
       "title": "雷神與洛基在巨人城",
+      "titleEn": "Thor and Loki in Útgarðr",
       "englishReference": "Thor and Loki in Utgard (Gylfaginning)",
       "readingTimeMinutes": 9,
       "summary": "索爾與洛基帶著人類侍童踏入約頓海姆深處的烏特迦城，在一連串離奇的競技中屢戰屢敗，直到離城之際才知自己對抗的是無形的宇宙之力。",
@@ -262,15 +363,27 @@
         "烏特迦洛基揭露幻術真相後連城帶人憑空消失"
       ],
       "foreshadowing": [
-        { "text": "索爾得知那隻灰貓竟是耶夢加得，決心日後必親手出海尋找世界之蛇一決勝負。", "targetChapterId": 15 }
+        {
+          "text": "索爾得知那隻灰貓竟是耶夢加得，決心日後必親手出海尋找世界之蛇一決勝負。",
+          "targetChapterId": 15
+        }
       ],
-      "featuredCharacters": ["thor", "loki", "jormungandr"],
-      "featuredLore": ["jotunheim", "midgard", "mjolnir"]
+      "featuredCharacters": [
+        "thor",
+        "loki",
+        "jormungandr"
+      ],
+      "featuredLore": [
+        "jotunheim",
+        "midgard",
+        "mjolnir"
+      ]
     },
     {
       "id": 15,
       "eraId": "era2",
       "title": "出海釣起世界之蛇",
+      "titleEn": "Fishing for the World Serpent",
       "englishReference": "Thor and Hymir / Aegir's Feast (Hymiskviða, Gylfaginning)",
       "readingTimeMinutes": 8,
       "summary": "索爾為替海神埃吉爾尋找釀酒巨釜，與霜巨人希米爾一同出海，以公牛頭為餌竟然將環繞米德嘉的世界之蛇耶夢加得拉出深海。",
@@ -294,15 +407,27 @@
         "希米爾恐懼割斷釣繩使巨蛇逃脫，索爾扛回巨釜卻留下宿命遺憾"
       ],
       "foreshadowing": [
-        { "text": "耶夢加得逃回深海，這場未竟之戰將在諸神的黃昏中以同歸於盡畫下句點。", "targetChapterId": 24 }
+        {
+          "text": "耶夢加得逃回深海，這場未竟之戰將在諸神的黃昏中以同歸於盡畫下句點。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["thor", "jormungandr", "tyr"],
-      "featuredLore": ["midgard", "mjolnir", "asgard"]
+      "featuredCharacters": [
+        "thor",
+        "jormungandr",
+        "tyr"
+      ],
+      "featuredLore": [
+        "midgard",
+        "mjolnir",
+        "asgard"
+      ]
     },
     {
       "id": 16,
       "eraId": "era2",
       "title": "索爾與石頭巨人赫倫格納的決戰",
+      "titleEn": "Thor and the Stone Giant Hrungnir",
       "englishReference": "The Battle of Thor and Hrungnir (Skáldskaparmál)",
       "readingTimeMinutes": 8,
       "summary": "驕橫的石頭巨人赫倫格納因與奧丁賽馬闖入阿斯嘉酒醉鬧事，隨後在邊境與索爾展開生死決鬥，雷神雖擊碎巨石，卻在額間留下終生未癒的碎片。",
@@ -326,10 +451,23 @@
         "索爾幼子馬格尼神力救父；女巫格蘿阿聞夫訊忘咒，碎石終生留於索爾額間"
       ],
       "foreshadowing": [
-        { "text": "黃金時代的連戰皆捷在此畫下句點，接下來阿斯嘉將面對來自內部與洛基血脈的真正危機。", "targetChapterId": 17 }
+        {
+          "text": "黃金時代的連戰皆捷在此畫下句點，接下來阿斯嘉將面對來自內部與洛基血脈的真正危機。",
+          "targetChapterId": 17
+        }
       ],
-      "featuredCharacters": ["thor", "odin", "freya", "sif"],
-      "featuredLore": ["mjolnir", "jotunheim", "valhalla", "asgard"]
+      "featuredCharacters": [
+        "thor",
+        "odin",
+        "freya",
+        "sif"
+      ],
+      "featuredLore": [
+        "mjolnir",
+        "jotunheim",
+        "valhalla",
+        "asgard"
+      ]
     }
   ]
 }

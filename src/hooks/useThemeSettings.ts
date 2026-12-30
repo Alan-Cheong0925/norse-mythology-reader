@@ -1,5 +1,5 @@
 import { useCallback, useEffect } from 'react'
-import type { FontSizeOption, ThemeMode } from '@/types/myth'
+import type { AnnotationMode, FontSizeOption, ThemeMode } from '@/types/myth'
 import { useLocalStorage } from './useLocalStorage'
 
 export const FONT_SIZES: readonly FontSizeOption[] = [16, 18, 20, 22]
@@ -7,6 +7,7 @@ export const FONT_SIZES: readonly FontSizeOption[] = [16, 18, 20, 22]
 export function useThemeSettings() {
   const [theme, setTheme] = useLocalStorage<ThemeMode>('norse.theme', 'night')
   const [fontSize, setFontSize] = useLocalStorage<FontSizeOption>('norse.fontSize', 18)
+  const [annotationMode, setAnnotationMode] = useLocalStorage<AnnotationMode>('norse.annotationMode', 'first')
 
   useEffect(() => {
     const root = document.documentElement
@@ -28,5 +29,15 @@ export function useThemeSettings() {
     [setFontSize],
   )
 
-  return { theme, setTheme, fontSize, stepFont, canDecrease: fontSize > FONT_SIZES[0], canIncrease: fontSize < FONT_SIZES[FONT_SIZES.length - 1] }
+  return {
+    theme,
+    setTheme,
+    fontSize,
+    setFontSize,
+    stepFont,
+    annotationMode,
+    setAnnotationMode,
+    canDecrease: fontSize > FONT_SIZES[0],
+    canIncrease: fontSize < FONT_SIZES[FONT_SIZES.length - 1],
+  }
 }

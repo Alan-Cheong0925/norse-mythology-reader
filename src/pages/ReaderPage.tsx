@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { BookMarked, ScrollText } from 'lucide-react'
 import { useApp } from '@/context/AppContext'
-import { getChapterById, getCharacterById, getEraOfChapter, TOTAL_CHAPTERS } from '@/data'
+import { getChapterById, getCharacterById, getEraOfChapter, segmentChapterParagraphs, TOTAL_CHAPTERS } from '@/data'
 import { AppShell } from '@/components/layout/AppShell'
 import { ChapterSidebar } from '@/components/layout/ChapterSidebar'
 import { ChapterMasthead } from '@/components/reader/ChapterMasthead'
@@ -17,7 +17,7 @@ export interface ReaderPageProps {
 export function ReaderPage({ className }: ReaderPageProps) {
   const { chapterId } = useParams()
   const navigate = useNavigate()
-  const { setLast, isRead, toggleRead, isBookmarked, speech } = useApp()
+  const { setLast, isRead, toggleRead, isBookmarked, speech, annotationMode, setAnnotationMode, stepFont, canDecrease, canIncrease } = useApp()
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false)
 
   const numericId = Math.min(TOTAL_CHAPTERS, Math.max(1, Number(chapterId) || 1))
@@ -25,6 +25,12 @@ export function ReaderPage({ className }: ReaderPageProps) {
   const era = getEraOfChapter(chapter)
   const prevChapter = chapter.id > 1 ? getChapterById(chapter.id - 1) : undefined
   const nextChapter = chapter.id < TOTAL_CHAPTERS ? getChapterById(chapter.id + 1) : undefined
+
+  // Bilingual annotation is computed at render time; the source text stays pure Chinese (TTS reads it as-is).
+  const annotatedParagraphs = useMemo(
+    () => segmentChapterParagraphs(chapter.paragraphs, annotationMode),
+    [chapter.paragraphs, annotationMode],
+  )
 
   useEffect(() => {
     setLast(chapter.id)
@@ -52,6 +58,11 @@ export function ReaderPage({ className }: ReaderPageProps) {
             era={era}
             isRead={isRead(chapter.id)}
             isBookmarked={isBookmarked(chapter.id)}
+            annotationMode={annotationMode}
+            onAnnotationModeChange={setAnnotationMode}
+            canDecrease={canDecrease}
+            canIncrease={canIncrease}
+            onStepFont={stepFont}
           />
 
           {/* Upcoming chapter notice for Phase 3 chapters */}
@@ -73,8 +84,8 @@ export function ReaderPage({ className }: ReaderPageProps) {
 
           {/* Literary narrative paragraphs with inline lore tooltips */}
           <div className="reading-body text-ink">
-            {chapter.paragraphs.map((para, idx) => (
-              <RichMythText key={idx} text={para} />
+            {annotatedParagraphs.map((segments, idx) => (
+              <RichMythText key={idx} segments={segments} />
             ))}
           </div>
 

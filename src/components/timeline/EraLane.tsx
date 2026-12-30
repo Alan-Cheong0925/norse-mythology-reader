@@ -34,7 +34,7 @@ export function EraLane({
   return (
     <section className="rounded-xl border border-border-subtle bg-surface/40 p-5">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <Badge tone="gold">ERA {ROMAN[era.index - 1]}</Badge>
           <h2 className="font-serif text-lg font-semibold text-ink">
             {era.title}：{era.subtitle}
@@ -42,6 +42,9 @@ export function EraLane({
               ({firstId}–{lastId})
             </span>
           </h2>
+          <span className="font-serif text-xs italic text-ink-muted">
+            {era.titleEn} · {era.subtitleEn}
+          </span>
         </div>
         <span className="font-sans text-xs text-ink-muted">
           {readInEra} / {era.chapters.length} 已讀

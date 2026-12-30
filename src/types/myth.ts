@@ -1,9 +1,10 @@
 export type EraId = 'era1' | 'era2' | 'era3' | 'era4'
 export type ThemeMode = 'night' | 'parchment' | 'day'
 export type FontSizeOption = 16 | 18 | 20 | 22
+export type AnnotationMode = 'first' | 'all' | 'none'
 export type Faction = 'aesir' | 'vanir' | 'jotnar'
 export type RelationType = 'blood' | 'spouse' | 'sworn' | 'rival'
-export type LoreCategory = 'realm' | 'sacred_site' | 'artifact'
+export type LoreCategory = 'realm' | 'sacred_site' | 'artifact' | 'creature' | 'concept' | 'figure'
 export type RealmTier = 'upper' | 'middle' | 'lower'
 
 export interface Foreshadow {
@@ -15,6 +16,7 @@ export interface StoryChapter {
   readonly id: number
   readonly eraId: EraId
   readonly title: string
+  readonly titleEn: string
   readonly englishReference: string
   readonly readingTimeMinutes: number
   readonly summary: string
@@ -37,6 +39,8 @@ export interface StoryEra {
   readonly index: number
   readonly title: string
   readonly subtitle: string
+  readonly titleEn: string
+  readonly subtitleEn: string
   readonly chapters: readonly StoryChapter[]
 }
 
@@ -50,11 +54,16 @@ export interface Character {
   readonly id: string
   readonly name: string
   readonly nameEn: string
+  readonly nameOld: string
+  readonly ipa: string
+  readonly pronounceText: string
   readonly faction: Faction
   readonly epithet: string
+  readonly epithetEn: string
   readonly rune: string
   readonly bio: string
   readonly aliases: readonly string[]
+  readonly searchAliases: readonly string[]
   readonly relationships: readonly CharacterRelationship[]
   readonly chapters: readonly number[]
   readonly x: number
@@ -65,11 +74,15 @@ export interface LoreEntry {
   readonly id: string
   readonly name: string
   readonly nameEn: string
+  readonly nameOld: string
+  readonly ipa: string
+  readonly pronounceText: string
   readonly category: LoreCategory
   readonly tier?: RealmTier
   readonly originRealm: string
   readonly description: string
   readonly aliases: readonly string[]
+  readonly searchAliases: readonly string[]
   readonly chapters: readonly number[]
 }
 
@@ -89,6 +102,9 @@ export interface LoreTarget {
   readonly id: string
   readonly name: string
   readonly nameEn: string
+  readonly nameOld: string
+  readonly ipa: string
+  readonly pronounceText: string
   readonly badge: string
   readonly tone: 'aesir' | 'vanir' | 'jotnar' | 'gold'
   readonly description: string

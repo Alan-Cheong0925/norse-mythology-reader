@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import type { LoreEntry, RealmTier } from '@/types/myth'
-import { TIER_LABEL } from '@/data/mockData'
+import { TIER_LABEL, TIER_LABEL_EN } from '@/data/mockData'
 import { cn } from '@/lib/utils'
+import { PronounceButton } from '@/components/common/PronounceButton'
 
 export interface YggdrasilDiagramProps {
   readonly realms: readonly LoreEntry[]
@@ -22,12 +23,11 @@ export function YggdrasilDiagram({
       <div className="mb-6 flex items-baseline justify-between gap-2">
         <h2 className="font-serif text-xl font-bold text-ink">世界樹與九界圖譜</h2>
         <span className="font-sans text-[11px] tracking-[0.18em] text-ink-muted">
-          YGGDRASIL
+          YGGDRASIL · NINE REALMS
         </span>
       </div>
 
       <div className="relative space-y-6 pl-5">
-        {/* Vertical World Tree trunk line */}
         <div
           aria-hidden="true"
           className="absolute inset-y-2 left-1.5 w-px bg-gradient-to-b from-gold via-faction-vanir to-faction-jotnar opacity-50"
@@ -43,6 +43,9 @@ export function YggdrasilDiagram({
               />
               <p className="mb-3 font-sans text-xs font-medium tracking-[0.12em] text-gold">
                 {TIER_LABEL[tier]}
+                <span className="ml-2 font-serif text-[11px] font-normal italic tracking-normal text-ink-muted">
+                  {TIER_LABEL_EN[tier]}
+                </span>
               </p>
 
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
@@ -51,6 +54,7 @@ export function YggdrasilDiagram({
                   return (
                     <div
                       key={realm.id}
+                      id={`lore-${realm.id}`}
                       onClick={() => onSelectLore(realm.id)}
                       className={cn(
                         'cursor-pointer rounded-lg border bg-canvas/70 p-4 transition-colors',
@@ -59,10 +63,19 @@ export function YggdrasilDiagram({
                           : 'border-border-subtle hover:border-gold/50',
                       )}
                     >
-                      <h3 className="font-serif text-sm font-semibold text-ink">
-                        {realm.name}
-                      </h3>
-                      <p className="font-sans text-[11px] text-gold">{realm.nameEn}</p>
+                      <div className="flex items-start justify-between gap-2">
+                        <div>
+                          <h3 className="font-serif text-sm font-semibold text-ink">
+                            {realm.name}
+                          </h3>
+                          <p className="font-serif text-xs italic text-gold">{realm.nameEn}</p>
+                        </div>
+                        <PronounceButton
+                          speakText={realm.pronounceText || realm.nameEn}
+                          label={realm.nameEn}
+                        />
+                      </div>
+                      <p className="mt-1 font-sans text-[11px] text-ink-muted">{realm.ipa}</p>
                       <p className="mt-2 font-sans text-xs leading-relaxed text-ink-secondary">
                         {realm.description}
                       </p>

@@ -1,19 +1,21 @@
-import { useMemo } from 'react'
-import { segmentByLore } from '@/data'
+import type { TextSegment } from '@/data'
 import { InlineLorePopover } from './InlineLorePopover'
 
 export interface RichMythTextProps {
-  readonly text: string
+  readonly segments: readonly TextSegment[]
 }
 
-export function RichMythText({ text }: RichMythTextProps) {
-  const segments = useMemo(() => segmentByLore(text), [text])
-
+export function RichMythText({ segments }: RichMythTextProps) {
   return (
     <p>
       {segments.map((seg, idx) =>
         seg.target ? (
-          <InlineLorePopover key={`${idx}-${seg.text}`} term={seg.text} target={seg.target} />
+          <InlineLorePopover
+            key={`${idx}-${seg.text}`}
+            term={seg.text}
+            target={seg.target}
+            showEnglish={seg.showEnglish}
+          />
         ) : (
           <span key={idx}>{seg.text}</span>
         ),

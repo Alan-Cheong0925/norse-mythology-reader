@@ -3,273 +3,684 @@
     "id": "odin",
     "name": "奧丁",
     "nameEn": "Odin",
+    "nameOld": "Óðinn",
+    "ipa": "/ˈoʊdɪn/",
+    "pronounceText": "Oh-din",
     "faction": "aesir",
     "epithet": "眾神之父・智慧與詩歌之王",
+    "epithetEn": "Allfather · King of the Æsir, god of wisdom, poetry and war",
     "rune": "ᚨ",
     "bio": "阿斯嘉的最高統治者，獨眼智者。為求無上智慧，他曾自願獻祭右眼於米密爾之井，並倒吊於世界樹九日九夜，終得盧恩文字之祕。身旁常伴雙鴉胡金與霧尼，時刻警惕諸神黃昏的降臨。",
-    "aliases": ["眾神之父", "獨眼之神", "波爾維克"],
-    "relationships": [
-      { "targetId": "frigg", "type": "spouse", "label": "夫妻" },
-      { "targetId": "thor", "type": "blood", "label": "父子" },
-      { "targetId": "balder", "type": "blood", "label": "父子" },
-      { "targetId": "hoder", "type": "blood", "label": "父子" },
-      { "targetId": "vidar", "type": "blood", "label": "父子" },
-      { "targetId": "loki", "type": "sworn", "label": "結拜" },
-      { "targetId": "fenrir", "type": "rival", "label": "宿敵" }
+    "aliases": [
+      "眾神之父",
+      "獨眼之神",
+      "波爾維克"
     ],
-    "chapters": [1, 2, 3, 4, 5, 6, 23, 24],
+    "relationships": [
+      {
+        "targetId": "frigg",
+        "type": "spouse",
+        "label": "夫妻"
+      },
+      {
+        "targetId": "thor",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "balder",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "hoder",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "vidar",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "loki",
+        "type": "sworn",
+        "label": "結拜"
+      },
+      {
+        "targetId": "fenrir",
+        "type": "rival",
+        "label": "宿敵"
+      }
+    ],
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      23,
+      24
+    ],
     "x": 46,
-    "y": 14
+    "y": 14,
+    "searchAliases": [
+      "wotan",
+      "woden",
+      "odhinn"
+    ]
   },
   {
     "id": "frigg",
     "name": "弗麗嘉",
     "nameEn": "Frigg",
+    "nameOld": "Frigg",
+    "ipa": "/frɪɡ/",
+    "pronounceText": "Frig",
     "faction": "aesir",
     "epithet": "天后・預見命運的守護者",
+    "epithetEn": "Queen of the Æsir, goddess of foresight and marriage",
     "rune": "ᚠ",
     "bio": "奧丁之妻，眾神之后，掌管婚姻與家庭。她能預知一切命運，卻從不洩漏。愛子巴爾德的噩夢使她踏遍九界，向萬物索取不傷害他的誓言。",
-    "aliases": ["天后"],
-    "relationships": [
-      { "targetId": "odin", "type": "spouse", "label": "夫妻" },
-      { "targetId": "balder", "type": "blood", "label": "母子" }
+    "aliases": [
+      "天后"
     ],
-    "chapters": [19, 20, 21],
+    "relationships": [
+      {
+        "targetId": "odin",
+        "type": "spouse",
+        "label": "夫妻"
+      },
+      {
+        "targetId": "balder",
+        "type": "blood",
+        "label": "母子"
+      }
+    ],
+    "chapters": [
+      19,
+      20,
+      21
+    ],
     "x": 22,
-    "y": 14
+    "y": 14,
+    "searchAliases": []
   },
   {
     "id": "thor",
     "name": "索爾",
     "nameEn": "Thor",
+    "nameOld": "Þórr",
+    "ipa": "/θɔːr/",
+    "pronounceText": "Thor",
     "faction": "aesir",
     "epithet": "雷神・米德嘉的守護者",
+    "epithetEn": "God of thunder, protector of Midgard",
     "rune": "ᚦ",
     "bio": "奧丁之子，手持雷神之鎚，駕馭山羊戰車劃過天際。他是人類與諸神最堅實的盾牌，一生與巨人為敵，終局將與耶夢加得同歸於盡。",
-    "aliases": ["雷神"],
-    "relationships": [
-      { "targetId": "odin", "type": "blood", "label": "父子" },
-      { "targetId": "sif", "type": "spouse", "label": "夫妻" },
-      { "targetId": "jormungandr", "type": "rival", "label": "宿敵" },
-      { "targetId": "loki", "type": "sworn", "label": "同伴" }
+    "aliases": [
+      "雷神"
     ],
-    "chapters": [5, 7, 8, 13, 14, 15, 16, 21, 22, 24],
+    "relationships": [
+      {
+        "targetId": "odin",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "sif",
+        "type": "spouse",
+        "label": "夫妻"
+      },
+      {
+        "targetId": "jormungandr",
+        "type": "rival",
+        "label": "宿敵"
+      },
+      {
+        "targetId": "loki",
+        "type": "sworn",
+        "label": "同伴"
+      }
+    ],
+    "chapters": [
+      5,
+      7,
+      8,
+      13,
+      14,
+      15,
+      16,
+      21,
+      22,
+      24
+    ],
     "x": 34,
-    "y": 36
+    "y": 36,
+    "searchAliases": [
+      "thorr",
+      "donar"
+    ]
   },
   {
     "id": "sif",
     "name": "希芙",
     "nameEn": "Sif",
+    "nameOld": "Sif",
+    "ipa": "/sɪf/",
+    "pronounceText": "Sif",
     "faction": "aesir",
     "epithet": "金髮女神・豐收的象徵",
+    "epithetEn": "Golden-haired goddess, wife of Thor",
     "rune": "ᛊ",
     "bio": "索爾之妻，以一頭如麥浪般的金色長髮聞名。洛基惡作劇剪去她的金髮，間接促成諸神第一批神器的誕生。",
     "aliases": [],
-    "relationships": [{ "targetId": "thor", "type": "spouse", "label": "夫妻" }],
-    "chapters": [7, 8, 16, 21],
+    "relationships": [
+      {
+        "targetId": "thor",
+        "type": "spouse",
+        "label": "夫妻"
+      }
+    ],
+    "chapters": [
+      7,
+      8,
+      16,
+      21
+    ],
     "x": 14,
-    "y": 52
+    "y": 52,
+    "searchAliases": []
   },
   {
     "id": "loki",
     "name": "洛基",
     "nameEn": "Loki",
+    "nameOld": "Loki",
+    "ipa": "/ˈloʊki/",
+    "pronounceText": "Low-key",
     "faction": "jotnar",
     "epithet": "詭計之神・諸神黃昏的引線",
+    "epithetEn": "The trickster, blood-brother of Odin",
     "rune": "ᚲ",
     "bio": "出身巨人族，卻與奧丁結為兄弟，在阿斯嘉的宴席間往來。他的機智屢次拯救諸神，惡作劇卻也步步釀成大禍，最終站到諸神的對立面。",
-    "aliases": ["詭計之神"],
-    "relationships": [
-      { "targetId": "odin", "type": "sworn", "label": "結拜" },
-      { "targetId": "fenrir", "type": "blood", "label": "父子" },
-      { "targetId": "jormungandr", "type": "blood", "label": "父子" },
-      { "targetId": "hel", "type": "blood", "label": "父女" },
-      { "targetId": "balder", "type": "rival", "label": "宿怨" }
+    "aliases": [
+      "詭計之神"
     ],
-    "chapters": [5, 7, 8, 9, 13, 14, 17, 20, 21, 22, 24],
+    "relationships": [
+      {
+        "targetId": "odin",
+        "type": "sworn",
+        "label": "結拜"
+      },
+      {
+        "targetId": "fenrir",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "jormungandr",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "hel",
+        "type": "blood",
+        "label": "父女"
+      },
+      {
+        "targetId": "balder",
+        "type": "rival",
+        "label": "宿怨"
+      }
+    ],
+    "chapters": [
+      5,
+      7,
+      8,
+      9,
+      13,
+      14,
+      17,
+      20,
+      21,
+      22,
+      24
+    ],
     "x": 62,
-    "y": 36
+    "y": 36,
+    "searchAliases": [
+      "loptr"
+    ]
   },
   {
     "id": "balder",
     "name": "巴爾德",
     "nameEn": "Balder",
+    "nameOld": "Baldr",
+    "ipa": "/ˈbɔːldər/",
+    "pronounceText": "Bawl-der",
     "faction": "aesir",
     "epithet": "光明之神・最受愛戴者",
+    "epithetEn": "God of light, the best-loved of the Æsir",
     "rune": "ᛒ",
     "bio": "奧丁與弗麗嘉之子，容貌如日光，言語如春風，萬物皆愛之。他的死亡是諸神黃昏的真正起點。",
-    "aliases": ["光明之神"],
-    "relationships": [
-      { "targetId": "odin", "type": "blood", "label": "父子" },
-      { "targetId": "frigg", "type": "blood", "label": "母子" },
-      { "targetId": "hoder", "type": "blood", "label": "兄弟" },
-      { "targetId": "loki", "type": "rival", "label": "宿怨" }
+    "aliases": [
+      "光明之神"
     ],
-    "chapters": [19, 20, 24],
+    "relationships": [
+      {
+        "targetId": "odin",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "frigg",
+        "type": "blood",
+        "label": "母子"
+      },
+      {
+        "targetId": "hoder",
+        "type": "blood",
+        "label": "兄弟"
+      },
+      {
+        "targetId": "loki",
+        "type": "rival",
+        "label": "宿怨"
+      }
+    ],
+    "chapters": [
+      19,
+      20,
+      24
+    ],
     "x": 46,
-    "y": 52
+    "y": 52,
+    "searchAliases": [
+      "baldr",
+      "baldur"
+    ]
   },
   {
     "id": "hoder",
     "name": "霍德爾",
     "nameEn": "Hoder",
+    "nameOld": "Höðr",
+    "ipa": "/ˈhɜːdər/",
+    "pronounceText": "Hur-der",
     "faction": "aesir",
     "epithet": "盲眼之神・無心的弒兄者",
+    "epithetEn": "The blind god who slew his brother",
     "rune": "ᚺ",
     "bio": "巴爾德的盲眼兄弟。在洛基的誘導下，他把槲寄生枝投向兄長，成為眾神悲劇的執行者，事後由奧丁之子瓦利復仇。",
-    "aliases": ["盲眼之神"],
-    "relationships": [
-      { "targetId": "balder", "type": "blood", "label": "兄弟" },
-      { "targetId": "odin", "type": "blood", "label": "父子" }
+    "aliases": [
+      "盲眼之神"
     ],
-    "chapters": [20, 24],
+    "relationships": [
+      {
+        "targetId": "balder",
+        "type": "blood",
+        "label": "兄弟"
+      },
+      {
+        "targetId": "odin",
+        "type": "blood",
+        "label": "父子"
+      }
+    ],
+    "chapters": [
+      20,
+      24
+    ],
     "x": 54,
-    "y": 66
+    "y": 66,
+    "searchAliases": [
+      "hodr",
+      "hod"
+    ]
   },
   {
     "id": "tyr",
     "name": "提爾",
     "nameEn": "Tyr",
+    "nameOld": "Týr",
+    "ipa": "/tɪər/",
+    "pronounceText": "Teer",
     "faction": "aesir",
     "epithet": "戰神・誓約與公義的守護者",
+    "epithetEn": "One-handed god of war, law and oaths",
     "rune": "ᛏ",
     "bio": "勇氣與正義之神。為了讓眾神綁住巨狼芬里爾，他把右手伸進狼口作為誓約的抵押，從此成為獨臂戰神。",
-    "aliases": ["戰神"],
-    "relationships": [{ "targetId": "fenrir", "type": "rival", "label": "宿敵" }],
-    "chapters": [15, 17, 18, 21, 24],
+    "aliases": [
+      "戰神"
+    ],
+    "relationships": [
+      {
+        "targetId": "fenrir",
+        "type": "rival",
+        "label": "宿敵"
+      }
+    ],
+    "chapters": [
+      15,
+      17,
+      18,
+      21,
+      24
+    ],
     "x": 18,
-    "y": 34
+    "y": 34,
+    "searchAliases": [
+      "tyrr",
+      "tiw"
+    ]
   },
   {
     "id": "heimdall",
     "name": "海姆達爾",
     "nameEn": "Heimdall",
+    "nameOld": "Heimdallr",
+    "ipa": "/ˈhaɪmdɔːl/",
+    "pronounceText": "Hime-dall",
     "faction": "aesir",
     "epithet": "彩虹橋守望者・黃昏號角的持有者",
+    "epithetEn": "Watchman of the Bifröst, keeper of the Gjallarhorn",
     "rune": "ᚺ",
     "bio": "九位母親之子，守衛連接阿斯嘉與米德嘉的彩虹橋。耳力能聽見草長的聲音，目光可及百里。終局之日，他將吹響加拉爾號角警示諸神。",
-    "aliases": ["彩虹橋守望者"],
-    "relationships": [{ "targetId": "loki", "type": "rival", "label": "宿敵" }],
-    "chapters": [2, 6, 13, 21, 24],
+    "aliases": [
+      "彩虹橋守望者"
+    ],
+    "relationships": [
+      {
+        "targetId": "loki",
+        "type": "rival",
+        "label": "宿敵"
+      }
+    ],
+    "chapters": [
+      2,
+      6,
+      13,
+      21,
+      24
+    ],
     "x": 11,
-    "y": 20
+    "y": 20,
+    "searchAliases": [
+      "heimdallr"
+    ]
   },
   {
     "id": "vidar",
     "name": "維達爾",
     "nameEn": "Vidar",
+    "nameOld": "Víðarr",
+    "ipa": "/ˈviːdɑːr/",
+    "pronounceText": "Vee-dar",
     "faction": "aesir",
     "epithet": "沉默之神・復仇者",
+    "epithetEn": "The silent god, avenger of Odin",
     "rune": "ᚢ",
     "bio": "奧丁沉默寡言的兒子，穿著以皮革碎片厚積而成的神鞋。諸神黃昏之日，他將撕開芬里爾的巨口，為父親復仇。",
-    "aliases": ["沉默之子"],
-    "relationships": [
-      { "targetId": "odin", "type": "blood", "label": "父子" },
-      { "targetId": "fenrir", "type": "rival", "label": "宿敵" }
+    "aliases": [
+      "沉默之子"
     ],
-    "chapters": [23, 24],
+    "relationships": [
+      {
+        "targetId": "odin",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "fenrir",
+        "type": "rival",
+        "label": "宿敵"
+      }
+    ],
+    "chapters": [
+      23,
+      24
+    ],
     "x": 24,
-    "y": 68
+    "y": 68,
+    "searchAliases": [
+      "vithar",
+      "vidarr"
+    ]
   },
   {
     "id": "frey",
     "name": "弗雷",
     "nameEn": "Frey",
+    "nameOld": "Freyr",
+    "ipa": "/freɪ/",
+    "pronounceText": "Fray",
     "faction": "vanir",
     "epithet": "豐饒與和平之神・亞爾夫海姆之主",
+    "epithetEn": "Vanir god of fertility, peace and sunshine",
     "rune": "ᛃ",
     "bio": "華納神族出身的豐饒之神，作為人質來到阿斯嘉。為了迎娶巨人少女格爾達，他把自己的魔法劍送給僕人史基尼爾，終局只能以鹿角迎戰火巨人蘇爾特。",
     "aliases": [],
     "relationships": [
-      { "targetId": "freya", "type": "blood", "label": "兄妹" },
-      { "targetId": "odin", "type": "sworn", "label": "盟友" }
+      {
+        "targetId": "freya",
+        "type": "blood",
+        "label": "兄妹"
+      },
+      {
+        "targetId": "odin",
+        "type": "sworn",
+        "label": "盟友"
+      }
     ],
-    "chapters": [8, 12, 21, 24],
+    "chapters": [
+      8,
+      12,
+      21,
+      24
+    ],
     "x": 86,
-    "y": 12
+    "y": 12,
+    "searchAliases": [
+      "freyr",
+      "freyr"
+    ]
   },
   {
     "id": "freya",
     "name": "弗蕾雅",
     "nameEn": "Freya",
+    "nameOld": "Freyja",
+    "ipa": "/ˈfreɪə/",
+    "pronounceText": "Fray-uh",
     "faction": "vanir",
     "epithet": "愛與戰爭女神・布里辛嘉曼的持有者",
+    "epithetEn": "Vanir goddess of love, beauty and war",
     "rune": "ᛉ",
     "bio": "華納神族的愛與美之女神，駕馭貓拉的戰車，亦領取半數戰死者前往弗爾克範格。她以四夜為代價從矮人手中換得布里辛嘉曼項鍊。",
     "aliases": [],
     "relationships": [
-      { "targetId": "frey", "type": "blood", "label": "兄妹" }
+      {
+        "targetId": "frey",
+        "type": "blood",
+        "label": "兄妹"
+      }
     ],
-    "chapters": [5, 9, 11, 13, 16, 21],
+    "chapters": [
+      5,
+      9,
+      11,
+      13,
+      16,
+      21
+    ],
     "x": 88,
-    "y": 34
+    "y": 34,
+    "searchAliases": [
+      "freyja"
+    ]
   },
   {
     "id": "iduna",
     "name": "伊杜娜",
     "nameEn": "Iduna",
+    "nameOld": "Iðunn",
+    "ipa": "/ɪˈduːnə/",
+    "pronounceText": "Ih-doo-nuh",
     "faction": "aesir",
     "epithet": "青春女神・金蘋果的守護者",
+    "epithetEn": "Goddess of youth, keeper of the golden apples",
     "rune": "ᛁ",
     "bio": "掌管青春金蘋果的女神，諸神靠食用金蘋果得以長生不老。她被巨人擄走時，眾神頓時蒼老，阿斯嘉一度陷入恐慌。",
-    "aliases": ["青春女神"],
-    "relationships": [{ "targetId": "loki", "type": "rival", "label": "脅迫" }],
-    "chapters": [9],
+    "aliases": [
+      "青春女神"
+    ],
+    "relationships": [
+      {
+        "targetId": "loki",
+        "type": "rival",
+        "label": "脅迫"
+      }
+    ],
+    "chapters": [
+      9
+    ],
     "x": 78,
-    "y": 44
+    "y": 44,
+    "searchAliases": [
+      "idunn",
+      "idun"
+    ]
   },
   {
     "id": "fenrir",
     "name": "芬里爾",
     "nameEn": "Fenrir",
+    "nameOld": "Fenrir",
+    "ipa": "/ˈfɛnrɪər/",
+    "pronounceText": "Fen-reer",
     "faction": "jotnar",
     "epithet": "巨狼・吞噬奧丁者",
+    "epithetEn": "The monstrous wolf who will devour Odin",
     "rune": "ᚠ",
     "bio": "洛基與女巨人安格爾伯達之子，成長速度驚人。諸神以魔索格萊普尼爾將他縛住，代價是提爾的右手。諸神黃昏之日他將掙脫，吞下奧丁。",
-    "aliases": ["巨狼"],
-    "relationships": [
-      { "targetId": "loki", "type": "blood", "label": "父子" },
-      { "targetId": "tyr", "type": "rival", "label": "宿敵" },
-      { "targetId": "odin", "type": "rival", "label": "宿敵" },
-      { "targetId": "vidar", "type": "rival", "label": "宿敵" }
+    "aliases": [
+      "巨狼"
     ],
-    "chapters": [17, 18, 24],
+    "relationships": [
+      {
+        "targetId": "loki",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "tyr",
+        "type": "rival",
+        "label": "宿敵"
+      },
+      {
+        "targetId": "odin",
+        "type": "rival",
+        "label": "宿敵"
+      },
+      {
+        "targetId": "vidar",
+        "type": "rival",
+        "label": "宿敵"
+      }
+    ],
+    "chapters": [
+      17,
+      18,
+      24
+    ],
     "x": 70,
-    "y": 74
+    "y": 74,
+    "searchAliases": [
+      "fenris",
+      "fenrisulfr"
+    ]
   },
   {
     "id": "jormungandr",
     "name": "耶夢加得",
-    "nameEn": "Jormungandr",
+    "nameEn": "Jörmungandr",
+    "nameOld": "Jǫrmungandr",
+    "ipa": "/ˈjɔːrmənˌɡændər/",
+    "pronounceText": "Yor-mun-gan-der",
     "faction": "jotnar",
     "epithet": "世界之蛇・環繞米德嘉者",
+    "epithetEn": "The Midgard Serpent, encircler of the world",
     "rune": "ᛇ",
     "bio": "洛基之子，被奧丁拋入海中後長成足以環繞米德嘉、銜住自己尾巴的巨蛇。索爾曾垂釣而起，卻未能將其殺死，兩者注定同歸於盡。",
-    "aliases": ["世界之蛇", "米德嘉巨蛇"],
-    "relationships": [
-      { "targetId": "loki", "type": "blood", "label": "父子" },
-      { "targetId": "thor", "type": "rival", "label": "宿敵" }
+    "aliases": [
+      "世界之蛇",
+      "米德嘉巨蛇"
     ],
-    "chapters": [14, 15, 17, 24],
+    "relationships": [
+      {
+        "targetId": "loki",
+        "type": "blood",
+        "label": "父子"
+      },
+      {
+        "targetId": "thor",
+        "type": "rival",
+        "label": "宿敵"
+      }
+    ],
+    "chapters": [
+      14,
+      15,
+      17,
+      24
+    ],
     "x": 22,
-    "y": 82
+    "y": 82,
+    "searchAliases": [
+      "jormungand",
+      "midgard serpent",
+      "world serpent"
+    ]
   },
   {
     "id": "hel",
     "name": "海拉",
     "nameEn": "Hel",
+    "nameOld": "Hel",
+    "ipa": "/hɛl/",
+    "pronounceText": "Hel",
     "faction": "jotnar",
     "epithet": "冥界女王・海爾海姆的主人",
+    "epithetEn": "Queen of the realm of the dead",
     "rune": "ᚺ",
     "bio": "洛基之女，半面如生人、半面如腐屍。奧丁將她擲入尼福爾海姆，命她執掌死者的國度。巴爾德之死後，她開出放人的條件：萬物皆為他哭泣。",
-    "aliases": ["冥界女王"],
-    "relationships": [
-      { "targetId": "loki", "type": "blood", "label": "父女" },
-      { "targetId": "balder", "type": "rival", "label": "囚禁" }
+    "aliases": [
+      "冥界女王"
     ],
-    "chapters": [17, 20, 24],
+    "relationships": [
+      {
+        "targetId": "loki",
+        "type": "blood",
+        "label": "父女"
+      },
+      {
+        "targetId": "balder",
+        "type": "rival",
+        "label": "囚禁"
+      }
+    ],
+    "chapters": [
+      17,
+      20,
+      24
+    ],
     "x": 86,
-    "y": 62
+    "y": 62,
+    "searchAliases": [
+      "hela"
+    ]
   }
 ]

@@ -5,6 +5,7 @@
       "id": 17,
       "eraId": "era3",
       "title": "洛基的怪物三子女",
+      "titleEn": "The Monstrous Children of Loki",
       "englishReference": "The Children of Loki (Gylfaginning)",
       "readingTimeMinutes": 8,
       "summary": "洛基與約頓海姆女巨人安格爾伯達秘密誕下三個令人膽寒的孩子——巨狼芬里爾、巨蛇耶夢加得與冥界女王海拉；預言指出，他們將成為諸神覆滅的根源。",
@@ -28,17 +29,40 @@
         "巨狼芬里爾留在阿斯嘉飼養卻急速成長，唯有戰神提爾敢靠近餵食"
       ],
       "foreshadowing": [
-        { "text": "芬里爾日漸龐大令諸神坐立難安，隨即引發縛狼之計與提爾斷手的悲劇。", "targetChapterId": 18 },
-        { "text": "海拉在冰冷的海爾海姆靜靜築起宮殿，日後將成為囚禁巴爾德靈魂的冥界女王。", "targetChapterId": 20 },
-        { "text": "洛基的三個孩子都將在諸神的黃昏中成為摧毀舊世界的核心力量。", "targetChapterId": 24 }
+        {
+          "text": "芬里爾日漸龐大令諸神坐立難安，隨即引發縛狼之計與提爾斷手的悲劇。",
+          "targetChapterId": 18
+        },
+        {
+          "text": "海拉在冰冷的海爾海姆靜靜築起宮殿，日後將成為囚禁巴爾德靈魂的冥界女王。",
+          "targetChapterId": 20
+        },
+        {
+          "text": "洛基的三個孩子都將在諸神的黃昏中成為摧毀舊世界的核心力量。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["loki", "fenrir", "jormungandr", "hel", "odin", "tyr"],
-      "featuredLore": ["niflheim", "helheim", "midgard", "jotunheim", "asgard"]
+      "featuredCharacters": [
+        "loki",
+        "fenrir",
+        "jormungandr",
+        "hel",
+        "odin",
+        "tyr"
+      ],
+      "featuredLore": [
+        "niflheim",
+        "helheim",
+        "midgard",
+        "jotunheim",
+        "asgard"
+      ]
     },
     {
       "id": 18,
       "eraId": "era3",
       "title": "戰神提爾斷手綁巨狼",
+      "titleEn": "Týr and the Wolf",
       "englishReference": "Tyr and the Wolf (Gylfaginning)",
       "readingTimeMinutes": 8,
       "summary": "諸神因畏懼日漸強大的巨狼芬里爾，向矮人求來無形之物編織的魔索格萊普尼爾；為取信於多疑的巨狼，戰神提爾將右手伸入狼口作為誓約抵押。",
@@ -63,16 +87,31 @@
         "戰神提爾挺身而出獻出右手，芬里爾被永縛孤島，提爾從此斷手"
       ],
       "foreshadowing": [
-        { "text": "芬里爾將在諸神的黃昏中掙斷格萊普尼爾魔索，奔赴戰場親口吞噬奧丁。", "targetChapterId": 24 },
-        { "text": "諸神繼城牆石匠後再次背棄誓約，正一步步逼近秩序崩毀的邊緣。", "targetChapterId": 24 }
+        {
+          "text": "芬里爾將在諸神的黃昏中掙斷格萊普尼爾魔索，奔赴戰場親口吞噬奧丁。",
+          "targetChapterId": 24
+        },
+        {
+          "text": "諸神繼城牆石匠後再次背棄誓約，正一步步逼近秩序崩毀的邊緣。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["tyr", "fenrir", "odin"],
-      "featuredLore": ["gleipnir", "svartalfheim", "asgard"]
+      "featuredCharacters": [
+        "tyr",
+        "fenrir",
+        "odin"
+      ],
+      "featuredLore": [
+        "gleipnir",
+        "svartalfheim",
+        "asgard"
+      ]
     },
     {
       "id": 19,
       "eraId": "era3",
       "title": "阿斯嘉的不祥預兆",
+      "titleEn": "Omens over Asgard",
       "englishReference": "Forebodings in Asgard (Baldrs draumar, Gylfaginning)",
       "readingTimeMinutes": 7,
       "summary": "最受萬物愛戴的光明之神巴爾德接連夢見死亡陰影；奧丁策馬深入冥界喚醒亡靈女巫，卻聽見最絕望的預言，弗麗嘉於是踏遍九界向萬物索取誓言。",
@@ -96,15 +135,30 @@
         "弗麗嘉因槲寄生過於柔弱年幼，唯一遺漏了向它索誓"
       ],
       "foreshadowing": [
-        { "text": "唯一未立誓的槲寄生，即將被洛基製成致命的飛枝，直接導致巴爾德隕落。", "targetChapterId": 20 }
+        {
+          "text": "唯一未立誓的槲寄生，即將被洛基製成致命的飛枝，直接導致巴爾德隕落。",
+          "targetChapterId": 20
+        }
       ],
-      "featuredCharacters": ["balder", "frigg", "odin", "hoder", "loki", "hel"],
-      "featuredLore": ["asgard", "helheim", "niflheim"]
+      "featuredCharacters": [
+        "balder",
+        "frigg",
+        "odin",
+        "hoder",
+        "loki",
+        "hel"
+      ],
+      "featuredLore": [
+        "asgard",
+        "helheim",
+        "niflheim"
+      ]
     },
     {
       "id": 20,
       "eraId": "era3",
       "title": "光明之神巴爾德之死",
+      "titleEn": "The Death of Balder",
       "englishReference": "Balder (Gylfaginning)",
       "readingTimeMinutes": 10,
       "summary": "洛基巧言套出弗麗嘉唯一遺漏的秘密，折下槲寄生枝並誘導盲眼的霍德爾投向巴爾德；光明之神應聲倒下，赫莫德縱馬冥界求情，卻因洛基化身老嫗拒絕流淚而功敗垂成。",
@@ -129,17 +183,38 @@
         "九界萬物皆為巴爾德落淚，唯獨洛基化身的山洞老嫗拒絕哭泣，光明永逝"
       ],
       "foreshadowing": [
-        { "text": "巴爾德之死成為諸神黃昏的真正起點，諸神與洛基的矛盾即將全面爆發。", "targetChapterId": 21 },
-        { "text": "諸神終將揭穿洛基的罪行，將他鎖入幽暗洞窟施以酷刑。", "targetChapterId": 22 },
-        { "text": "直到舊世界在諸神黃昏中焚盡重生，巴爾德與霍德爾才會攜手自冥界歸來。", "targetChapterId": 24 }
+        {
+          "text": "巴爾德之死成為諸神黃昏的真正起點，諸神與洛基的矛盾即將全面爆發。",
+          "targetChapterId": 21
+        },
+        {
+          "text": "諸神終將揭穿洛基的罪行，將他鎖入幽暗洞窟施以酷刑。",
+          "targetChapterId": 22
+        },
+        {
+          "text": "直到舊世界在諸神黃昏中焚盡重生，巴爾德與霍德爾才會攜手自冥界歸來。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["balder", "hoder", "loki", "frigg", "odin", "hel"],
-      "featuredLore": ["helheim", "asgard", "niflheim"]
+      "featuredCharacters": [
+        "balder",
+        "hoder",
+        "loki",
+        "frigg",
+        "odin",
+        "hel"
+      ],
+      "featuredLore": [
+        "helheim",
+        "asgard",
+        "niflheim"
+      ]
     },
     {
       "id": 21,
       "eraId": "era3",
       "title": "洛基大鬧宴會",
+      "titleEn": "Loki's Flyting",
       "englishReference": "Loki Against the Aesir (Lokasenna)",
       "readingTimeMinutes": 9,
       "summary": "海神埃吉爾設宴款待諸神，獨獨沒有邀請洛基；心懷怨毒的洛基闖入宴會廳，以最惡毒的言語逐一揭穿諸神的醜聞與隱痛，直到索爾提鎚現身才倉皇逃離。",
@@ -163,16 +238,37 @@
         "索爾提著雷神之鎚趕到震懾洛基，洛基留下末日詛咒後倉皇逃遁"
       ],
       "foreshadowing": [
-        { "text": "洛基親口承認弒神之罪並與諸神徹底翻臉，阿斯嘉隨即展開全面追捕與酷刑懲罰。", "targetChapterId": 22 },
-        { "text": "洛基臨走前對弗雷無劍與烈焰焚世的惡毒嘲諷，全都將在諸神的黃昏中一一應驗。", "targetChapterId": 24 }
+        {
+          "text": "洛基親口承認弒神之罪並與諸神徹底翻臉，阿斯嘉隨即展開全面追捕與酷刑懲罰。",
+          "targetChapterId": 22
+        },
+        {
+          "text": "洛基臨走前對弗雷無劍與烈焰焚世的惡毒嘲諷，全都將在諸神的黃昏中一一應驗。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["loki", "thor", "odin", "frigg", "freya", "tyr", "frey", "heimdall", "sif"],
-      "featuredLore": ["asgard", "mjolnir", "freys-sword"]
+      "featuredCharacters": [
+        "loki",
+        "thor",
+        "odin",
+        "frigg",
+        "freya",
+        "tyr",
+        "frey",
+        "heimdall",
+        "sif"
+      ],
+      "featuredLore": [
+        "asgard",
+        "mjolnir",
+        "freys-sword"
+      ]
     },
     {
       "id": 22,
       "eraId": "era3",
       "title": "洛基的酷刑懲罰",
+      "titleEn": "The Binding of Loki",
       "englishReference": "The Punishment of Loki (Gylfaginning)",
       "readingTimeMinutes": 8,
       "summary": "逃亡山林的洛基設計出世間第一張漁網，卻在化身鮭魚逃生時反落入自己發明的網中；諸神將他永遠鎖在幽暗洞窟的巨石上，頭頂懸著日夜滴落毒液的巨蛇。",
@@ -197,10 +293,20 @@
         "絲卡蒂於其頭頂懸掛毒蛇滴毒，妻子西格恩捧碗接毒，傾倒時引發米德嘉地震"
       ],
       "foreshadowing": [
-        { "text": "洛基在地底洞窟中積蓄著毀天滅地的仇恨，終將在諸神的黃昏中掙脫枷鎖，率領冥界亡靈大軍反攻阿斯嘉。", "targetChapterId": 24 }
+        {
+          "text": "洛基在地底洞窟中積蓄著毀天滅地的仇恨，終將在諸神的黃昏中掙脫枷鎖，率領冥界亡靈大軍反攻阿斯嘉。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["loki", "thor", "odin"],
-      "featuredLore": ["midgard", "asgard"]
+      "featuredCharacters": [
+        "loki",
+        "thor",
+        "odin"
+      ],
+      "featuredLore": [
+        "midgard",
+        "asgard"
+      ]
     }
   ]
 }

@@ -5,6 +5,7 @@
       "id": 1,
       "eraId": "era1",
       "title": "起源的故事",
+      "titleEn": "The Beginning of the World",
       "englishReference": "The Beginning (Gylfaginning)",
       "readingTimeMinutes": 7,
       "summary": "冰與火在無底的鴻溝中相遇，第一個巨人、第一頭母牛與諸神的祖先相繼誕生，創世的血戰就此展開。",
@@ -28,16 +29,30 @@
         "尤彌爾的血淹沒巨人族，僅貝爾格爾密爾夫婦逃生"
       ],
       "foreshadowing": [
-        { "text": "逃過血洪的巨人後代將世代銘記尤彌爾之仇，終局之戰是這份仇恨的總結。", "targetChapterId": 24 },
-        { "text": "守望穆斯貝爾海姆的火巨人蘇爾特，在末日將以燃燒之劍焚盡世界。", "targetChapterId": 24 }
+        {
+          "text": "逃過血洪的巨人後代將世代銘記尤彌爾之仇，終局之戰是這份仇恨的總結。",
+          "targetChapterId": 24
+        },
+        {
+          "text": "守望穆斯貝爾海姆的火巨人蘇爾特，在末日將以燃燒之劍焚盡世界。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["odin"],
-      "featuredLore": ["ginnungagap", "niflheim", "muspelheim", "jotunheim"]
+      "featuredCharacters": [
+        "odin"
+      ],
+      "featuredLore": [
+        "ginnungagap",
+        "niflheim",
+        "muspelheim",
+        "jotunheim"
+      ]
     },
     {
       "id": 2,
       "eraId": "era1",
       "title": "萬物是如何形成的",
+      "titleEn": "How the World Was Made",
       "englishReference": "The Making of the World (Heimdall and Hnossa)",
       "readingTimeMinutes": 7,
       "summary": "彩虹橋邊，守望者海姆達爾向好奇的小女孩講述：一具巨人的屍身，如何化作大地、海洋、星辰與最初的人類。",
@@ -61,23 +76,40 @@
         "梣木與榆木被賦予生命，誕生第一對人類阿斯克與恩布拉"
       ],
       "foreshadowing": [
-        { "text": "海姆達爾膝上沉睡的號角，正是末日之日召集諸神的加拉爾號角。", "targetChapterId": 24 },
-        { "text": "追逐日月的兩頭巨狼，預示著終局之戰時日月將被吞噬。", "targetChapterId": 24 }
+        {
+          "text": "海姆達爾膝上沉睡的號角，正是末日之日召集諸神的加拉爾號角。",
+          "targetChapterId": 24
+        },
+        {
+          "text": "追逐日月的兩頭巨狼，預示著終局之戰時日月將被吞噬。",
+          "targetChapterId": 24
+        }
       ],
-      "featuredCharacters": ["heimdall", "odin", "freya"],
-      "featuredLore": ["bifrost", "midgard", "asgard", "yggdrasil", "gjallarhorn"]
+      "featuredCharacters": [
+        "heimdall",
+        "odin",
+        "freya"
+      ],
+      "featuredLore": [
+        "bifrost",
+        "midgard",
+        "asgard",
+        "yggdrasil",
+        "gjallarhorn"
+      ]
     },
     {
       "id": 3,
       "eraId": "era1",
       "title": "奧丁為智慧獻祭",
+      "titleEn": "Odin's Sacrifice for Wisdom",
       "englishReference": "Odin at Mimir's Well (Völuspá, Gylfaginning)",
       "readingTimeMinutes": 7,
       "summary": "為了洞悉宇宙與末日的祕密，眾神之父獨自穿越風雪，在世界樹根下獻出自己的一隻眼睛。",
       "status": "complete",
       "isTurningPoint": true,
       "paragraphs": [
-        "在阿斯嘉的金碧輝煌之外，九界的邊陲仍籠罩在未解的迷霧與古老的預言之中。眾神之父奧丁端坐於高座「希利德斯凱爾夫」之上，他的雙眼能俯瞰九界萬物，卻唯獨看不透命運盡頭那場燃燒天地的烈焰。他的兩隻烏鴉胡金與霧尼，每天清晨飛向世界各處，傍晚歸來，停在他的肩上低語。牠們帶回的消息一日比一日令人不安。",
+        "在阿斯嘉的金碧輝煌之外，九界的邊陲仍籠罩在未解的迷霧與古老的預言之中。眾神之父奧丁端坐於高座「希利德斯凱爾夫」之上，他的雙眼能俯瞰九界萬物，卻唯獨看不透命運盡頭那場燃燒天地的烈焰。他的兩隻烏鴉胡金與霧尼（名字分別意為「思緒」與「記憶」），每天清晨飛向世界各處，傍晚歸來，停在他的肩上低語。牠們帶回的消息一日比一日令人不安。",
         "「看得見的東西太多了，」奧丁在空蕩蕩的大廳裡對著兩隻狼說，牠們分別叫做傑里與弗雷基，「可我還是不知道，我們將要面對的究竟是什麼。」狼低著頭，沒有回答。為了尋找足以對抗末日的深邃智慧，他決定捨下神王的威儀，隻身離開阿斯嘉，踏上前往巨人國度約頓海姆的孤寂旅程。",
         "他披上灰藍色的旅人斗篷，壓低寬邊帽簷，掩去神王的威儀，宛如一名尋常的流浪者。風雪在荒原上呼嘯，冰霜巨人領地的山巒如劍戟般刺向蒼穹。奧丁沿著古老的足跡前行，直到天地盡頭，那株支撐著宇宙的巨木——世界樹伊格德拉西爾的龐大樹根，出現在眼前。在盤根錯節的幽暗深處，靜靜流淌著一口散發微光的泉水。",
         "這便是米密爾之井，傳說中蘊含著宇宙誕生以來一切知識與預見未來的智慧之泉。守護泉水的智者米密爾坐在井畔，他的眼神如同深淵般平靜，早已洞悉來者的身份與來意。當奧丁請求飲下一口泉水時，米密爾並未動怒，只是緩緩舉起那隻以野牛角製成的古老號角，平靜地提出了代價。",
@@ -93,16 +125,30 @@
         "奧丁預見諸神黃昏的宿命，卻選擇不洩漏"
       ],
       "foreshadowing": [
-        { "text": "奧丁在泉水中預見了自己將被巨狼吞噬的結局，他的一切謀劃都是為了這一天。", "targetChapterId": 24 },
-        { "text": "奧丁獲得預知後，將在最後的時刻向沉默的維達爾託付祕密。", "targetChapterId": 23 }
+        {
+          "text": "奧丁在泉水中預見了自己將被巨狼吞噬的結局，他的一切謀劃都是為了這一天。",
+          "targetChapterId": 24
+        },
+        {
+          "text": "奧丁獲得預知後，將在最後的時刻向沉默的維達爾託付祕密。",
+          "targetChapterId": 23
+        }
       ],
-      "featuredCharacters": ["odin"],
-      "featuredLore": ["mimirs-well", "yggdrasil", "jotunheim", "gjallarhorn"]
+      "featuredCharacters": [
+        "odin"
+      ],
+      "featuredLore": [
+        "mimirs-well",
+        "yggdrasil",
+        "jotunheim",
+        "gjallarhorn"
+      ]
     },
     {
       "id": 4,
       "eraId": "era1",
       "title": "詩歌蜜酒",
+      "titleEn": "The Mead of Poetry",
       "englishReference": "The Mead of Poetry (Skáldskaparmál, Hávamál)",
       "readingTimeMinutes": 8,
       "summary": "一位智者的鮮血釀成的蜜酒，被巨人鎖在山腹深處；奧丁化身旅人，以智謀與三夜的情意，把詩歌帶回人間。",
@@ -127,16 +173,30 @@
         "奧丁化名波爾維克，以智謀與三夜情誼取得三罐蜜酒，化鷹逃回阿斯嘉"
       ],
       "foreshadowing": [
-        { "text": "華納與阿薩的結盟，將使弗雷與弗蕾雅成為阿斯嘉的一員，也使他們分擔往後的命運。", "targetChapterId": 11 },
-        { "text": "奧丁一次次以欺瞞與詭計獲得所求，也在悄悄累積著背棄誓約的陰影。", "targetChapterId": 5 }
+        {
+          "text": "華納與阿薩的結盟，將使弗雷與弗蕾雅成為阿斯嘉的一員，也使他們分擔往後的命運。",
+          "targetChapterId": 11
+        },
+        {
+          "text": "奧丁一次次以欺瞞與詭計獲得所求，也在悄悄累積著背棄誓約的陰影。",
+          "targetChapterId": 5
+        }
       ],
-      "featuredCharacters": ["odin"],
-      "featuredLore": ["mead-of-poetry", "jotunheim", "asgard", "vanaheim"]
+      "featuredCharacters": [
+        "odin"
+      ],
+      "featuredLore": [
+        "mead-of-poetry",
+        "jotunheim",
+        "asgard",
+        "vanaheim"
+      ]
     },
     {
       "id": 5,
       "eraId": "era1",
       "title": "阿斯嘉城牆的建造",
+      "titleEn": "Building the Wall of Asgard",
       "englishReference": "The Building of the Wall (Gylfaginning)",
       "readingTimeMinutes": 8,
       "summary": "一位神祕的石匠承諾一個冬天築起固若金湯的城牆，要價是太陽、月亮與弗蕾雅；洛基的詭計，換來了一匹八足的神駒。",
@@ -160,16 +220,32 @@
         "石匠現出巨人原形，被索爾以雷神之鎚擊殺；洛基生下八足駿馬斯雷普尼爾"
       ],
       "foreshadowing": [
-        { "text": "諸神違背對石匠的誓約，埋下往後誓言崩壞的種子。", "targetChapterId": 24 },
-        { "text": "洛基首次以變形換取諸神的生機，卻也首次顯露他的危險；他之後的孩子，將引發更大的災難。", "targetChapterId": 17 }
+        {
+          "text": "諸神違背對石匠的誓約，埋下往後誓言崩壞的種子。",
+          "targetChapterId": 24
+        },
+        {
+          "text": "洛基首次以變形換取諸神的生機，卻也首次顯露他的危險；他之後的孩子，將引發更大的災難。",
+          "targetChapterId": 17
+        }
       ],
-      "featuredCharacters": ["odin", "loki", "thor", "freya"],
-      "featuredLore": ["asgard", "mjolnir", "niflheim"]
+      "featuredCharacters": [
+        "odin",
+        "loki",
+        "thor",
+        "freya"
+      ],
+      "featuredLore": [
+        "asgard",
+        "mjolnir",
+        "niflheim"
+      ]
     },
     {
       "id": 6,
       "eraId": "era1",
       "title": "女武神與英靈殿",
+      "titleEn": "The Valkyries and Valhalla",
       "englishReference": "The Valkyries and Valhalla (Grímnismál)",
       "readingTimeMinutes": 7,
       "summary": "奧丁為終局之戰築起英靈殿，派女武神瓦爾基里在戰場上挑選最勇敢的靈魂；他們每日廝殺、夜夜宴飲，只等號角響起。",
@@ -179,7 +255,7 @@
         "自從在米密爾之井看見了結局，奧丁便再也沒有安穩地睡過。他知道，在世界的盡頭，巨人與野獸將傾巢而出，而阿斯嘉的諸神，並不足以擋住那場浩劫。他需要軍隊，一支不是由凡人組成的軍隊——由全世界最勇敢的戰士，在死後繼續為他而戰的軍隊。",
         "於是，他在阿斯嘉中央築起了一座空前宏偉的殿堂，名叫瓦爾哈拉，意思是「戰死者的大廳」，人們稱它為英靈殿。殿堂的屋頂不是瓦片，而是一面面磨亮的金盾，在天光下閃爍得讓人睜不開眼；支撐屋頂的椽梁，是無數支磨利的長矛；牆上掛著鎧甲，長椅鋪著甲冑，連門前也懸著一頭巨狼，頭頂停著一隻雄鷹。殿堂共有五百四十扇門，每一扇門都寬得足以讓八百名戰士並肩同時通過。",
         "可是殿堂需要有人把戰士帶來。為此，奧丁派出一群騎著飛馬的少女，她們身披銀色的鎧甲，長髮在風中飛揚，手持長槍與盾牌。她們有一個令戰場顫慄的名字：瓦爾基里，意為「挑選戰死者的人」。她們的名字也一個個被傳唱：赫爾弗賈特、戈爾、希爾德、斯庫爾……每當米德嘉的大地上響起刀劍的鳴響，她們便從雲層裡飛下，在屍橫遍野的戰場上巡行。",
-        "女武神們並不憐憫弱者，也不偏袒任何一方。她們挑選的，只有一個標準：勇氣。在某個黃昏，一位年輕的戰士，被敵人的長矛貫穿了胸膛。他倒在泥地裡，視線漸漸模糊，彷彿看見天邊亮起一道銀色的光。一位女武神從馬背上俯身，握住了他的手。「你戰得很勇敢。」她說，聲音比風還輕，「跟我來吧，奧丁在等你。」戰士笑了，他的魂魄隨著銀光升起，離開了這個世界。",
+        "女武神們並不憐憫弱者，也不偏袒任何一方。她們挑選的，只有一個標準：勇氣。在某個黃昏，一位年輕的戰士，被敵人的長矛貫穿了胸膛。他倒在泥地裡，視線漸漸模糊，彷彿看見天邊亮起一道銀色的光。一位女武神從馬背上俯身，握住了他的手。「你戰得很勇敢。」她說，聲音比風還輕，「跟我來吧，奧丁在等你。」戰士笑了，他的魂魄隨著銀光升起，離開了這個世界。（依《格里姆尼爾之歌》所述，戰死者有一半會被弗蕾雅領往她的殿堂弗爾克範格，另一半才歸奧丁。）",
         "那些被選中的靈魂，被稱作英靈。他們在英靈殿裡醒來，沒有痛苦，也沒有疲憊。每天清晨，雄雞金鬃啼鳴，英靈們從睡榻上起身，披掛上陣，走出五百四十扇門，來到殿外的平原上互相廝殺。長槍相擊，戰鼓震天，他們用盡每一分力氣，彷彿又活了一次。黃昏時，所有的傷口自動癒合，死去的人也紛紛重新站起來，勾肩搭背，回到殿中。",
         "夜晚的英靈殿是另一番景象。長桌上擺滿了熱氣騰騰的食物：一頭名叫賽赫里姆尼爾的巨豬，由廚師安德赫里姆尼爾在巨鍋裡每天烹煮，每個傍晚都被吃得一乾二淨，隔天又重新活過來；屋頂上的母山羊海德倫，吃著世界樹的葉子，乳房流出源源不絕的蜜酒，足以讓整座大殿的戰士痛飲到天明。女武神們捧著酒杯，在席間穿梭。英靈們高聲唱歌，講述白天的戰績，笑聲震落了屋梁上的灰塵。",
         "奧丁獨自坐在高座上，從不參與這樣的喧鬧。他的桌上只有酒，連肉也是切好扔給兩頭狼吃。他靜靜看著殿堂中喧鬧的人群，眼神中有欣慰，也有一種難以言說的沉重。有一位英靈上前向他敬酒：「神王，我們為什麼要天天打仗？」奧丁舉起酒杯，緩緩說：「因為總有一天，真正的戰鬥會來。你們現在流的每一滴汗，都是在為那一天做準備。」",
@@ -192,11 +268,27 @@
         "英靈殿的真正目的：為終局之戰儲備軍隊"
       ],
       "foreshadowing": [
-        { "text": "英靈殿的戰士，將在諸神黃昏之日隨奧丁出陣，迎擊巨狼與烈焰。", "targetChapterId": 24 },
-        { "text": "奧丁每日養兵，是因為他在米密爾之井看見的那一幕。", "targetChapterId": 3 }
+        {
+          "text": "英靈殿的戰士，將在諸神黃昏之日隨奧丁出陣，迎擊巨狼與烈焰。",
+          "targetChapterId": 24
+        },
+        {
+          "text": "奧丁每日養兵，是因為他在米密爾之井看見的那一幕。",
+          "targetChapterId": 3
+        }
       ],
-      "featuredCharacters": ["odin", "heimdall", "freya"],
-      "featuredLore": ["valhalla", "asgard", "midgard", "gjallarhorn", "yggdrasil"]
+      "featuredCharacters": [
+        "odin",
+        "heimdall",
+        "freya"
+      ],
+      "featuredLore": [
+        "valhalla",
+        "asgard",
+        "midgard",
+        "gjallarhorn",
+        "yggdrasil"
+      ]
     }
   ]
 }

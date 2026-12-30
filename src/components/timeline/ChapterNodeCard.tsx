@@ -69,7 +69,10 @@ export function ChapterNodeCard({
       <h3 className="mt-2 font-serif text-sm font-semibold leading-snug text-ink group-hover:text-gold-strong">
         {chapter.title}
       </h3>
-      <p className="mt-1.5 line-clamp-2 font-sans text-xs leading-relaxed text-ink-muted">
+      <p className="mt-0.5 truncate font-serif text-[11px] italic text-ink-muted">
+        {chapter.titleEn}
+      </p>
+      <p className="mt-1.5 line-clamp-2 font-sans text-xs leading-relaxed text-ink-secondary">
         {chapter.summary}
       </p>
     </button>

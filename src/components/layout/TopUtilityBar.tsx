@@ -13,6 +13,7 @@ import { useApp } from '@/context/AppContext'
 import { BOOK, getChapterById, NAV_TABS, THEME_OPTIONS } from '@/data/mockData_bridge'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
+import { AccountMenu } from './AccountMenu'
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
 
 export interface TopUtilityBarProps {
@@ -92,7 +93,7 @@ export function TopUtilityBar({ currentChapterId, onMobileSidebarOpen }: TopUtil
               </Tooltip>
             )}
             <Link
-              to={`/read/${lastChapterId}`}
+              to="/"
               aria-label={BOOK.title}
               className="flex shrink-0 items-center gap-2 whitespace-nowrap font-serif text-base font-bold tracking-wider text-ink transition-colors hover:text-gold-strong"
             >
@@ -107,7 +108,10 @@ export function TopUtilityBar({ currentChapterId, onMobileSidebarOpen }: TopUtil
           <nav aria-label="主要導覽" className="flex shrink-0 items-center gap-2 sm:gap-5">
             {NAV_TABS.map((tab) => {
               const target = tab.to === '/read' ? `/read/${lastChapterId}` : tab.to
-              const active = location.pathname.startsWith(tab.match)
+              const active =
+                tab.match === '/intro'
+                  ? location.pathname === '/' || location.pathname.startsWith('/intro')
+                  : location.pathname.startsWith(tab.match)
               return (
                 <Link
                   key={tab.to}
@@ -117,7 +121,8 @@ export function TopUtilityBar({ currentChapterId, onMobileSidebarOpen }: TopUtil
                     active ? 'text-gold-strong' : 'text-ink-secondary hover:text-ink',
                   )}
                 >
-                  {tab.label}
+                  <span className="lg:hidden">{tab.short}</span>
+                  <span className="hidden lg:inline">{tab.label}</span>
                   {active && (
                     <span className="absolute inset-x-1 bottom-0 h-[2px] rounded-full bg-gold" />
                   )}
@@ -166,7 +171,7 @@ export function TopUtilityBar({ currentChapterId, onMobileSidebarOpen }: TopUtil
 
             {/* Font size stepper (reader only) */}
             {isReader && (
-              <div className="hidden items-center rounded-lg border border-border-subtle bg-surface sm:flex">
+              <div className="hidden items-center rounded-lg border border-border-subtle bg-surface lg:flex">
                 <button
                   type="button"
                   disabled={!canDecrease}
@@ -279,6 +284,8 @@ export function TopUtilityBar({ currentChapterId, onMobileSidebarOpen }: TopUtil
                 ⌘K
               </kbd>
             </button>
+
+            <AccountMenu />
 
             {!isReader && (
               <button

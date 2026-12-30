@@ -157,6 +157,21 @@
   border-bottom-color: var(--accent-gold-strong);
 }
 
+/* Bilingual parenthesised English next to a Chinese proper noun */
+.lore-en {
+  font-size: 0.85em;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: var(--accent-gold-strong);
+  opacity: 0.85;
+  margin-left: 0.2em;
+}
+[data-theme='parchment'] .lore-en,
+[data-theme='day'] .lore-en {
+  opacity: 1;
+}
+
 /* Causal arcs */
 @keyframes dash-flow {
   to {
